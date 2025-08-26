@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="DELETE">
+        <sc_cat_item display_value="Treinamento">e2cf1a2a83dfaa50a6adb955eeaad3ef</sc_cat_item>
+        <sc_category display_value="Can We Help You?">e15706fc0a0a0aa7007fc21e1ab70c2f</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-14 17:52:01</sys_created_on>
+        <sys_id>e28536a28393ea50a6adb955eeaad390</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Can We Help You?.Treinamento</sys_name>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_update_name>sc_cat_item_category_e28536a28393ea50a6adb955eeaad390</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-14 17:52:01</sys_updated_on>
+    </sc_cat_item_category>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</application>
+        <file_path/>
+        <instance_id>b5c4b5ccff896254c80bf8e4fc4fd9b7</instance_id>
+        <instance_name>dev330130</instance_name>
+        <name>sc_cat_item_category_e28536a28393ea50a6adb955eeaad390</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category"><sc_cat_item_category action="INSERT_OR_UPDATE"><sc_cat_item display_value="Treinamento">e2cf1a2a83dfaa50a6adb955eeaad3ef</sc_cat_item><sc_category display_value="Can We Help You?">e15706fc0a0a0aa7007fc21e1ab70c2f</sc_category><sys_class_name>sc_cat_item_category</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-14 17:52:01</sys_created_on><sys_id>e28536a28393ea50a6adb955eeaad390</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Can We Help You?.Treinamento</sys_name><sys_package/><sys_policy/><sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope><sys_update_name>sc_cat_item_category_e28536a28393ea50a6adb955eeaad390</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-14 17:52:01</sys_updated_on></sc_cat_item_category></record_update>]]></payload>
+        <payload_hash>991553817</payload_hash>
+        <record_name>Can We Help You?.Treinamento</record_name>
+        <reverted_from/>
+        <source>b49576a28393ea50a6adb955eeaad3d8</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-14 17:52:11</sys_created_on>
+        <sys_id>459576a28393ea50a6adb955eeaad3eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198a9b5f7500000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-14 17:52:11</sys_updated_on>
+        <type>Catalog Item Category</type>
+        <update_guid>499576a23493ea502298986c5b2077ea</update_guid>
+        <update_guid_history>499576a23493ea502298986c5b2077ea:991553817,b09576a21893ea5057c477a45bdab5e6:31532216</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Can We Help You?.Treinamento">0ffcf62e8393ea50a6adb955eeaad321</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-14 18:24:34</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_category">sc_cat_item_category</sys_db_object>
+        <sys_id>0d26b2f085b44fd3a0581fdc1a483161</sys_id>
+        <sys_metadata>e28536a28393ea50a6adb955eeaad390</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Can We Help You?.Treinamento</sys_name>
+        <sys_package/>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_scope_delete display_value="">03860abcd16645578023a1f9a968b601</sys_scope_delete>
+        <sys_update_name>sc_cat_item_category_e28536a28393ea50a6adb955eeaad390</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_category_e28536a28393ea50a6adb955eeaad390">459576a28393ea50a6adb955eeaad3eb</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-14 18:24:34</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

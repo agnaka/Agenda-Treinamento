@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_process_flow">
+    <sys_process_flow action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1387853_treina_0_matriculas">state=4^EQ<item display_value="Reprovado" endquery="false" field="state" goto="false" newquery="false" operator="=" or="false" value="4"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <description/>
+        <label>Reprovado</label>
+        <name>Reprovado</name>
+        <order>400</order>
+        <sys_class_name>sys_process_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-07-03 04:41:14</sys_created_on>
+        <sys_id>d5cd23f483262610a6adb955eeaad3cb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Reprovado</sys_name>
+        <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_update_name>sys_process_flow_d5cd23f483262610a6adb955eeaad3cb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-07-03 04:41:14</sys_updated_on>
+        <table>x_1387853_treina_0_matriculas</table>
+    </sys_process_flow>
+</record_update>

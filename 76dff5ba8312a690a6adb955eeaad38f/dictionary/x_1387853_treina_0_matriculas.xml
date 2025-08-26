@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="2bfc46fa8352a690a6adb955eeaad365" extends="task" label="Matrículas" max_length="40" name="x_1387853_treina_0_matriculas" type="collection">
+        <element label="Reproval Reason" max_length="4000" name="reproval_reason" type="string"/>
+        <element display="true" label="Curso" max_length="32" name="curso" reference="x_1387853_treina_0_agenda" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Nome do Curso" max_length="40" name="nome_do_curso" type="string"/>
+    </element>
+</database>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="" section_id="480d8af68352a690a6adb955eeaad389" sys_domain="global" table="x_1387853_treina_0_matriculas" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>process_flow.xml</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-07-03 04:29:13</sys_created_on>
+            <sys_id>550b67f083262610a6adb955eeaad308</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter display_value="Process Treinamento Flow">dd46a37c83e22610a6adb955eeaad33d</sys_ui_formatter>
+            <sys_ui_section caption="NULL" display_value="" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">480d8af68352a690a6adb955eeaad389</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-07-03 04:29:13</sys_updated_on>
+            <sys_user/>
+            <type>formatter</type>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption/>
+            <header>false</header>
+            <name>x_1387853_treina_0_matriculas</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-06-26 16:30:36</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>480d8af68352a690a6adb955eeaad389</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1387853_treina_0_matriculas</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+            <sys_update_name>sys_ui_section_480d8af68352a690a6adb955eeaad389</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-06-26 16:30:36</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</application>
+        <file_path/>
+        <instance_id>b5c4b5ccff896254c80bf8e4fc4fd9b7</instance_id>
+        <instance_name>dev330130</instance_name>
+        <name>sys_ui_section_480d8af68352a690a6adb955eeaad389</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="480d8af68352a690a6adb955eeaad389" sys_domain="global" table="x_1387853_treina_0_matriculas" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>process_flow.xml</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-07-03 04:29:13</sys_created_on><sys_id>550b67f083262610a6adb955eeaad308</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter display_value="Process Treinamento Flow">dd46a37c83e22610a6adb955eeaad33d</sys_ui_formatter><sys_ui_section caption="NULL" display_value="" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">480d8af68352a690a6adb955eeaad389</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-07-03 04:29:13</sys_updated_on><sys_user/><type>formatter</type></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>x_1387853_treina_0_matriculas</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-06-26 16:30:36</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>480d8af68352a690a6adb955eeaad389</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1387853_treina_0_matriculas</sys_name><sys_overrides/><sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package><sys_policy/><sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope><sys_update_name>sys_ui_section_480d8af68352a690a6adb955eeaad389</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-06-26 16:30:36</sys_updated_on><sys_user/><title>true</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>1532637028</payload_hash>
+        <record_name>Matrículas</record_name>
+        <reverted_from/>
+        <source>badff5ba8312a690a6adb955eeaad393</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-07-03 04:29:13</sys_created_on>
+        <sys_id>d90b67f083262610a6adb955eeaad317</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>197ce8bbbfc0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-07-03 04:29:13</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>510b67f01226261051b896cd2edbee17</update_guid>
+        <update_guid_history>510b67f01226261051b896cd2edbee17:1532637028,061fc2be3f52a690c1ff3b0d6517980c:533234362,b5ceca7e9652a69070d77d0c0505eb9b:-12117137,bdceca7e4f52a6906b9c9d27ae3ef590:-1152496008</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-07-03 04:32:36</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>12330719977d4f5086627abec7c26610</sys_id>
+        <sys_metadata>480d8af68352a690a6adb955eeaad389</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1387853_treina_0_matriculas</sys_name>
+        <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
+        <sys_parent display_value="Matrículas">2bfc46fa8352a690a6adb955eeaad365</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_scope_delete display_value="">03860abcd16645578023a1f9a968b601</sys_scope_delete>
+        <sys_update_name>sys_ui_section_480d8af68352a690a6adb955eeaad389</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_480d8af68352a690a6adb955eeaad389">d90b67f083262610a6adb955eeaad317</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-07-03 04:32:36</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -2,7 +2,7 @@
     <item_option_new action="INSERT_OR_UPDATE">
         <active>true</active>
         <attributes/>
-        <cat_item display_value="Matrícula Treinamentos">1e430319832aa610a6adb955eeaad3e4</cat_item>
+        <cat_item/>
         <category/>
         <choice_direction>down</choice_direction>
         <choice_field/>
@@ -79,14 +79,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-07-04 14:59:04</sys_created_on>
         <sys_id>c583c319832aa610a6adb955eeaad3ab</sys_id>
-        <sys_mod_count>10</sys_mod_count>
+        <sys_mod_count>12</sys_mod_count>
         <sys_name>Qual curso quer fazer?</sys_name>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_update_name>item_option_new_c583c319832aa610a6adb955eeaad3ab</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-14 15:06:51</sys_updated_on>
+        <sys_updated_on>2025-08-14 15:21:53</sys_updated_on>
         <table/>
         <tooltip/>
         <topic_block/>

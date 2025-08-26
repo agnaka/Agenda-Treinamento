@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="INSERT_OR_UPDATE">
+        <catalog_item/>
+        <catalog_variable>IO:c583c319832aa610a6adb955eeaad3ab</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-14 15:18:23</sys_created_on>
+        <sys_id>7d521ee283dfaa50a6adb955eeaad372</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>qual_curso_quer_fazer</sys_name>
+        <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_7d521ee283dfaa50a6adb955eeaad372</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-14 15:18:23</sys_updated_on>
+        <table/>
+        <ui_policy display_value="Qual curso Mandatory">c2221ae283dfaa50a6adb955eeaad397</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>qual_curso_quer_fazer</variable>
+        <variable_set/>
+        <visible>ignore</visible>
+    </catalog_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=7d521ee283dfaa50a6adb955eeaad372"/>
+</record_update>

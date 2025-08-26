@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_mtom">
+    <sc_cat_item_user_criteria_mtom action="DELETE">
+        <sc_cat_item display_value="Treinamento">e2cf1a2a83dfaa50a6adb955eeaad3ef</sc_cat_item>
+        <sys_class_name>sc_cat_item_user_criteria_mtom</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-14 19:04:40</sys_created_on>
+        <sys_id>be26cf6a83d3ea50a6adb955eeaad3bb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Treinamento.Treinamento</sys_name>
+        <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_update_name>sc_cat_item_user_criteria_mtom_be26cf6a83d3ea50a6adb955eeaad3bb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-14 19:04:40</sys_updated_on>
+        <user_criteria display_value="Treinamento">18b6875d832aa610a6adb955eeaad3cc</user_criteria>
+    </sc_cat_item_user_criteria_mtom>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</application>
+        <file_path/>
+        <instance_id>b5c4b5ccff896254c80bf8e4fc4fd9b7</instance_id>
+        <instance_name>dev330130</instance_name>
+        <name>sc_cat_item_user_criteria_mtom_be26cf6a83d3ea50a6adb955eeaad3bb</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_mtom"><sc_cat_item_user_criteria_mtom action="INSERT_OR_UPDATE"><sc_cat_item display_value="Treinamento">e2cf1a2a83dfaa50a6adb955eeaad3ef</sc_cat_item><sys_class_name>sc_cat_item_user_criteria_mtom</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-08-14 19:04:40</sys_created_on><sys_id>be26cf6a83d3ea50a6adb955eeaad3bb</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Treinamento.Treinamento</sys_name><sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package><sys_policy/><sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope><sys_update_name>sc_cat_item_user_criteria_mtom_be26cf6a83d3ea50a6adb955eeaad3bb</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-08-14 19:04:40</sys_updated_on><user_criteria display_value="Treinamento">18b6875d832aa610a6adb955eeaad3cc</user_criteria></sc_cat_item_user_criteria_mtom></record_update>]]></payload>
+        <payload_hash>-1026744627</payload_hash>
+        <record_name>Treinamento.Treinamento</record_name>
+        <reverted_from/>
+        <source>badff5ba8312a690a6adb955eeaad393</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-14 19:04:40</sys_created_on>
+        <sys_id>ba26cf6a83d3ea50a6adb955eeaad3bf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198a9f8545f0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-14 19:04:40</sys_updated_on>
+        <type>Catalog Item Available for</type>
+        <update_guid>be26cf6a62d3ea5000c8f1110effebbe</update_guid>
+        <update_guid_history>be26cf6a62d3ea5000c8f1110effebbe:-1026744627</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Treinamento.Treinamento">9f940fb283d72e50a6adb955eeaad31a</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-15 13:36:22</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_user_criteria_mtom">sc_cat_item_user_criteria_mtom</sys_db_object>
+        <sys_id>02c18f2b454e45e8814d3abdacf0b210</sys_id>
+        <sys_metadata>be26cf6a83d3ea50a6adb955eeaad3bb</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Treinamento.Treinamento</sys_name>
+        <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_scope_delete display_value="">03860abcd16645578023a1f9a968b601</sys_scope_delete>
+        <sys_update_name>sc_cat_item_user_criteria_mtom_be26cf6a83d3ea50a6adb955eeaad3bb</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_user_criteria_mtom_be26cf6a83d3ea50a6adb955eeaad3bb">ba26cf6a83d3ea50a6adb955eeaad3bf</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-15 13:36:22</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

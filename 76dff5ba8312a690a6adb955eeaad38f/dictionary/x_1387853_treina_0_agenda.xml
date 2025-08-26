@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="21d84e768352a690a6adb955eeaad3dc" label="Agenda" max_length="40" name="x_1387853_treina_0_agenda" type="collection">
+        <element label="Curso" max_length="32" name="curso" reference="x_1387853_treina_0_curso" type="reference"/>
+        <element label="Vagas" max_length="255" name="vagas" type="integer"/>
+        <element calculation="(function calculatedFieldValue(current) {&#13;&#10;&#13;&#10;&#9;// Add your code here&#13;&#10;&#9;return current.curso.name + &quot; - &quot; + current.data_do_curso.getDisplayValue(); &#13;&#10;&#13;&#10;})(current);" default="var course = current.curso.name;&#10;var date = current.data_do_curso.getDisplayValue(); &#10;answer = course + &quot; - &quot; + date;" display="true" label="Curso Dia" max_length="4000" name="default_value" read_only="true" type="string" virtual="true"/>
+        <element default="0" label="Vagas Ocupadas" max_length="40" name="vagas_ocupadas" type="integer"/>
+        <element label="Data do Curso" max_length="40" name="data_do_curso" type="glide_date"/>
+        <element label="Instrutor" max_length="32" name="instrutor" reference="sys_user" reference_qual="roles=x_1387853_treina_0.instructor^EQ" reference_qual_condition="roles=x_1387853_treina_0.instructor^EQ" type="reference"/>
+        <index name="index">
+            <element name="curso"/>
+        </index>
+        <index name="index2">
+            <element name="instrutor"/>
+        </index>
+    </element>
+</database>

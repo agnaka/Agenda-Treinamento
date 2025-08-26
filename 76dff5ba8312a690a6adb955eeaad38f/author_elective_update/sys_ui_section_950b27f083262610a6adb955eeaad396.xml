@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="New section 1" section_id="950b27f083262610a6adb955eeaad396" sys_domain="global" table="x_1387853_treina_0_matriculas" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-07-03 04:42:24</sys_created_on>
+            <sys_id>5a0e2bf483262610a6adb955eeaad325</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New section 1" display_value="New section 1" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">950b27f083262610a6adb955eeaad396</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-07-03 04:42:24</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>curso</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-07-03 04:42:24</sys_created_on>
+            <sys_id>520e2bf483262610a6adb955eeaad326</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New section 1" display_value="New section 1" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">950b27f083262610a6adb955eeaad396</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-07-03 04:42:24</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>opened_by</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-07-03 04:42:24</sys_created_on>
+            <sys_id>5a0e2bf483262610a6adb955eeaad326</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New section 1" display_value="New section 1" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">950b27f083262610a6adb955eeaad396</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-07-03 04:42:24</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-07-03 04:42:24</sys_created_on>
+            <sys_id>520e2bf483262610a6adb955eeaad327</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New section 1" display_value="New section 1" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">950b27f083262610a6adb955eeaad396</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-07-03 04:42:24</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>state</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-07-03 04:42:24</sys_created_on>
+            <sys_id>5a0e2bf483262610a6adb955eeaad327</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New section 1" display_value="New section 1" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">950b27f083262610a6adb955eeaad396</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-07-03 04:42:24</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-07-03 04:42:24</sys_created_on>
+            <sys_id>520e2bf483262610a6adb955eeaad328</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New section 1" display_value="New section 1" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">950b27f083262610a6adb955eeaad396</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-07-03 04:42:24</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>reproval_reason</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-07-03 04:42:24</sys_created_on>
+            <sys_id>5a0e2bf483262610a6adb955eeaad328</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New section 1" display_value="New section 1" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">950b27f083262610a6adb955eeaad396</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-07-03 04:42:24</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>New section 1</caption>
+            <header>false</header>
+            <name>x_1387853_treina_0_matriculas</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-07-03 04:29:13</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>950b27f083262610a6adb955eeaad396</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1387853_treina_0_matriculas</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+            <sys_update_name>sys_ui_section_950b27f083262610a6adb955eeaad396</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-07-03 04:29:13</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</application>
+        <file_path/>
+        <instance_id>b5c4b5ccff896254c80bf8e4fc4fd9b7</instance_id>
+        <instance_name>dev330130</instance_name>
+        <name>sys_ui_section_950b27f083262610a6adb955eeaad396</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="New section 1" section_id="950b27f083262610a6adb955eeaad396" sys_domain="global" table="x_1387853_treina_0_matriculas" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>number</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-07-03 04:42:24</sys_created_on><sys_id>5a0e2bf483262610a6adb955eeaad325</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New section 1" display_value="New section 1" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">950b27f083262610a6adb955eeaad396</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-07-03 04:42:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>curso</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-07-03 04:42:24</sys_created_on><sys_id>520e2bf483262610a6adb955eeaad326</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New section 1" display_value="New section 1" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">950b27f083262610a6adb955eeaad396</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-07-03 04:42:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>opened_by</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-07-03 04:42:24</sys_created_on><sys_id>5a0e2bf483262610a6adb955eeaad326</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New section 1" display_value="New section 1" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">950b27f083262610a6adb955eeaad396</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-07-03 04:42:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>3</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-07-03 04:42:24</sys_created_on><sys_id>520e2bf483262610a6adb955eeaad327</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New section 1" display_value="New section 1" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">950b27f083262610a6adb955eeaad396</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-07-03 04:42:24</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>state</element><position>4</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-07-03 04:42:24</sys_created_on><sys_id>5a0e2bf483262610a6adb955eeaad327</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New section 1" display_value="New section 1" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">950b27f083262610a6adb955eeaad396</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-07-03 04:42:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.end_split</element><position>5</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-07-03 04:42:24</sys_created_on><sys_id>520e2bf483262610a6adb955eeaad328</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New section 1" display_value="New section 1" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">950b27f083262610a6adb955eeaad396</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-07-03 04:42:24</sys_updated_on><sys_user/><type>.end_split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>reproval_reason</element><position>6</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-07-03 04:42:24</sys_created_on><sys_id>5a0e2bf483262610a6adb955eeaad328</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New section 1" display_value="New section 1" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">950b27f083262610a6adb955eeaad396</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-07-03 04:42:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>New section 1</caption><header>false</header><name>x_1387853_treina_0_matriculas</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-07-03 04:29:13</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>950b27f083262610a6adb955eeaad396</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1387853_treina_0_matriculas</sys_name><sys_overrides/><sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package><sys_policy/><sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope><sys_update_name>sys_ui_section_950b27f083262610a6adb955eeaad396</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-07-03 04:29:13</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>-261795470</payload_hash>
+        <record_name>Matrículas</record_name>
+        <reverted_from/>
+        <source>badff5ba8312a690a6adb955eeaad393</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-07-03 04:42:24</sys_created_on>
+        <sys_id>9e0e2bf483262610a6adb955eeaad32a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>197ce97cda10000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-07-03 04:42:24</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>560e2bf44c26261087bb52a4f824242a</update_guid>
+        <update_guid_history>560e2bf44c26261087bb52a4f824242a:-261795470,e73c237413262610ce15d200c9ae5614:103947997,150b67f0cd262610e00da0e2f544c31e:-261795470</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-07-03 04:42:32</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>0f2091c7619b416880dfe43bab713240</sys_id>
+        <sys_metadata>950b27f083262610a6adb955eeaad396</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>New section 1</sys_name>
+        <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
+        <sys_parent display_value="Matrículas">2bfc46fa8352a690a6adb955eeaad365</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_scope_delete display_value="">03860abcd16645578023a1f9a968b601</sys_scope_delete>
+        <sys_update_name>sys_ui_section_950b27f083262610a6adb955eeaad396</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_950b27f083262610a6adb955eeaad396">9e0e2bf483262610a6adb955eeaad32a</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-07-03 04:42:32</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_email">
+    <sys_script_email action="INSERT_OR_UPDATE">
+        <name>incident_script_2</name>
+        <new_lines_to_html>false</new_lines_to_html>
+        <script><![CDATA[var grMatricula = new GlideRecord('x_1387853_treina_0_matriculas');
+// `current` se refere ao registro da agenda que acionou o evento.
+grMatricula.addQuery('curso', current.sys_id);
+grMatricula.addQuery('state', 'IN', '1,3'); 
+grMatricula.orderBy('opened_by.name');
+grMatricula.query();
+var matriculadosList = '';
+while (grMatricula.next()) {
+    matriculadosList += ' - ' + grMatricula.opened_by.name + '<br/>';
+}]]></script>
+        <sys_class_name>sys_script_email</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-26 13:03:19</sys_created_on>
+        <sys_id>26866f1a836b6210a6adb955eeaad3f3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>incident_script_2</sys_name>
+        <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_update_name>sys_script_email_26866f1a836b6210a6adb955eeaad3f3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-26 13:03:19</sys_updated_on>
+    </sys_script_email>
+</record_update>

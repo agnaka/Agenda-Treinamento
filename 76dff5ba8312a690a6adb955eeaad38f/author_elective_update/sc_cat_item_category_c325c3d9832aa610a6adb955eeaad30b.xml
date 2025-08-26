@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="DELETE">
+        <sc_cat_item display_value="Matrícula Treinamentos">1e430319832aa610a6adb955eeaad3e4</sc_cat_item>
+        <sc_category display_value="Treinamentos">b260cb15832aa610a6adb955eeaad367</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-07-04 15:00:49</sys_created_on>
+        <sys_id>c325c3d9832aa610a6adb955eeaad30b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Treinamentos.Matrícula Treinamentos</sys_name>
+        <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_update_name>sc_cat_item_category_c325c3d9832aa610a6adb955eeaad30b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-07-04 15:01:02</sys_updated_on>
+    </sc_cat_item_category>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</application>
+        <file_path/>
+        <instance_id>b5c4b5ccff896254c80bf8e4fc4fd9b7</instance_id>
+        <instance_name>dev330130</instance_name>
+        <name>sc_cat_item_category_c325c3d9832aa610a6adb955eeaad30b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category"><sc_cat_item_category action="INSERT_OR_UPDATE"><sc_cat_item display_value="Matrícula Treinamentos">1e430319832aa610a6adb955eeaad3e4</sc_cat_item><sc_category display_value="Treinamentos">b260cb15832aa610a6adb955eeaad367</sc_category><sys_class_name>sc_cat_item_category</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-07-04 15:00:49</sys_created_on><sys_id>c325c3d9832aa610a6adb955eeaad30b</sys_id><sys_mod_count>1</sys_mod_count><sys_name>Treinamentos.Matrícula Treinamentos</sys_name><sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package><sys_policy/><sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope><sys_update_name>sc_cat_item_category_c325c3d9832aa610a6adb955eeaad30b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-07-04 15:01:02</sys_updated_on></sc_cat_item_category></record_update>]]></payload>
+        <payload_hash>-1100062313</payload_hash>
+        <record_name>Treinamentos.Matrícula Treinamentos</record_name>
+        <reverted_from/>
+        <source>8a3507d9832aa610a6adb955eeaad3f7</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-07-04 15:01:02</sys_created_on>
+        <sys_id>8a3547d9832aa610a6adb955eeaad339</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>197d5f489cc0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-07-04 15:01:02</sys_updated_on>
+        <type>Catalog Item Category</type>
+        <update_guid>0e3547d9622aa6102382ecb91dec6838</update_guid>
+        <update_guid_history>0e3547d9622aa6102382ecb91dec6838:-1100062313</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Treinamentos.Matrícula Treinamentos">e76f5e268313ea50a6adb955eeaad355</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-14 16:15:25</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_category">sc_cat_item_category</sys_db_object>
+        <sys_id>36eb5bd6e31a445e910723ed26ecc7a1</sys_id>
+        <sys_metadata>c325c3d9832aa610a6adb955eeaad30b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Treinamentos.Matrícula Treinamentos</sys_name>
+        <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_scope_delete display_value="">03860abcd16645578023a1f9a968b601</sys_scope_delete>
+        <sys_update_name>sc_cat_item_category_c325c3d9832aa610a6adb955eeaad30b</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_category_c325c3d9832aa610a6adb955eeaad30b">8a3547d9832aa610a6adb955eeaad339</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-14 16:15:25</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="5ea7c2368352a690a6adb955eeaad31e" label="Curso" max_length="40" name="x_1387853_treina_0_curso" type="collection">
+        <element display="true" label="Name" max_length="4000" name="name" type="string"/>
+        <element label="Description EN" max_length="10000" name="description_en" type="string"/>
+        <element label="Description PT" max_length="10000" name="description_pt" type="string"/>
+    </element>
+</database>
