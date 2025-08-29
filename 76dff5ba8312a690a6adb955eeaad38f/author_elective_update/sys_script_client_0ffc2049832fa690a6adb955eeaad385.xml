@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>false</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>curso</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Popular Nome Curso</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+
+   g_form.getReference('curso', function (agenda) {
+	if (agenda) {
+		g_form.setValue('nome_do_curso', agenda.curso);
+	}
+   });
+   
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-22 02:26:43</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0ffc2049832fa690a6adb955eeaad385</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>Popular Nome Curso</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_update_name>sys_script_client_0ffc2049832fa690a6adb955eeaad385</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-26 21:22:13</sys_updated_on>
+        <table>x_1387853_treina_0_matriculas</table>
+        <type>onChange</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</application>
+        <file_path/>
+        <instance_id>b5c4b5ccff896254c80bf8e4fc4fd9b7</instance_id>
+        <instance_name>dev330130</instance_name>
+        <name>sys_script_client_0ffc2049832fa690a6adb955eeaad385</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;false&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;curso&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Popular Nome Curso&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+
+   g_form.getReference('curso', function (agenda) {
+	if (agenda) {
+		g_form.setValue('nome_do_curso', agenda.curso);
+	}
+   });
+   
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-08-22 02:26:43&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;0ffc2049832fa690a6adb955eeaad385&lt;/sys_id&gt;&lt;sys_mod_count&gt;6&lt;/sys_mod_count&gt;&lt;sys_name&gt;Popular Nome Curso&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Treinamento" source="x_1387853_treina_0"&gt;76dff5ba8312a690a6adb955eeaad38f&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Treinamento"&gt;76dff5ba8312a690a6adb955eeaad38f&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_0ffc2049832fa690a6adb955eeaad385&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-08-26 21:22:13&lt;/sys_updated_on&gt;&lt;table&gt;x_1387853_treina_0_matriculas&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1381270605</payload_hash>
+        <record_name>Popular Nome Curso</record_name>
+        <reverted_from/>
+        <source>0eac012283a3a210a6adb955eeaad333</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-26 21:22:13</sys_created_on>
+        <sys_id>aeb811ae83a3a210a6adb955eeaad380</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198e84290af0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-26 21:22:13</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>26b811aef4a3a21070f5aa3630860d80</update_guid>
+        <update_guid_history>26b811aef4a3a21070f5aa3630860d80:1381270605,18bf200d082fa69049134540ffe735f1:-1343397312,758f68c9e12fa6906357135f101f09b5:-667914129,6b3fa8c9932fa690002a56e0c840a1c4:-1343397312,9ade64c9302fa6908c5a8dfd027d3e26:391555928,5eae24c9f42fa69054623e1cf24f4bc7:1059800023,967e20c9972fa690d52cbae90699502b:-18468150</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-26 21:23:54</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>03cd9414b8174756a761f516a9f551a4</sys_id>
+        <sys_metadata>0ffc2049832fa690a6adb955eeaad385</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Popular Nome Curso</sys_name>
+        <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
+        <sys_parent display_value="Matrículas">2bfc46fa8352a690a6adb955eeaad365</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_scope_delete display_value="">03860abcd16645578023a1f9a968b601</sys_scope_delete>
+        <sys_update_name>sys_script_client_0ffc2049832fa690a6adb955eeaad385</sys_update_name>
+        <sys_update_version display_value="sys_script_client_0ffc2049832fa690a6adb955eeaad385">aeb811ae83a3a210a6adb955eeaad380</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-26 21:23:54</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

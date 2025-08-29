@@ -8,35 +8,36 @@
         <global>true</global>
         <isolate_script>true</isolate_script>
         <messages/>
-        <name>Popular Nome Curso</name>
+        <name>Popular nome curso</name>
         <order/>
         <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
-   if (isLoading || newValue === '') {
-      return;
-   }
+    if (isLoading || newValue === '') {
+        return;
+    }
 
-   g_form.getReference('curso', function (agenda) {
-	if (agenda) {
-		g_form.setValue('nome_do_curso', agenda.curso);
-	}
-   });
-   
+    g_form.getReference('curso', function(cursoRef) {
+        if (cursoRef && cursoRef.curso) {
+            g_form.setValue('nome_do_curso', cursoRef.curso);
+			
+
+        }
+    });
 }]]></script>
         <sys_class_name>sys_script_client</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2025-08-22 02:26:43</sys_created_on>
+        <sys_created_on>2025-08-28 04:28:05</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
-        <sys_id>0ffc2049832fa690a6adb955eeaad385</sys_id>
-        <sys_mod_count>5</sys_mod_count>
-        <sys_name>Popular Nome Curso</sys_name>
+        <sys_id>2901840f83e32610a6adb955eeaad36b</sys_id>
+        <sys_mod_count>19</sys_mod_count>
+        <sys_name>Popular nome curso</sys_name>
         <sys_overrides/>
         <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
-        <sys_update_name>sys_script_client_0ffc2049832fa690a6adb955eeaad385</sys_update_name>
+        <sys_update_name>sys_script_client_2901840f83e32610a6adb955eeaad36b</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-22 02:32:02</sys_updated_on>
+        <sys_updated_on>2025-08-28 05:17:07</sys_updated_on>
         <table>x_1387853_treina_0_matriculas</table>
         <type>onChange</type>
         <ui_type>0</ui_type>

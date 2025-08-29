@@ -2,13 +2,12 @@
     <sys_hub_flow action="INSERT_OR_UPDATE">
         <access>public</access>
         <acls/>
-        <active>false</active>
+        <active>true</active>
         <annotation/>
-        <attributes>browserActivatedIn=firefox,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <attributes>browserActivatedIn=firefox,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=261507000,viewActivatedIn=naturalLanguage</attributes>
         <authored_on_release_version>27000</authored_on_release_version>
         <callable_by_client_api>false</callable_by_client_api>
         <category/>
-        <compiler_build/>
         <copied_from/>
         <copied_from_name/>
         <description/>
@@ -16,21 +15,20 @@
         <flow_priority>MEDIUM</flow_priority>
         <generation_source/>
         <internal_name>notificacao_diaria_de_matriculas</internal_name>
-        <label_cache>[{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item.curso","label":"2 - For Each➛Agenda Record➛Curso","reference":"x_1387853_treina_0_curso","reference_display":"Curso","type":"reference","base_type":"reference","parent_table_name":"x_1387853_treina_0_agenda","column_name":"curso","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":[null]}},{"name":"87eeb727-0d7c-4703-8e15-71b2b9a070a2.Records","label":"4 - Look Up Records➛Matrículas Records","reference":"x_1387853_treina_0_matriculas","reference_display":"Matrículas Records","type":"records","base_type":"records","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":[null],"9cb6be8a-d43e-40ba-9152-30ead6d01e1f":["items"],"0abb5715-412c-4646-b3de-26519d511851":["items"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item.curso.name","label":"2 - For Each➛Agenda Record➛Curso➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"x_1387853_treina_0_curso","column_name":"name","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":["ah_subject",null]}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item.instrutor","label":"2 - For Each➛Agenda Record➛Instrutor","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1387853_treina_0_agenda","column_name":"instrutor","usedInstances":{}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item","label":"2 - For Each➛Agenda Record","reference":"x_1387853_treina_0_agenda","reference_display":"Agenda Record","type":"reference","base_type":"reference","usedInstances":{"87eeb727-0d7c-4703-8e15-71b2b9a070a2":["conditions"],"23d449ee-f2a4-4577-b568-f7ded0842a42":["record"]},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"3c88eb01-7c5b-403e-87ea-01bd4b8e34d4.Records","label":"1 - Look Up Records➛Agenda Records","reference":"x_1387853_treina_0_agenda","reference_display":"Agenda Records","type":"records","base_type":"records","usedInstances":{"d0898f2a-e55f-44f6-87e5-375d114d0c15":["items"],"23d449ee-f2a4-4577-b568-f7ded0842a42":[null]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"flow_variable.listaalunos","label":"Flow Variables➛listaAlunos","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":[null],"0c33de09-8fa3-4326-8739-8bcef3013205":["listaalunos-0"]},"attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"e930949f-f450-486a-a1ad-c64f5daf8188"}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item.instrutor.email","label":"2 - For Each➛Agenda Record➛Instrutor➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":["ah_to"]}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item.instrutor.name","label":"2 - For Each➛Agenda Record➛Instrutor➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":[null]}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item.data_do_curso","label":"2 - For Each➛Agenda Record➛Data do Curso","reference":"","reference_display":"Data do Curso","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1387853_treina_0_agenda","column_name":"data_do_curso","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":["ah_subject",null]}},{"name":"0abb5715-412c-4646-b3de-26519d511851.item.opened_by.name","label":"5 - For Each➛Matrículas Record➛Opened by➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","usedInstances":{"0c33de09-8fa3-4326-8739-8bcef3013205":["listaalunos-0"]},"attributes":{}}]</label_cache>
-        <latest_snapshot/>
-        <master_snapshot/>
+        <label_cache>[{"name":"0abb5715-412c-4646-b3de-26519d511851.item.opened_by.name","label":"5 - For Each➛Matrículas Record➛Opened by➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","usedInstances":{"0c33de09-8fa3-4326-8739-8bcef3013205":["listaalunos-0"]},"attributes":{}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item.data_do_curso","label":"2 - For Each➛Agenda Record➛Data do Curso","reference":"","reference_display":"Data do Curso","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1387853_treina_0_agenda","column_name":"data_do_curso","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":["ah_subject",null]}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item.instrutor.name","label":"2 - For Each➛Agenda Record➛Instrutor➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":[null]}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item.instrutor.email","label":"2 - For Each➛Agenda Record➛Instrutor➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":["ah_to"]}},{"name":"flow_variable.listaalunos","label":"Flow Variables➛listaAlunos","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":[null],"0c33de09-8fa3-4326-8739-8bcef3013205":["listaalunos-0"]},"attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"e930949f-f450-486a-a1ad-c64f5daf8188"}},{"name":"3c88eb01-7c5b-403e-87ea-01bd4b8e34d4.Records","label":"1 - Look Up Records➛Agenda Records","reference":"x_1387853_treina_0_agenda","reference_display":"Agenda","type":"records","base_type":"records","usedInstances":{"d0898f2a-e55f-44f6-87e5-375d114d0c15":["items"],"23d449ee-f2a4-4577-b568-f7ded0842a42":[null]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item","label":"2 - For Each➛Agenda Record","reference":"x_1387853_treina_0_agenda","reference_display":"Agenda","type":"reference","base_type":"reference","usedInstances":{"87eeb727-0d7c-4703-8e15-71b2b9a070a2":["conditions"],"23d449ee-f2a4-4577-b568-f7ded0842a42":["record"]},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item.instrutor","label":"2 - For Each➛Agenda Record➛Instrutor","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1387853_treina_0_agenda","column_name":"instrutor","usedInstances":{}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item.curso.name","label":"2 - For Each➛Agenda Record➛Curso➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"x_1387853_treina_0_curso","column_name":"name","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":["ah_subject",null]}},{"name":"87eeb727-0d7c-4703-8e15-71b2b9a070a2.Records","label":"4 - Look Up Records➛Matrículas Records","reference":"x_1387853_treina_0_matriculas","reference_display":"Matrículas","type":"records","base_type":"records","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":[null],"9cb6be8a-d43e-40ba-9152-30ead6d01e1f":["items"],"0abb5715-412c-4646-b3de-26519d511851":["items"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item.curso","label":"2 - For Each➛Agenda Record➛Curso","reference":"x_1387853_treina_0_curso","reference_display":"Curso","type":"reference","base_type":"reference","parent_table_name":"x_1387853_treina_0_agenda","column_name":"curso","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":[null]}}]</label_cache>
+        <master_snapshot>17a7db93832ba610a6adb955eeaad363</master_snapshot>
         <master_snapshot_digest/>
         <name>Notificacao Diaria de Matriculas</name>
         <natlang/>
         <outputs/>
         <pre_compiled>false</pre_compiled>
-        <remote_trigger_id/>
+        <remote_trigger_id>1fa7db93832ba610a6adb955eeaad3a5</remote_trigger_id>
         <run_as>user</run_as>
         <run_with_roles/>
         <sc_callable>false</sc_callable>
         <show_draft_actions>false</show_draft_actions>
         <show_triggered_flows>false</show_triggered_flows>
-        <status>draft</status>
+        <status>published</status>
         <substatus/>
         <sys_class_name>sys_hub_flow</sys_class_name>
         <sys_created_by>admin</sys_created_by>
@@ -38,7 +36,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>ae12f39a83ab6210a6adb955eeaad3f1</sys_id>
-        <sys_mod_count>52</sys_mod_count>
+        <sys_mod_count>54</sys_mod_count>
         <sys_name>Notificacao Diaria de Matriculas</sys_name>
         <sys_overrides/>
         <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
@@ -46,12 +44,72 @@
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_update_name>sys_hub_flow_ae12f39a83ab6210a6adb955eeaad3f1</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-26 19:06:11</sys_updated_on>
+        <sys_updated_on>2025-08-29 14:32:19</sys_updated_on>
         <type>flow</type>
         <version>2</version>
     </sys_hub_flow>
     <sys_translated_text action="delete_multiple" query="documentkey=ae12f39a83ab6210a6adb955eeaad3f1"/>
     <sys_variable_value action="delete_multiple" query="document_key=ae12f39a83ab6210a6adb955eeaad3f1"/>
+    <sys_flow_timer_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <day_of_month>1</day_of_month>
+        <day_of_week/>
+        <name/>
+        <published_version/>
+        <run_period/>
+        <run_start>2025-08-29 14:32:19</run_start>
+        <sys_class_name>sys_flow_timer_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1fa7db93832ba610a6adb955eeaad3a5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:19</sys_updated_on>
+        <time>1970-01-01 10:00:00</time>
+        <timer_type>11</timer_type>
+        <trigger_definition/>
+    </sys_flow_timer_trigger>
+    <sys_flow_trigger_auto_script action="delete_multiple" query="name=Trigger:1fa7db93832ba610a6adb955eeaad3a5^sys_idNOT IN97a7db93832ba610a6adb955eeaad3a6"/>
+    <sys_flow_trigger_auto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_time/>
+        <max_drift/>
+        <name>Trigger:1fa7db93832ba610a6adb955eeaad3a5</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <run_as display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek/>
+        <run_period/>
+        <run_start>2025-08-29 14:32:19</run_start>
+        <run_time>1970-01-01 10:00:00</run_time>
+        <run_type>daily</run_type>
+        <script><![CDATA[sn_flow_trigger.FlowTriggerAPI.fireTimerTrigger('1fa7db93832ba610a6adb955eeaad3a5');]]></script>
+        <sys_class_name>sys_flow_trigger_auto_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:19</sys_created_on>
+        <sys_id>97a7db93832ba610a6adb955eeaad3a6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:19</sys_updated_on>
+        <time_zone/>
+        <trigger display_value="">1fa7db93832ba610a6adb955eeaad3a5</trigger>
+        <upgrade_safe>true</upgrade_safe>
+    </sys_flow_trigger_auto_script>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=ae12f39a83ab6210a6adb955eeaad3f1"/>
     <sys_hub_flow_stage action="delete_multiple" query="flow=ae12f39a83ab6210a6adb955eeaad3f1"/>
     <sys_flow_cat_variable_model action="delete_multiple" query="id=ae12f39a83ab6210a6adb955eeaad3f1^sys_idNOT IN2e12f39a83ab6210a6adb955eeaad3f4"/>
     <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
@@ -176,10 +234,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 17:55:38</sys_created_on>
         <sys_id>6879e4a283ef6210a6adb955eeaad3e5</sys_id>
-        <sys_mod_count>21</sys_mod_count>
+        <sys_mod_count>22</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-26 19:06:11</sys_updated_on>
+        <sys_updated_on>2025-08-29 14:32:17</sys_updated_on>
         <ui_id>189b6cdf-cfa2-4d25-8758-6eeb7f167443</ui_id>
         <values>H4sIAAAAAAAA/+1Uy27bMBD8F55tQa5tVfLNQBEgQNsAjZtLEQgrcWUTpUiGDzuu4X/vUg87MNIPKJAbd0juzgwHPDEdvAnebfTaObFVbPXrecKEihitT0xBi2zFpHAeQAalHZuwPa0iSksunJFwfLoi9U5IbnFoZcBSB4+WrU43W/5osJRQoaSLj94KtaXrglMFeVZ8ns+yfI5V9mmWQga8KpZLRAA+X+Z0brzYMVuPzN6lGwcR6MYR2vLIJ50wfPWoONLIBqTDCWtBcfDaHi+IReAPSl6BnVC+V9rCqxN/qHWepmk82SCJqwcfLmU5eDTao0WND8YLrXrEQyVH77QMrfrei4juYgNB+jfuBkf90ETWkcbAqXnc6cOPceCdUJ3AYVPqGuSlAk82VMGjiy8SxObGnB75evssKLGliWULxhBSGqv3optCpNtkK6lIGqkPxC4GKYE6KkzITUjuCP/SwU9gRZT7jdrQ5TjupxIvAe/js2MxT4tF0UybxTKdLvIMpjADPq2zRbPk0OSzPGfnztryJURRvUmDHWXvKB1wtRXGr4nCHgfl5+eY2356H+0uaf/KzEfEPyL+P0acYy0csdpECvfjPx43jhQcUb+FDtr+jnqu2PkvxQMc6REGAAA=</values>
         <workflow_reference/>
@@ -202,10 +260,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 14:04:33</sys_created_on>
         <sys_id>e384bb5e83ab6210a6adb955eeaad335</sys_id>
-        <sys_mod_count>54</sys_mod_count>
+        <sys_mod_count>55</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-26 19:06:11</sys_updated_on>
+        <sys_updated_on>2025-08-29 14:32:17</sys_updated_on>
         <ui_id>d0898f2a-e55f-44f6-87e5-375d114d0c15</ui_id>
         <values>H4sIAAAAAAAA/51STW/bMAz9Lzonhr+aOrkVGAr0sBVoi16GwqAlOhEmS6okJ3UN//dRsZMOPe5k85F8fE/kyEwfbB/8i7nzXu412/1+WzGpI0b/I9PQIdsxGbDzbMWOoPoYj2PBqwqbNFvf8ptmXaYFrqtbhHWaNaJsKixKUSZPyI0TfpqoVUhvFQyv/8/AD1IJh4tIC460BXRsN35LhcFiraBBRYMWBuqXgsJsK9ptlm55kW+KPE3zqsyaTdFkuSgAxYbqLp0Pi+lvbxDZKXRXXvpEFXm6YvgRUAukQS0ojyvWgRYQjBvYLrieAIcgHrUarhUHqQPRsVj74eUncWdpGgtbJEcc5+Q1rJeHnGF+MJLjow3S6BkJ0KilhxvVd/rXLD+uAFvoVbisgJDeEx/aqDmqWCS1zwdzeroMvJf67G9JKsNBXSMIwcmmD+jjGlBhR0R1B9ZKva+tM0d5biYtXbJXFCStMicaGs8tAR6FJ/REkNwT/uMMv4KT0cVPoqHm6ey+fu/j3NnHorieTVOB507acEd0R1zETW/xXmcmPx+GQC49DXyJ2MPlymNioCVL/i90Mu5PlPqFTX8Bt0Ef9S8DAAA=</values>
         <workflow_reference/>
@@ -228,10 +286,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 17:10:36</sys_created_on>
         <sys_id>f82f9c2683af6210a6adb955eeaad328</sys_id>
-        <sys_mod_count>39</sys_mod_count>
+        <sys_mod_count>40</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-26 19:06:11</sys_updated_on>
+        <sys_updated_on>2025-08-29 14:32:17</sys_updated_on>
         <ui_id>0abb5715-412c-4646-b3de-26519d511851</ui_id>
         <values>H4sIAAAAAAAA/51SwW7bMAz9F50TQ7a7OMmtwFCgh61AV/QyFAYt0YkwWdIkOaln+N9HxU469LiTzUfy8T2RI7N9dH0ML/Y+BHUwbP/zbcWUSRj9j8xAh2zPVMQusBU7ge5TPI7bCrGpimrNZSXWdxUv11vMv6yrvCmaHfCKQ5E9o7BehmmiVqmC0zC8/j+DOCotPS4iHXjSFtGz/fgpFQeHtYYGNQ1aGKhfSQrznWx3Od+JstiUBefF9i5vNmWTF7IElBuqu3Y+LqY/vUFip9DfeOmTVBR8xfA9opFIg1rQAVesAyMhWj+wffQ9AR5BPhk93CqOykSiY6n2Pag/xJ1zngpbJEcC5+QtrJeHnGFxtErgk4vKmhmJ0OilR1jdd+b7LD+tAFvodbyugJA+EB+6pDmpWCS1P472/Hwd+KDMxd+S1FaAvkUQo1dNHzGkNaDGjojqDpxT5lA7b0/q0kxauuygKchabc80NJ1bBiIJz+iJIHsg/OsFfgWvkotvREPN08V9/btPc2cfi+J6Nk0FQXjl4j3RnXARN72le52ZwnwYEoUKNPAlYY/XK0+JgZasxL/Q2fpfSeoHNv0FBUhZ9i8DAAA=</values>
         <workflow_reference/>
@@ -254,10 +312,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 14:25:39</sys_created_on>
         <sys_id>fc69731683eb6210a6adb955eeaad370</sys_id>
-        <sys_mod_count>59</sys_mod_count>
+        <sys_mod_count>60</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-26 19:06:11</sys_updated_on>
+        <sys_updated_on>2025-08-29 14:32:17</sys_updated_on>
         <ui_id>0c33de09-8fa3-4326-8739-8bcef3013205</ui_id>
         <values>H4sIAAAAAAAA/+1VTY+bMBD9K5XPgUICLMktUrXSSm1X6qZ76a7QgIfEqrFZbJJNEf+9YyDZVdSe20Nu+M3Y7735EB3Tra1bazZ6bYzYKrb68TxjQjmMvjumoEK2YlIYCyBbpQ2bsT19OfRD15VSH7I9NAJyif67tL7vugDyPL4JYy8K54UXJVHi5QuO3jyJwyWPwzCNQ19YrHxdo0Ke5UffEfb9UxsEiyJvPg4fSJxcmFrC8fEfUBc7IXmDU3FqaCjPYsNW3UXIHmvMJOQoSeGDbYTa0nXB6QRpsrxZhEm6wDyZhwEkwPNlHCMC8EWcUt7p4uBkfar1HxvgiAg0JwrdcKcnmDF8tag4EmUJ0uCMVaA4WN0cz0iDwO+VfAN2Qll6jbnkVyN+0dNpEAQus0QyV+AYPR+zqRkjXOy0KPC+tkKrEbGuI1NQy7ZSX0cTro1YQivtqY2EtIbew9qpdjImTeXDTh++nQhvhRoMTkGpC5DnE1gqQ95aNK4jrdhcFGdEPl+2BSVWxJhVUNeEZHWj92JgIdGVv5V08IcZ4+hWw4fCOfSpmuDfEv5pgB+nAfxCz9BlR/ddiZcW71zbcbkIltGy9MooDrwoTcCDELhXJFEZcyjTME1ZP5Q2e2mdqbFIUzmysaKUYIpG1HZNEvZ4dj6C5Lrvn91WjkrGxR2m7m/zc13g6wJfF/h/W2COhTCkcOPk3J3+wS5wpCESxXvooJufztsb1v8G9n+6hM0HAAA=</values>
         <workflow_reference/>
@@ -619,6 +677,640 @@
     </sys_hub_flow_variable>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_ae12f39a83ab6210a6adb955eeaad3f1"/>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_ae12f39a83ab6210a6adb955eeaad3f1"/>
-    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=ae12f39a83ab6210a6adb955eeaad3f1"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=firefox,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>notificacao_diaria_de_matriculas</internal_name>
+        <label_cache>[{"name":"0abb5715-412c-4646-b3de-26519d511851.item.opened_by.name","label":"5 - For Each➛Matrículas Record➛Opened by➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","usedInstances":{"0c33de09-8fa3-4326-8739-8bcef3013205":["listaalunos-0"]},"attributes":{}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item.data_do_curso","label":"2 - For Each➛Agenda Record➛Data do Curso","reference":"","reference_display":"Data do Curso","type":"glide_date","base_type":"glide_date","parent_table_name":"x_1387853_treina_0_agenda","column_name":"data_do_curso","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":["ah_subject",null]}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item.instrutor.name","label":"2 - For Each➛Agenda Record➛Instrutor➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"name","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":[null]}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item.instrutor.email","label":"2 - For Each➛Agenda Record➛Instrutor➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":["ah_to"]}},{"name":"flow_variable.listaalunos","label":"Flow Variables➛listaAlunos","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":[null],"0c33de09-8fa3-4326-8739-8bcef3013205":["listaalunos-0"]},"attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"e930949f-f450-486a-a1ad-c64f5daf8188"}},{"name":"3c88eb01-7c5b-403e-87ea-01bd4b8e34d4.Records","label":"1 - Look Up Records➛Agenda Records","reference":"x_1387853_treina_0_agenda","reference_display":"Agenda","type":"records","base_type":"records","usedInstances":{"d0898f2a-e55f-44f6-87e5-375d114d0c15":["items"],"23d449ee-f2a4-4577-b568-f7ded0842a42":[null]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item","label":"2 - For Each➛Agenda Record","reference":"x_1387853_treina_0_agenda","reference_display":"Agenda","type":"reference","base_type":"reference","usedInstances":{"87eeb727-0d7c-4703-8e15-71b2b9a070a2":["conditions"],"23d449ee-f2a4-4577-b568-f7ded0842a42":["record"]},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item.instrutor","label":"2 - For Each➛Agenda Record➛Instrutor","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1387853_treina_0_agenda","column_name":"instrutor","usedInstances":{}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item.curso.name","label":"2 - For Each➛Agenda Record➛Curso➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"x_1387853_treina_0_curso","column_name":"name","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":["ah_subject",null]}},{"name":"87eeb727-0d7c-4703-8e15-71b2b9a070a2.Records","label":"4 - Look Up Records➛Matrículas Records","reference":"x_1387853_treina_0_matriculas","reference_display":"Matrículas","type":"records","base_type":"records","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":[null],"9cb6be8a-d43e-40ba-9152-30ead6d01e1f":["items"],"0abb5715-412c-4646-b3de-26519d511851":["items"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"d0898f2a-e55f-44f6-87e5-375d114d0c15.item.curso","label":"2 - For Each➛Agenda Record➛Curso","reference":"x_1387853_treina_0_curso","reference_display":"Curso","type":"reference","base_type":"reference","parent_table_name":"x_1387853_treina_0_agenda","column_name":"curso","usedInstances":{"23d449ee-f2a4-4577-b568-f7ded0842a42":[null]}}]</label_cache>
+        <master>true</master>
+        <name>Notificacao Diaria de Matriculas</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Notificacao Diaria de Matriculas">ae12f39a83ab6210a6adb955eeaad3f1</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>17a7db93832ba610a6adb955eeaad363</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=17a7db93832ba610a6adb955eeaad363"/>
+    <sys_variable_value action="delete_multiple" query="document_key=17a7db93832ba610a6adb955eeaad363"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=17a7db93832ba610a6adb955eeaad363"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=17a7db93832ba610a6adb955eeaad363^sys_idNOT IN17a7db93832ba610a6adb955eeaad364"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>17a7db93832ba610a6adb955eeaad363</id>
+        <name>Notificacao Diaria de Matriculas</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>17a7db93832ba610a6adb955eeaad364</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=17a7db93832ba610a6adb955eeaad364"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=17a7db93832ba610a6adb955eeaad363"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=17a7db93832ba610a6adb955eeaad363"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=17a7db93832ba610a6adb955eeaad363"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=17a7db93832ba610a6adb955eeaad363^sys_idNOT INd7a7db93832ba610a6adb955eeaad38d"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Notificacao Diaria de Matriculas">17a7db93832ba610a6adb955eeaad363</flow>
+        <name>Daily</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>d7a7db93832ba610a6adb955eeaad38d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/21STWvcMBD9K0XnjZF3k6b1rRAWemgDyZJLCGYsjXcFo4/K8iZuyH/vyFaWfFToMm80b9576P5ZEHRIohE7Y1GshHEJowPaTQEZ3ZPR2KalZ8FpSD5OoklxxJXoo7c7tIEg8eMeaGDQR41RNLWUK3EEGvF2Gn5q5mIGBzazFr65y2X9/VKeyZrvF3nZSMmXu+pgSEd0orl/WIkAkWdTZn7+0DKZfAP6HLWSarPmI+X623ndfd109VpvAPGCCT84fa8l/cfvWyf4lNBp1Cebn8KICPra0XR6ceAsF9sWngbzFwtVxB5ZvMKleSpbbQaOclpgdfBG4XVIxrsFSdBRmVGeRut+Lw641tjDSOmuBMrIODAfhqw5qyiS+tuDf7x5Xbg1bjZYmuQV0KmClKLpxoRDThwJLRO1FkIwbt+G6I9mHmYttppjq3ryj7x0MHtXgcrCK44Iqi3jVzN8B9FkF7+YhodfZvftnzHvXXwUxe1imh+UULYGqXyiQUUT0g9ecHz9dS8P/wBMXZbqygIAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>daily</trigger_type>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=17a7db93832ba610a6adb955eeaad363^sys_idNOT IN53a7db93832ba610a6adb955eeaad38d,5fa7db93832ba610a6adb955eeaad38a,9ba7db93832ba610a6adb955eeaad389"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Notificacao Diaria de Matriculas">17a7db93832ba610a6adb955eeaad363</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>d0898f2a-e55f-44f6-87e5-375d114d0c15</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>53a7db93832ba610a6adb955eeaad38d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <ui_id>23d449ee-f2a4-4577-b568-f7ded0842a42</ui_id>
+        <values>H4sIAAAAAAAA/+1b3W7bNhR+FU7XlitLsmynV2myYAXaZmiC7qItBIqkYq6yqIlUEy8IsPs9woBhe4C9xPome5Id6seW48SVEjd1XF8lOiQPPx5+3zkSJb+9NDg19gyXDi0vCF08sBzbsayhPRoFzii0hoOR1SPU6BgxnjDomTIiUn39EUeZNlxeUms4GoY2Nlm/H5quG3rmcMD6pjPo017PpRbp9btcscnVFYyjXCYRnr4ph4OFjHlEUxYbe2/fd4wEpzCTYqmxd3mtqSnUCAcsgq6nOD1jCr2uIF9fgpom+poKkk1YrHxeGV+UDg7LFvT8EFpgkEZldQx2oVhMGcAJcSRZx5jgmGIl0unMkjJMj+NobhjzWIHLfSkF4VgxidSYITbBPELnXI0RRgWwrqH9XUj+K4BzbO0qZBADorHymHAKiIya2S9DCs3P583hIVb4RKUZUVk6i7TghMkimpSFOIvUQd1WdDhOFBdxMUThIKpGiyibxK+KIBozB7WdzCSAYYmOjV4sTA4LD0/G4vx1BfaIx3kUy6hEguBodhWeMJyS8RFnkd7qOJsE0LdjYKVSHmRKwwRSRNBrPo+fQ9VzQU8WsXwrJzhJeHzmJ6n4yPMJAf6kexbBRTeMxDmMl/ws7mKi19qF3cPdI7Af5uY3OOV64S/BDQy+6hhyKg8iLOV8+RB//5dMoy+CsQhHj/ZzwunBJOWJ2oepPrJysVedUnq90So+U3fO25rPufwu/J4zHAz7jq9SxmPsWz4+AyR4WWr7lb2d4BoAnAtOk+VmwKXYlmwv6mPRq6KhlFqvpdQKwpVKOwV5qSIDFMJCqoQ3U9fQWlTXLaraDDXNNNJYTouy+TLSAJJIv+B3ubZ88jtI5nNCsTwvCLygP3DmPByRkA6C0MMD4sx5dw7pNZ3g9IOfp9eaWnrLqigTRztNNMBSaQJScpRRhn6qQK3CWYokEAJyXHxdIYD0yVEe3ZlC7HsVo4KaSAkEmxlNoQTNIGnjvECpMVaISyRht7roVCBerqo2ooOmIkOTTCropqBlQXwLVc3dXN2VdCithzdy5VEIc/0C7K8uBHhObDz2lajJDrW4SezyWEKcgb/dnHtXV2hZtPd32E7vDZY+q4FiOQ6lrAEG7O81VZ9UxlLRzmpFFyVuSdC1kmZtrrgei3Y08IhPeE6IQvXrlxNdySlmLdCIkJqc1vAU1WDyitAHB8tI2hDavVuJ2jH60TG6t/LRnHkLPArWTekGs1eUfnaN00FrUvd3pP5GSN1fTSuyQCSZBT8zomrEfsGlwgjulCdYpZ/+IRlAQ5rKrW5hdBx8KnySpVLcdIz2paZpeZv0+VhVEjyZReqm6LWRore7YfrqSly/7PBKKoX2Yv4WdFrT3LvMshySII3ZVDyeTghLhVABBOZD3kjfGe+Kbuw40n9tD2MCMXpaXMSBTJ4WbmSCY0T0yqqRuUpACnotCY+idwaSahqxWXtBmT14SI54DC4NREQMDFWM8nzvq575kqE5B6pd5SuoWi8vQ+qrFMcyFOlkj4YeCV0rNHtsaJmu3SPmKHSI6WAbY+pa2PXsq6tqWavBw1QIYUJYouR8Cj/M4ny3JWACoJpVF9VA64GXUe4ek4rTypWW34/g/zltsswcillizv9i2I70c0P1KNmkE4C7UDOgQkSKJ+YcbP7wlxtPRXK9W4mq6msjEx2JFH2PyRgVFDxTT1FxYlu+wKjZn1dPtDWb1l0j1FAoUlX1rE9cjHqihzVwg9NUnDffhjzvmwRUo9oOWpjpvz//uAVnzdDtdjcMUbvYwq5X3vNtvat7yPpKxGjOyWWp+yEmmEKJaSBLnQHqWG/1hmJRyyr6bJEz6I900ShCWLk4hqKAZl1R5QclnHxgKQIjqlMUYr2gCbieaQH+b6KBIimbRe0xOQjxhhE35/NY5Nm83Pbffm+8L8U+tNu7mgF1SlNSdojLCldc7iOZYRRVd4CQe2MhERUov41DG1bGbJf0oZb3THfgYtN1AmoG2B6ZYX/kYY86zMHWIyhjTZexK2O3l7GDGT93JWxXwu5dwppIciNLWK6DLS5fdPOKELO9kRO6puu6wBcbD0w8DAPgS9/rW65LPdp7DEWo4TJ2Rej2IqTjoBmai3BXfbau+izu70OUoQai3Mgy1EoJj7EO7ZWmmx+jNqxEedga2jYjJsO2Y8IDODaDEI9MZxAMoMnteb3RIyhRTZfxTZUofY6OqiN0WStG+UP8fv4A374ULXrdnmJ059Rfj+YDJP4mVP86iX+RGRD0Fjx7hIn+s2l+4QXPLf2eCSwR1u9Rv7ubv+WXtAvjjqNPf//71/qKznrqwMak2bbJb3cfvuHJeJteZGxdxtyUNwy7JLZLYrsk9jBH2duXxNZ6zrxLRbtUtMmpaCvPNbcvJz3UmeM3nq52Z1/bf/a1dclhZWqozobueTx13U3rb/obfIg9+1lN8Rn20nfZ5df8YzWJrn3L/8PpyxfzL/kH9/xRjdfvO97uW/57/6omOac2TUWSlGtb8y9r3v8P1ZTyJ3ZGAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Notificacao Diaria de Matriculas">17a7db93832ba610a6adb955eeaad363</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>d0898f2a-e55f-44f6-87e5-375d114d0c15</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>5fa7db93832ba610a6adb955eeaad38a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <ui_id>87eeb727-0d7c-4703-8e15-71b2b9a070a2</ui_id>
+        <values>H4sIAAAAAAAA/+VXS27bMBC9iqG1bEiWZbvZFQkCFMgHSIJs0oCgSMomSksqSfkTw0fqKXqxDkVJFmwltVEHSNAlZ4acNzPvUdTT2uHUOXPG8cDzsB+OR54XBJ43HAYE+1EUDEnkRYPIcZ0EzxhEahwJBss5FrlZL5EfjEfjMEBaMp5g5KEZ1pKTXGAFcZSrTODVYxl+Db7fvyonmXJBJUucs6dn18mwhByaSedsveM6FKTAERMQ+lCi3AGtV1m9RIXP2q6a2zo31pFKaqB4rsOWmiWUAYYYC8VcZ4YTinUqV7VFMkxvE7E1THmi4UTHBC8Vf4G8Y8/ExQyqIsz66iUq+2TN8QXW+F7LnOhclqFkmnLClO0HZTHOhT5v2mzAbaZ5mtgttmy7OxX5LLmx7XDqA6qxgCVXAIJlplCDvCwjvp+mi7sK5SVPip6UTpESLOoV1jD2KNcGz9phgs3gICBDlvFkgjKZznmxGbDMehMBi14s0gUkVXyS9DAxwHvQV9y7BPtFYX7EkpsqruEY2AyAuACGIDtCleayaOUcEZGrwiFxouxZzsZ11EqdA9fUtnJoOfqZG9y2D2XFyDbNbCGSZ/orHDFnZXEb9yCdhN6WciRNKDcoVEMsJJcq/Z7DXrpeU2/8ZRz3cZeFYdwdDOJhdzxiYTcYhdT3B9Qjftjjms02m30d/cNJpxRdUXEluvNmyW1tKOW3Z7tqO6CUn38y+UEdn0mAkPzj6e94RdkW/EVWZPQmycItn1QqNbK9bOgqhZSMomi1L5Sm6zjmHwCqYv6t4WqnyNGKsyR+zJmgbd+dS+PY+e70/8/vzoekPQCiyE6PJ4InxSMCgL6XHry3L90vOzwr6LVVQ2HDiuyLAXd02nk5WgkHwKmUcA+5Ow8WTwvE6gtQUGb39q+MpQCCkwkg6J9GAOu6zLqRLT2v3o1mmlX8i4nHu/FAwcYGf9MmsKNy+sfm7G/2BRwcpeAm2azn4hXOnfiB+Yoi3fe8AqawtcyHrH7RgtMJ09vsVRRN9QKLH23+knGoGlRR3js8VgdvynbobyUKSkGSKRhe87Xqw4Np/w7xXWs+7go5AEvVjmu87NzVYFoRltcIKJ1Nitk075FvtbUk+eCET8gP+yWthtWqwWpmn+If73RCeP4DTrSys98QAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Notificacao Diaria de Matriculas">17a7db93832ba610a6adb955eeaad363</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>9ba7db93832ba610a6adb955eeaad389</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <ui_id>3c88eb01-7c5b-403e-87ea-01bd4b8e34d4</ui_id>
+        <values>H4sIAAAAAAAA/+VXXWvbMBT9K8FPG5hg10ma5a20FAZtA23py9YJ2ZYTbYrkSXI+Gvrfd2XJjkncLoF0tOwloPuhe+7VObLybe3R1Bt5w6wXBDjsD0+DIIqCYDCIEhzGcTRI4iDuxZ7vcTwjEKlxzAgs55gVZr1EYTQ8HfYjpCWhHKMA4QnhKYaYlKqc4dWDCz2r7MmUslQS7o2+PfpejiVsrYn0Rust177YGI4Jg9B7B24Lq17l9RKVPmu7aqZ1bqxDyNRACXyPLDUAJoAhw0wR35thwK+FXNUWSXA65mxjmFKuYUfPBC8VfYK6w8DEZQS6Soj11UvkRmTN2QXW+E7LItGFdKHJVNCEKDuPlGS4YPq8abMB41xTwW2KbdtmC1bM+I0dh1dvUJ0IWAoFIEhuGjXIXRvZ3VQsbiuUl5SXM3FOJhLM6hXWWtK40AbP2iOMzGAjNMN5TvkE5VLMaZkMWGbdCYNFN2NiAUUVnfAuTgzwLswVdy/BflGaH7Ckpotr2AaSARBlwBBkj1CJQpajnKOEFap0SMyV3ct79j21UucMK7XpHEaOfhcGt52D6xjZoZmURNJcn8EWc+Kae/b3kkc/2FAuETylBoVqaMQ0h1KBkkIq8b2APUj5m/7Ec2zrjiaqG5MJ5RymNs7uRYpXnz7/2M1M2jKhlzpnV3f/uvwx5V3OtpL3eXO4bQN3Qt+xXbVt4IQeHk3o0MdHkjoUf39KP1y7dgR/EXBy+irJ+hs+KSE1srNsKHhXVAfzfA8IFc/HhpmdePUSKkfzjBKWtn3PLo1j63t28n9+z94lyQFQiuzpUc4oLx8nAPSt2B+8fsV+2eJZSa8N90sb3Pa7GsAdLTpPBythDziVEu6gdufe4mmBWN33JWW27/rK6AQQHU0A0clxBLCu26wH2TLz6j1qTrOKfzLxeDseKNhICJ/bBHZQzfDQmifPuwKODlJwk2zWc/EC5478cH1Bkf5bXgFTSHX1kNUvWtB0QvSmehWVCr3A7Feb3zEOVQdVtvcGj+Deq7IdhBuJglKQJAoOr/kKDuF5tHuHhL41H3aF7IGlGsc1XnZuazCtCN01Akonk/JsmvfI19rqSN474oPx3X5Jq8Nq1WB1Zh/iv+PxhPD4B1eHm2suEQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=17a7db93832ba610a6adb955eeaad363"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=17a7db93832ba610a6adb955eeaad363^sys_idNOT IN1fa7db93832ba610a6adb955eeaad388,d3a7db93832ba610a6adb955eeaad388,d7a7db93832ba610a6adb955eeaad386,d7a7db93832ba610a6adb955eeaad387"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">3c69731683eb6210a6adb955eeaad370</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Notificacao Diaria de Matriculas">17a7db93832ba610a6adb955eeaad363</flow>
+        <flow_variables_assigned>listaalunos</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>0abb5715-412c-4646-b3de-26519d511851</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>1fa7db93832ba610a6adb955eeaad388</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <ui_id>0c33de09-8fa3-4326-8739-8bcef3013205</ui_id>
+        <values>H4sIAAAAAAAA/+1WwW7bMAz9lUHn2LMb23VyK1oUKLCtwNr1shUGLdGNMFlyJTltZvjfR8VOWnS777DepEdSfHykCQ/M9L7rvbs1Z87JB83W3+8XTOqA0XlgUrA1YwumoUU6Kek8gOq1cQRu6RTQD8PQKPNUbcFKqBXGr9zGcRgSqOv8NM2jLD3hUVZkRVQvBUYnRZ6uRJ6mZZ7G0mMbmw41iqrexSHhOP7ok2TJa/txf0DKKaTrFOzu/kFqvpFKWJxF6sCSn0fL1sMb0140KIvV6TItyiXWxUmaQAGiXuU5IoBY5iU9qKBGdVD17KDqX6X2uy6AzlupH+b7pzn85gAaKwKdZMHw2aMWSDwaUA4XrAUtwBu7OyIWQVxr9QJspPZTs1t4dvIX5SuTJAmeDVJtHCfr8VrNvZjg5gI8EJWe+97OrnxjJEc3qSKwgV7589fY5HDdeWn0FOJDF+doo/pWf5nkYMcHDq0npHdEArtQauA+F9LcbMzT1wPLS6n3qsxGZTio4w08aVf3PvAZWC9v38g8IX8IjQpbyli10HWEVJ01W7nPQqTb+EHRJd7PpcDwWcXAQ4UxtQDiS8Iv9vDdPLSf6RkKDum+afnY41UYIFwtk1W2aqImy5MoKwuIIAUR8SJrcgFNmZYlGxfM7dy5AudehKIOVY99KHOSbRaomjQOIdzKzp8RqS0etZhA0mEc78O3PXF7XwPva+B9Dfy3a0Agl4443waCV4f/gmDY0YBK/hp6MvZnqPYFG38D0MWr6GEIAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f02f9c2683af6210a6adb955eeaad328</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Notificacao Diaria de Matriculas">17a7db93832ba610a6adb955eeaad363</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id>d0898f2a-e55f-44f6-87e5-375d114d0c15</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>d3a7db93832ba610a6adb955eeaad388</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <ui_id>0abb5715-412c-4646-b3de-26519d511851</ui_id>
+        <values>H4sIAAAAAAAA/51TXW+jMBD8L34miI9eSPJWtapU6e4qpVVfThVa7CWxzticbZJyiP9+60Bo1cd7gh3vzs4MZmCm823n3Yu5dU4eNNv9eouY1AGj94FpaJDtmPTYOBaxE6gu1MOwKRCrIitWiSj46qZI8tUG02+rIq2yagtJkUAW75EbK9w40qiQrlXQv/4/Az9KJSzOIluwpM2jZbvhy5EUtCDdinqbJlueZ+s8S5Jsc5NW67xKM5EDijURKqhQUevj7O6LWd+3obSThBn4Ps/sF5QeQUSWRAzfPWqBtL4G5TBiDWgB3tie7bztCLAI4kmrfuk4Su2JjoXedyf/0sY0SUJjjWSI43S4lOWc4wTX9+Dhmai57+zcyo9GcnRTFAJr6JS/+4xNDU+tl0ZPIx4qdZ02qmv0zykJthBcPxshnSMR2AajQfrso34+mvP+qvJB6kso86EyHNRSgfdWVp0PegaGChsiKhtoW6kPZWvNSV6GSUsTHxQVca3MmZaGKxoDD8JjyhXiB8LvL/ArWBlc/CAaGh4j5np3p8C5Dy8UYvmnC0omZ7OHcoohjHArW39LC044yx3fwq2fuJdMuXQk4SVgj9d/JRz0dIMk/wydjf0dxH9g4z8VTFWmdQMAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">eb84bb5e83ab6210a6adb955eeaad334</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Notificacao Diaria de Matriculas">17a7db93832ba610a6adb955eeaad363</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>d7a7db93832ba610a6adb955eeaad386</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <ui_id>d0898f2a-e55f-44f6-87e5-375d114d0c15</ui_id>
+        <values>H4sIAAAAAAAA/51TXW+jMBD8L34miK9LSd6qVpUq3V2ltOrLqYoWe0msMzZnm6Qc4r/fOhBa9fGeYMe7szODGZjpfNt592JunZMHzba/3iImdcDofWAaGmRbJj02jkXsBKoL9TDkvCyxStLVDf9WrYokx1V5g7BK0koUVYl5IYp4h9xY4caRRoV0rYL+9f8Z+FEqYXEW2YIlbR4t2w5fjqSgBelG1Js02fA8W+dZkmRlkVbrvEozkQOKNREqqFBR6+Ps7otZ37ehtJOEGfg+z+wWlB5BRJZEDN89aoG0vgblMGINaAHe2J5tve0IsAjiSat+6ThK7YmOhd53J//SxjRJQmONZIjjdLiU+znHCa7vwcMzUXPf2bmVH43k6KYoBNbQKX/3GZsanlovjZ5GPFTqOm1U1+ifUxJsIbh+NkI6RyKwDUaD9NlH/Xw0591V5YPUl1DmQ2U4qKUC762sOh/0DAwVNkS0b6BtpT7sW2tO8jJMWpr4oKiIa2XOtDRc0Rh4EB5TrhA/EH5/gV/ByuDiB9HQ8Bgx17s7Bc59eKEQ93+6oGRyNnvYTzGEEW5l629pwQlnueNbuPUT95Ipl44kvATs8fqvhIOebpDkn6Gzsb+D+A9s/AfOvrM+dQMAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a479e4a283ef6210a6adb955eeaad3e5</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Notificacao Diaria de Matriculas">17a7db93832ba610a6adb955eeaad363</flow>
+        <flow_variables_assigned>listaalunos</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>d0898f2a-e55f-44f6-87e5-375d114d0c15</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>d7a7db93832ba610a6adb955eeaad387</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <ui_id>189b6cdf-cfa2-4d25-8758-6eeb7f167443</ui_id>
+        <values>H4sIAAAAAAAA/+1V247aMBD9Fz8DCgXSwBva1UortV2pS/elWkWTeAJWHTvrC2yK+PeOcRLQtuoX8OY5k5k553isHJn2rvHObvTaWrFVbPXzdcSEChidj0xwtmJsxBTUSCcprAOQXmlL4J5OGPNc2EZC+3JByp2Q3GDXsgFDHRwatjp+SJ1HQJYuP8+maTbDIv00TSAFXiwXC0QAPltk1FBCgbLnsO45/JOYa5sAWmeE2nbxl678uQe14YFOMmL47lBxJB4VSIsjVoPi4LRpB8Qg8CclL8BOKBeF1vBuxW+alyVJEr6skLSVnQ1DmHcWRbi6BwdExZfOm8ExLUq00RWOFXjp7q6x+MFT44RWscRBIftqLX2tvkU72NDg6ka8JRLYBKmBeyeket7pw/ee5YNQZ1e6pNQlyCECR94V3gU+R+bF5oPNEfnLaJRY08S8hqYhJG+M3ovzFCJdT7aSgkkl9YHYhSWcQBkUTugKYPJA+P0ZfgEjgtyv1IaKw7gfSrx5fAwLhMtZspwvq3E1XyTjeZbCGKbAx2U6rxYcqmyaZew0Yra1dxKsvRhFN5S/+SAz2tYZlEePQ0lpROPWRGqPnRen17D9kc/todweyu2h/OehcCyFJZ6bQOqx/7eEREtLKcpr6KDNr6Dwgp3+AH/f6D+lBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=17a7db93832ba610a6adb955eeaad363^sys_idNOT IN53a7db93832ba610a6adb955eeaad38f,57a7db93832ba610a6adb955eeaad38e,57a7db93832ba610a6adb955eeaad38f,5ba7db93832ba610a6adb955eeaad38e,5fa7db93832ba610a6adb955eeaad38d,5fa7db93832ba610a6adb955eeaad38e,d3a7db93832ba610a6adb955eeaad38e,d3a7db93832ba610a6adb955eeaad38f,d7a7db93832ba610a6adb955eeaad38e,dba7db93832ba610a6adb955eeaad38e,dfa7db93832ba610a6adb955eeaad38e"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>17a7db93832ba610a6adb955eeaad363</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{3c88eb01-7c5b-403e-87ea-01bd4b8e34d4.Records}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>53a7db93832ba610a6adb955eeaad38f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>be25abec-cee9-4985-97c0-e5cd6d250df4</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>17a7db93832ba610a6adb955eeaad363</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{flow_variable.listaalunos}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>57a7db93832ba610a6adb955eeaad38e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>6a0822ec-ea23-40aa-bfa9-37b7a0841619</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>17a7db93832ba610a6adb955eeaad363</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{87eeb727-0d7c-4703-8e15-71b2b9a070a2.Records}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>57a7db93832ba610a6adb955eeaad38f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>1aeaf912-a61d-4057-9492-7985e9f1662d</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>17a7db93832ba610a6adb955eeaad363</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{d0898f2a-e55f-44f6-87e5-375d114d0c15.item.curso.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>5ba7db93832ba610a6adb955eeaad38e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>24c52991-474a-43bd-ba29-f596a6d3e3a0</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>17a7db93832ba610a6adb955eeaad363</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{flow_variable.listaalunos}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>5fa7db93832ba610a6adb955eeaad38d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c4a00f36-b449-4c23-8178-154b9ade8d6a</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>17a7db93832ba610a6adb955eeaad363</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{d0898f2a-e55f-44f6-87e5-375d114d0c15.item.curso}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>5fa7db93832ba610a6adb955eeaad38e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>ff96c604-27f1-4f0d-b3c8-fe81781df970</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>17a7db93832ba610a6adb955eeaad363</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{d0898f2a-e55f-44f6-87e5-375d114d0c15.item.instrutor.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>d3a7db93832ba610a6adb955eeaad38e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>947933f0-b03c-457c-a57e-81803b97d3ce</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>17a7db93832ba610a6adb955eeaad363</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{d0898f2a-e55f-44f6-87e5-375d114d0c15.item.instrutor.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>d3a7db93832ba610a6adb955eeaad38f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>df6cf40f-1e80-421c-9f3c-3a2aad40a462</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>17a7db93832ba610a6adb955eeaad363</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{87eeb727-0d7c-4703-8e15-71b2b9a070a2.Records}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>d7a7db93832ba610a6adb955eeaad38e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>4750d681-441c-4429-bebd-e26f0b5edbf6</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>17a7db93832ba610a6adb955eeaad363</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{3c88eb01-7c5b-403e-87ea-01bd4b8e34d4.Records}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>dba7db93832ba610a6adb955eeaad38e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c87bbaa0-a200-46a4-a1af-2970e9dc3f83</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>17a7db93832ba610a6adb955eeaad363</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{d0898f2a-e55f-44f6-87e5-375d114d0c15.item.data_do_curso}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>dfa7db93832ba610a6adb955eeaad38e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>2e2693f4-4441-42a7-a8fb-ba565044d6d1</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=17a7db93832ba610a6adb955eeaad363^sys_idNOT IN1fa7db93832ba610a6adb955eeaad36e,9ba7db93832ba610a6adb955eeaad381"/>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=e930949f-f450-486a-a1ad-c64f5daf8188</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>listaalunos</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>listaAlunos</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Notificacao Diaria de Matriculas">17a7db93832ba610a6adb955eeaad363</model>
+        <model_id>17a7db93832ba610a6adb955eeaad363</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_17a7db93832ba610a6adb955eeaad363</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>1fa7db93832ba610a6adb955eeaad36e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=a2961afa-58d3-4ae5-ab37-a8f9998293c2</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>name</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Notificacao Diaria de Matriculas">17a7db93832ba610a6adb955eeaad363</model>
+        <model_id>17a7db93832ba610a6adb955eeaad363</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_17a7db93832ba610a6adb955eeaad363</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:18</sys_created_on>
+        <sys_id>9ba7db93832ba610a6adb955eeaad381</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_17a7db93832ba610a6adb955eeaad363"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_17a7db93832ba610a6adb955eeaad363"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>ae12f39a83ab6210a6adb955eeaad3f1</sys_id>
+        <latest_snapshot>17a7db93832ba610a6adb955eeaad363</latest_snapshot>
+        <compiler_build/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=ae12f39a83ab6210a6adb955eeaad3f1^sys_idNOT INeba7db93832ba610a6adb955eeaad3a8"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan/>
+        <plan_id>ae12f39a83ab6210a6adb955eeaad3f1</plan_id>
+        <snapshot>17a7db93832ba610a6adb955eeaad363</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 14:32:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>eba7db93832ba610a6adb955eeaad3a8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:32:19</sys_updated_on>
+        <trigger display_value="">1fa7db93832ba610a6adb955eeaad3a5</trigger>
+    </sys_flow_trigger_plan>
     <sys_flow_subflow_plan action="delete_multiple" query="plan_id=ae12f39a83ab6210a6adb955eeaad3f1"/>
 </record_update>

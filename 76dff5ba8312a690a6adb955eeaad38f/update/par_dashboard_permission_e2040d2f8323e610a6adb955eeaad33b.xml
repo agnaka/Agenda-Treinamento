@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission">
+    <par_dashboard_permission action="INSERT_OR_UPDATE">
+        <can_read>true</can_read>
+        <can_share>false</can_share>
+        <can_write>false</can_write>
+        <dashboard display_value="Treinamentos">821328af836fa610a6adb955eeaad35e</dashboard>
+        <group/>
+        <owner>false</owner>
+        <role display_value="x_1387853_treina_0.admin" name="x_1387853_treina_0.admin">bedff5ba8312a690a6adb955eeaad3d7</role>
+        <sys_class_name>par_dashboard_permission</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-29 22:25:45</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e2040d2f8323e610a6adb955eeaad33b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>821328af836fa610a6adb955eeaad35e</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_update_name>par_dashboard_permission_e2040d2f8323e610a6adb955eeaad33b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-29 22:25:45</sys_updated_on>
+        <user/>
+    </par_dashboard_permission>
+</record_update>
