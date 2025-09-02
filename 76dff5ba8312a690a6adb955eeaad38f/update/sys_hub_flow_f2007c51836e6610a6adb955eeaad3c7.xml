@@ -2,9 +2,9 @@
     <sys_hub_flow action="INSERT_OR_UPDATE">
         <access>public</access>
         <acls/>
-        <active>true</active>
+        <active>false</active>
         <annotation/>
-        <attributes>browserActivatedIn=firefox,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=4877662000,viewActivatedIn=naturalLanguage</attributes>
+        <attributes>browserActivatedIn=firefox,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=5165668000,viewActivatedIn=naturalLanguage</attributes>
         <authored_on_release_version>27000</authored_on_release_version>
         <callable_by_client_api>false</callable_by_client_api>
         <category/>
@@ -15,7 +15,7 @@
         <flow_priority>MEDIUM</flow_priority>
         <generation_source/>
         <internal_name>treinamento_lifecycle</internal_name>
-        <label_cache>[{"name":"c569f491-7061-4f44-a002-147d16e9bc43.Record.vagas_ocupadas","label":"2 - Look Up Record➛Agenda Record➛Vagas Ocupadas","reference":"","reference_display":"Vagas Ocupadas","type":"integer","base_type":"integer","parent_table_name":"x_1387853_treina_0_agenda","column_name":"vagas_ocupadas","usedInstances":{"ea9489f3-7e9a-4488-856c-11e5f6acc741":["vagas_ocupadas"]}},{"name":"c569f491-7061-4f44-a002-147d16e9bc43.Record","label":"2 - Look Up Record➛Agenda Record","reference":"x_1387853_treina_0_agenda","reference_display":"Agenda","type":"reference","base_type":"reference","usedInstances":{"ea9489f3-7e9a-4488-856c-11e5f6acc741":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.curso","label":"Trigger - Record Created➛Matrículas Record➛Curso","reference":"x_1387853_treina_0_agenda","reference_display":"Agenda","type":"reference","base_type":"reference","parent_table_name":"x_1387853_treina_0_matriculas","column_name":"curso","usedInstances":{"c569f491-7061-4f44-a002-147d16e9bc43":["conditions"]}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Matrículas Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1387853_treina_0_matriculas","column_name":"sys_id","usedInstances":{"2fa3624c-da0c-4a55-a791-937c260f34ab":["conditions"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Matrículas Record","reference":"x_1387853_treina_0_matriculas","reference_display":"Matrículas","type":"reference","base_type":"reference","usedInstances":{"206c8f17-6ca8-4417-952f-14b95a992cca":["record"],"cac7c4c2-db27-419f-97d4-5f7f32d41dab":["record"],"803831bf-7707-4ddf-8907-9876403d4843":["record"],"dfe487a9-dd17-44e0-9cbf-0384d1e50ef2":["record"],"0f5e9575-d9bb-4d93-8a86-8f5c663dc3f0":["record"],"e897641c-06da-49c0-ba21-c822a9f63486":["record"],"46cb7996-d313-44a2-972c-4d69cfaf78cb":["record"],"2e51528a-2f5a-4b49-9d9a-5eefc614c8da":["conditions"]},"attributes":{}},{"name":"Created_1.current.opened_by.manager","label":"Trigger - Record Created➛Matrículas Record➛Opened by➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"cac7c4c2-db27-419f-97d4-5f7f32d41dab":["approval_conditions"]}},{"name":"cac7c4c2-db27-419f-97d4-5f7f32d41dab.approval_state","label":"5 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"50e479df-7ffd-4d57-9636-bc205466a55c":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"dfe487a9-dd17-44e0-9cbf-0384d1e50ef2.record","label":"8 - Update Record➛Matrículas Record","reference":"x_1387853_treina_0_matriculas","reference_display":"Matrículas","type":"reference","base_type":"reference","usedInstances":{"05bdf28b-3726-4282-a392-91d0c4017923":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <label_cache>[{"name":"c569f491-7061-4f44-a002-147d16e9bc43.Record.vagas","label":"2 - Look Up Record➛Agenda Record➛Vagas","reference":"","reference_display":"Vagas","type":"integer","base_type":"integer","parent_table_name":"x_1387853_treina_0_agenda","column_name":"vagas","usedInstances":{"295131a9-3533-4d56-b0ed-bc87f56042d5":["condition"],"838ad9bd-b400-4afd-9ebf-c4082b14ddf0":["vagas"]}},{"name":"Created_1.current.opened_by.sys_id","label":"Trigger - Record Created➛Matrículas Record➛Opened by➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sys_user","column_name":"sys_id","usedInstances":{}},{"name":"Created_1.current.sys_created_by","label":"Trigger - Record Created➛Matrículas Record➛Created by","reference":"","reference_display":"Created by","type":"string","base_type":"string","parent_table_name":"x_1387853_treina_0_matriculas","column_name":"sys_created_by","usedInstances":{"5078b0de-5008-4a4d-bbf0-5945c6e8c172":["conditions"],"4f1780e0-8915-4bde-818e-a73ab766c4a3":["condition"]}},{"name":"Created_1.current.opened_by","label":"Trigger - Record Created➛Matrículas Record➛Opened by","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1387853_treina_0_matriculas","column_name":"opened_by","usedInstances":{}},{"name":"dfe487a9-dd17-44e0-9cbf-0384d1e50ef2.record","label":"14 - Update Record➛Matrículas Record","reference":"x_1387853_treina_0_matriculas","reference_display":"Matrículas Record","type":"reference","base_type":"reference","usedInstances":{"05bdf28b-3726-4282-a392-91d0c4017923":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"cac7c4c2-db27-419f-97d4-5f7f32d41dab.approval_state","label":"11 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"50e479df-7ffd-4d57-9636-bc205466a55c":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.opened_by.manager","label":"Trigger - Record Created➛Matrículas Record➛Opened by➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"cac7c4c2-db27-419f-97d4-5f7f32d41dab":["approval_conditions"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Matrículas Record","reference":"x_1387853_treina_0_matriculas","reference_display":"Matrículas","type":"reference","base_type":"reference","usedInstances":{"206c8f17-6ca8-4417-952f-14b95a992cca":["record"],"cac7c4c2-db27-419f-97d4-5f7f32d41dab":["record"],"803831bf-7707-4ddf-8907-9876403d4843":["record"],"dfe487a9-dd17-44e0-9cbf-0384d1e50ef2":["record"],"0f5e9575-d9bb-4d93-8a86-8f5c663dc3f0":["record"],"e897641c-06da-49c0-ba21-c822a9f63486":["record"],"46cb7996-d313-44a2-972c-4d69cfaf78cb":["record"],"2e51528a-2f5a-4b49-9d9a-5eefc614c8da":["conditions"],"51690f15-2913-4baa-9e44-cf02561b381f":["record"],"0c0dbf6e-9fa3-4581-9d62-7a1b5ff25cb7":["record"]},"attributes":{}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Matrículas Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1387853_treina_0_matriculas","column_name":"sys_id","usedInstances":{"2fa3624c-da0c-4a55-a791-937c260f34ab":["conditions"]}},{"name":"Created_1.current.curso","label":"Trigger - Record Created➛Matrículas Record➛Curso","reference":"x_1387853_treina_0_agenda","reference_display":"Agenda","type":"reference","base_type":"reference","parent_table_name":"x_1387853_treina_0_matriculas","column_name":"curso","usedInstances":{"c569f491-7061-4f44-a002-147d16e9bc43":["conditions"],"b741ba88-9795-4b29-84fa-e99a1e882ba8":["conditions"]}},{"name":"c569f491-7061-4f44-a002-147d16e9bc43.Record","label":"2 - Look Up Record➛Agenda Record","reference":"x_1387853_treina_0_agenda","reference_display":"Agenda Record","type":"reference","base_type":"reference","usedInstances":{"ea9489f3-7e9a-4488-856c-11e5f6acc741":["record"],"b1c98c72-674c-4eec-a01a-508f15d7177b":["record"],"838ad9bd-b400-4afd-9ebf-c4082b14ddf0":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c569f491-7061-4f44-a002-147d16e9bc43.Record.vagas_ocupadas","label":"2 - Look Up Record➛Agenda Record➛Vagas Ocupadas","reference":"","reference_display":"Vagas Ocupadas","type":"integer","base_type":"integer","parent_table_name":"x_1387853_treina_0_agenda","column_name":"vagas_ocupadas","usedInstances":{"ea9489f3-7e9a-4488-856c-11e5f6acc741":["vagas_ocupadas"],"b1c98c72-674c-4eec-a01a-508f15d7177b":["vagas_ocupadas"],"295131a9-3533-4d56-b0ed-bc87f56042d5":["condition"],"838ad9bd-b400-4afd-9ebf-c4082b14ddf0":["vagas_ocupadas"]}}]</label_cache>
         <master_snapshot>c6ed340783536e50a6adb955eeaad3cd</master_snapshot>
         <master_snapshot_digest/>
         <name>Treinamento LifeCycle</name>
@@ -23,12 +23,12 @@
         <outputs/>
         <pre_compiled>false</pre_compiled>
         <remote_trigger_id>46ed340783536e50a6adb955eeaad3f0</remote_trigger_id>
-        <run_as>user</run_as>
+        <run_as>system</run_as>
         <run_with_roles/>
         <sc_callable>false</sc_callable>
         <show_draft_actions>false</show_draft_actions>
         <show_triggered_flows>false</show_triggered_flows>
-        <status>published</status>
+        <status>draft</status>
         <substatus/>
         <sys_class_name>sys_hub_flow</sys_class_name>
         <sys_created_by>admin</sys_created_by>
@@ -36,7 +36,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>f2007c51836e6610a6adb955eeaad3c7</sys_id>
-        <sys_mod_count>12</sys_mod_count>
+        <sys_mod_count>40</sys_mod_count>
         <sys_name>Treinamento LifeCycle</sys_name>
         <sys_overrides/>
         <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
@@ -44,7 +44,7 @@
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_update_name>sys_hub_flow_f2007c51836e6610a6adb955eeaad3c7</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:03:42</sys_updated_on>
+        <sys_updated_on>2025-09-02 00:00:22</sys_updated_on>
         <type>flow</type>
         <version>2</version>
     </sys_hub_flow>
@@ -79,19 +79,19 @@
         <trigger_definition/>
     </sys_flow_record_trigger>
     <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
-        <active>true</active>
-        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <active>false</active>
+        <data>{"run_on_extended":"false","run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any"}</data>
         <identifier>f2007c51836e6610a6adb955eeaad3c7</identifier>
         <runner>FDTriggerRunner</runner>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2025-08-29 15:03:42</sys_created_on>
-        <sys_id>5bdedfdb832ba610a6adb955eeaad319</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_created_on>2025-09-01 23:03:47</sys_created_on>
+        <sys_id>818968e883bb6210a6adb955eeaad3b3</sys_id>
+        <sys_mod_count>4</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:03:42</sys_updated_on>
+        <sys_updated_on>2025-09-02 00:00:23</sys_updated_on>
         <trigger display_value="">46ed340783536e50a6adb955eeaad3f0</trigger>
     </sys_trigger_runner_mapping>
-    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=f2007c51836e6610a6adb955eeaad3c7^sys_idNOT IN5bdedfdb832ba610a6adb955eeaad319"/>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=f2007c51836e6610a6adb955eeaad3c7^sys_idNOT IN818968e883bb6210a6adb955eeaad3b3"/>
     <sys_hub_flow_stage action="delete_multiple" query="flow=f2007c51836e6610a6adb955eeaad3c7"/>
     <sys_flow_cat_variable_model action="delete_multiple" query="id=f2007c51836e6610a6adb955eeaad3c7^sys_idNOT INf6003491836e6610a6adb955eeaad397"/>
     <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
@@ -297,7 +297,29 @@
         <trigger_outputs/>
         <trigger_type>record_create</trigger_type>
     </sys_hub_trigger_instance_v2>
-    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=f2007c51836e6610a6adb955eeaad3c7^sys_idNOT IN228d9dde83af2210a6adb955eeaad398,228d9dde83af2210a6adb955eeaad39f,7102a19683ef2210a6adb955eeaad328,924e53db832ba610a6adb955eeaad379,aa8d9dde83af2210a6adb955eeaad39c,d24e53db832ba610a6adb955eeaad378,e28d9dde83af2210a6adb955eeaad39d,e68d9dde83af2210a6adb955eeaad39e,ea8d9dde83af2210a6adb955eeaad39b,f333f495836e6610a6adb955eeaad31d"/>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=f2007c51836e6610a6adb955eeaad3c7^sys_idNOT IN108928e883bb6210a6adb955eeaad3be,228d9dde83af2210a6adb955eeaad398,228d9dde83af2210a6adb955eeaad39f,2d1e775083f76210a6adb955eeaad3cb,423e50e8837b6210a6adb955eeaad3c9,4e3e50e8837b6210a6adb955eeaad3c7,7102a19683ef2210a6adb955eeaad328,924e53db832ba610a6adb955eeaad379,aa8d9dde83af2210a6adb955eeaad39c,d24e53db832ba610a6adb955eeaad378,e28d9dde83af2210a6adb955eeaad39d,e68d9dde83af2210a6adb955eeaad39e,ea8d9dde83af2210a6adb955eeaad39b,f333f495836e6610a6adb955eeaad31d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Notification">0d8dd9f10f11101051218e8ebc767e27</action_type>
+        <action_type_parent display_value="Send Notification">7eda5d710f11101051218e8ebc767ec1</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>0d8dd9f10f11101051218e8ebc767e27</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Treinamento LifeCycle">f2007c51836e6610a6adb955eeaad3c7</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>295131a9-3533-4d56-b0ed-bc87f56042d5</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 23:03:44</sys_created_on>
+        <sys_id>108928e883bb6210a6adb955eeaad3be</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 23:30:41</sys_updated_on>
+        <ui_id>0c0dbf6e-9fa3-4581-9d62-7a1b5ff25cb7</ui_id>
+        <values>H4sIAAAAAAAA/8WW307bMBTGXwXluqnipG0S7tAQEtIAiTFuJhSd2MdgyU1C4hS6ikfaU+zFdpykf1JaQIyxSx/bx+f7jn9xfiwcJZxDZyQiIWLJPMkY85g3Zj6LMMKUh5MQ/cgZOBlMkVaWyPNS0HgGuraBxeJLiWBQJGzI67LEzDw90bxQVaFhft0towi/U1rQvHP442bgFFBSRoOlc7jYmjLzAhMNKWraeJzzekpJD06PKcdbq13uvlyWu12+PYPGosueKBukKVsPGzj4aDATSKdJ0BUOnClkAkxezlcRUi0uMr0O3KnMtEqn8Fipn5Q/8O06iSSNdy6shknn0NKcXHG8KIzKszZiINVL53JdT7PzVoL1FiXU2mx4W1eUDwtbsy3ClDUVJL/d5Q+Xy/NOVNao66rVOQe9GoExpUprg5VtR62udtnThr/ubAxqbBZOoShUdpsUZT5TzXlU/XR4q2kwlDp/oDIrdZsNgVupQzIVhicUP27C11Aqq/uM0tBme+b3TN3XeGobL5gXBrHH3dAfB+7I4+CmkUhdSH05Ho0m0SRlzlPjcXJfW3mtW50vSWNt42vS3AdaWvFSFeaIiplh58bToKMiYi/ds8BfX6uNnGsyHhMWRGE0DhJTosog8cgdspnXGqrnhJzR3O9fy8n3wXJl6zg4b+t4q4be5j2aOlx6sY4W/8Noibz/Q0tX0d/j0rOnT0uvM58CC0/TVKYYuyzl3B2FGLmRD6GLY48H0g88L5SvwvIaIqOXr9fGw5HlRknFoWnZGhIRTkTMYowCkL7PPJiASOPxGBFABP5kNycNQwdH1jcQ8G5cVs1evSyvy1nuPe/r2a2yw6bcOKejJniZmvYD/p4npppXOLP9wykonbQ3Zw9JWxr2U7UvaQ81kBK5/RGQCrWg+5M0ez7hveq5ThhStmcAbvb63/F39bzhFZqkMyCxCRKZl/QO0KpGyza2o5hhGPiRG098whaDsZuKIHAZYUxQoPTFR7xxN38ArQ+fTPsJAAA=</values>
+    </sys_hub_action_instance_v2>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
         <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
@@ -307,18 +329,18 @@
         <display_text/>
         <flow display_value="Treinamento LifeCycle">f2007c51836e6610a6adb955eeaad3c7</flow>
         <generation_source/>
-        <order>5</order>
-        <parent_ui_id/>
+        <order>11</order>
+        <parent_ui_id>8623886c-072f-496a-a8d8-9c158c15e751</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 03:04:45</sys_created_on>
         <sys_id>228d9dde83af2210a6adb955eeaad398</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>26</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:04:20</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:30:41</sys_updated_on>
         <ui_id>cac7c4c2-db27-419f-97d4-5f7f32d41dab</ui_id>
-        <values>H4sIAAAAAAAA/+1Y0W7iOBT9lcrPlHUISQNvVVGlWe3MSG1nXkoVGecGPDIOEzudsohP2q/YH9ub2CEZaBnYZR66nRck33vtnHtyTmxzvyIiIUNyEaU9GAx6dOJR6lMaBZxGPkz8i/DCZ5ySDlFsDliZA8/yBMePTBZlYLW6yoEZSGKvy4s8B2XWa8wnQi8kW352ZRjhMyETzJPh/UOHLFiOKxrIyXC1lToUkmQTkFh6U2PaxmiWi3KcZLyYI65Y1ME/3MyRy5y9G2EGJ5VwaIfAkwGVAOJImdTQIXOmEmayfEmGJi8wgD0nH5VcbipmQhnb55w9afEnPtjvlXUpYGPccbAZxo4fG05HzLBbXJmbIt/QlQkO2lKSQMoKaa7aMVvwcWFEpuwUwyaynp3JYq4+WELIZoHW6yg0goBF2WeJ3LaV3s6ybzc1yGuhKkZcizLjTG5GzJhcTApTwlkRkFBRPGeLhVDTeJFnj6KajFDm3anEQTeV2Td8phZT1WW8xN1FVln3GuOjKvyZ5aJs4j0ug5PXHaKX+koyrZtWkMP4a1EisY25FuKKBUtBOY/nYmEu8SmP4DCvO07uE75XW7yRkl2uUftT7PnRRRT4sclBKBZT7Bh54AVi3FX9e8z9/VedPM4AB4CsDXDnUG6BdvKvhnGV+1791bSzDzbhxO/tF7+LNOq3snlG/BF9ReJ3bb169f9I+NAP/QB/LlKfej2PRhBGER9QxqMwDPp+oyFEgD0wGeOr1rh2Y4ETfNsPgFFL+9LhOLupcbwI0Mld44tR0y2p39ZBJ/PekTJ/+SPvhW9J6IW422LZRnZ4/jmOKB/3SYmvBbwrdRT2JuGARsl5ktLJeT/yg3PGgZ5D6AUQJCEPPP8nuIh6+77MSfSMSFMBsn1qqhO7ZmpljjPVAah2THXtYL0E11mqGj63g1Tzt3aQ01krovQ1eestnaD4XrFBayP5khW52uOAeCZ0pYwXndCqOM4RB4CsHfG7RbltiG3w/8YP/i8//P/90A/2Sq11ON+ommcqESVi3XKF/TKDvoEvwI2+VMtP98/csLsZQsTAZNlFKbEp5Ov1w66D/uNqx7ntAAo2F/ZCgv4RJc5rzTnPTWr7rTkduqTzXP9UV/hXZrm3co/he7WWDhptJQUShHJv/2M1Jhb2mAzHRGUKxqQzJmVVXIqrCmMFgtskqthqtV7bSJEzt4DXGjazE7bUVaXmM0hQm1X0u0hcmcHFT/GH2QGc1P4bFXA2sqTs0lRfo2qclhexs9fduoJqpd/uRHvPC0625/V/2e8Ul6Z4c63ADQ2/fif05MM/dPj860UWAAA=</values>
+        <values>H4sIAAAAAAAA/+1Y0W7bOgz9lcLPaSbHsePkrbhFgQ13d0Db7aUpDFmmEw2K7MlW1yzIJ+0r9mOjbDlxk9YLulx0G/YSQKRIHpKHspSblcMTZ+KMwnQA4/GAxC4hHiGhz0joQeyNgpFHGXF6jqQLwJ0KWKYSXN9RoY1gtfpHAS0hidw+00qBLNdr1Ce8yAVdfrDbUMLmXCSodyY3tz0npwo9lqCcyWpHVS5ziASNQaDhecb0Ap2evD5HH4eibawvG7i78E0MXCfWe8SNEFUGD+k5cF+CTACjpVQU0HMWVCa0zNTSmZRKowCTTt5JsdzsmHNZ1oku6H3Bv6B7b2D2pYCZMVuEzTKyBWpqk3EG7/KSZ7KWlDQWTeEyoRfyvzoDU1pIqRZlq7S6QH+QG8gGRI0wvZpnny+beBdcVslZtCJjVGxWtCwVj3UJhekGCKhqsqB5zuUsylV2xytjhLLozwQu+qnIPmPMgs9knzKDu48Fov0LlJ9X4g9UcZPEW3SDxusq+eiTNnHrNCzgqMq5Thh3FUzxvDxDn3dgEa57lqgx62w923a6drfl6X3keuEo9L2oVMAljQjmh1kzLWixz9e3qPv2tVE+j7rXBsJJ1bfewfAfGO+nY3lbLSNZu7a0dbtpayWH8DYkL8Nbi+g3I+6POAvDwPPxZ5R6xB24JIQgDNmYUBYGgT/0tk3GeIiYigibVKDvLXuPeKBeYcXkrGHkAeAawzOL7uSyQfckbMvSogllGTo4GkPd4DelqObXO7WpJf/uduf/4bIJ917yTxpem+4HgzgYkzA5TVISnw5Dzz+lDMgpBK4PfhIw3/V+mv/E7Tr0kvARIqUcRPuS0Sj2x6Cled44XJhQDw7pA/DujcSFBfxUInYgquXOsX28oQgJeaGp+HMvHKyTDNA6vD9mWskO7kZzXlQtfZLDrR3H4vIB8BvjNzX+XSrvptXBZO8vk39hJg/9TirAI6cXy2TCDb6ixef6zIPiEj4CK4szuXx/88gjsJ8hRBTEyz5ygM5Arde3+9z/SW/Pm5PtTUYLKJpZOaBAm2eltessmJ2U7e3IGtlpGR7rlflyw/Jn3tdZJw/S8bbvicZyIFHbf4dMnRrk1JlMHZlJmDq9qWN2RYYQlRh3ILiNopKtVut1LdGKWgdua7m1TuiyqHYWbA4JkqqSPpDUTLfyY/4bc2UDnJwj7lfXvPWl+XHVNn/p6Nr+0UI2T4cmk7pyvP2d8Y/2nRn+HZydx0G0uVDjZwWPoGdP0+13og6I7VwUAAA=</values>
     </sys_hub_action_instance_v2>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Send Notification">0d8dd9f10f11101051218e8ebc767e27</action_type>
@@ -329,18 +351,84 @@
         <display_text/>
         <flow display_value="Treinamento LifeCycle">f2007c51836e6610a6adb955eeaad3c7</flow>
         <generation_source/>
-        <order>12</order>
+        <order>19</order>
         <parent_ui_id>d768a47b-fe5d-4c91-9339-9b2b1d820de7</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 03:04:45</sys_created_on>
         <sys_id>228d9dde83af2210a6adb955eeaad39f</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>26</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:04:20</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:30:41</sys_updated_on>
         <ui_id>e897641c-06da-49c0-ba21-c822a9f63486</ui_id>
-        <values>H4sIAAAAAAAA/9WW207jMBCGXwXluqnipG1S7hAVEhIHCVhuViia2GNqyU2C43DYikfap9gX23GSnqAcd1lpLz0+/fPPfHG+zz0lvF1vIBIhxpIFkjEWsGDIQpZgghmPRzGGidfzcpghrTTICyNofAu6doH5fN8gWBQp6/PaGMzt4yPNC1WVGh4uu2UU4VOlBc17u9+vel4Jhk60aLzd+ZOp90rSkKGmpWcLTU812ofSjUXB6xnpStUieNTtnHQzO4cTmqFNTg7reXhvMRdIOiToCnveDHIBtjAPywglLU5zvQpMVW7bRGdwX6kfdHMUunUSKTPembAcpp1BbVhOwMK5NTW3tVn6VSiOVeuJQAm1tvvrsXbBaWlVkbdbLGR6sbvQ9Sw/aR3xlges1aOuSASWLlGnnC6nLOT5tLg7W4g8UHljSZeiLjjo5QisNSqrrZMz92p1sc3tNrzdb9TYLJxBWar8Oi1Ncaua+0j9rH+tadCXurgjmZW6zvvAXap9qgT0Dyg+acKXYJTL+5iOoc3uzm+5uqnx0PWRYEEcjQPux+Ew8gcBBz9LROZDFsrhYDBKRhnzHnte9VDta6iqlWNUqvSmdgm3/nVOpY3ZjdNp03BuMzeqtHsk7xY7fx57HVsJe62Ro3DVt2tnrvi6T1mUxMkwSq1BlUMakF9kPK9J7XPOjmnu18/F5MeQe4fSBXIXTaNtV95R9yx2tL5356Sd6JgLP8hc26xbkEuC/wi5Lq0/Z27D603kNtz+J8TxLMtkhmOfZZz7gxgTPwkh9nEY8EiGURDE8hPEvcXZ4PXuXXvD8sIqqTg0RVyRJuKRGLMxJhHIMGQBjEBk4+EQEUBE4Wg7bA2IO3vOSRDw8WfubdUL5k42ZW9PpoNvhcAme2dr8Q696HX0WtI+89pRffHWlQ9noHTattILPD7J7S+z+ZKSDWBBSuTuP0Yq1IJ6Lm32fMnTKc8RDJ8euJtcDVs6N+HeKCwhTnc8g3u9nF/H9sXznqrQpp0tqTsglYWhZ4lWNRk+/SQMxgzjKEz88SikTwJGQz8TUeQz+kQQXihD8TWP8NVv9m0bveIKAAA=</values>
+        <values>H4sIAAAAAAAA/8WW307bMBTGXwXluqnipG0S7tAQEtIAiTFuJhSd2MdgyU1C4hS6ikfaU+zFdpykf1JaQIyxSx/bx+f7jn9xfiwcJZxDZyQiIWLJPMkY85g3Zj6LMMKUh5MQ/cgZOBlMkVaWyPNS0HgGuraBxeJLiWBQJGzI67LEzDw90bxQVaFhft0towi/U1rQvHP442bgFFBSRoOlc7jYmjLzAhMNKWraeJzzekpJD06PKcdbq13uvlyWu12+PYPGosueKBukKVsPGzj4aDATSKdJ0BUOnClkAkxezlcRUi0uMr0O3KnMtEqn8Fipn5Q/8O06iSSNdy6shknn0NKcXHG8KIzKszZiINVL53JdT7PzVoL1FiXU2mx4W1eUDwtbsy3ClDUVJL/d5Q+Xy/NOVNao66rVOQe9GoExpUprg5VtR62udtnThr/ubAxqbBZOoShUdpsUZT5TzXlU/XR4q2kwlDp/oDIrdZsNgVupQzIVhicUP27C11Aqq/uM0tBme+b3TN3XeGobL5gXBrHH3dAfB+7I4+CmkUhdSH05Ho0m0SRlzlPjcXJfW3mtW50vSWNt42vS3AdaWvFSFeaIiplh58bToKMiYi/ds8BfX6uNnGsyHhMWRGE0DhJTosog8cgdspnXGqrnhJzR3O9fy8n3wXJl6zg4b+t4q4be5j2aOlx6sY4W/8Noibz/Q0tX0d/j0rOnT0uvM58CC0/TVKYYuyzl3B2FGLmRD6GLY48H0g88L5SvwvIaIqOXr9fGw5HlRknFoWnZGhIRTkTMYowCkL7PPJiASOPxGBFABP5kNycNQwdH1jcQ8G5cVs1evSyvy1nuPe/r2a2yw6bcOKejJniZmvYD/p4npppXOLP9wykonbQ3Zw9JWxr2U7UvaQ81kBK5/RGQCrWg+5M0ez7hveq5ThhStmcAbvb63/F39bzhFZqkMyCxCRKZl/QO0KpGyza2o5hhGPiRG098whaDsZuKIHAZYUxQoPTFR7xxN38ArQ+fTPsJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Como rejeitado, desconta 1 vaga ocupada</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Treinamento LifeCycle">f2007c51836e6610a6adb955eeaad3c7</flow>
+        <generation_source/>
+        <order>16</order>
+        <parent_ui_id>50e479df-7ffd-4d57-9636-bc205466a55c</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 19:54:03</sys_created_on>
+        <sys_id>2d1e775083f76210a6adb955eeaad3cb</sys_id>
+        <sys_mod_count>21</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 23:30:41</sys_updated_on>
+        <ui_id>b1c98c72-674c-4eec-a01a-508f15d7177b</ui_id>
+        <values>H4sIAAAAAAAA/+1UTWvbQBD9K0Fny2i9km35FgiGHpqAW3JJgxjtjpyF1UpdrZy4xv+9oy/HSdPUBEMpVLcZ7bx5b/bt3O08Jb2FF6IMWMymgjPOJ0EwmYcsnfKUTSQHROaNPAM50kmLorCS4g3ouknsdiKaxlkYM38WTJkfZmHoA0H4LJxJNsU4FSEfr9q6/Z4qpapKDdvbHoAy4kFpadF4i7v7kVeCpV4OrbfYvfrltiUmGlLUVHhViDpH4y4+XRHGqTqG6tUg5LWwpgfFskdPVJOkXw0fFow8fHJoJFK7DHSFIy8HI8EVdustnK0pYRHkjdHbw4kHZVynNIenSv0g/DBozmVI0kQ/hUOY9BMahlMogTelU4XpMg5SPUyu0HVurjsJzWwxg1q7o9nWFeFh2VBuSHQMsy8PxeNq6LdUplXXs9WFAH2IwDmr0tph1VwHamyHkkNZKrNOSltsVFtMVPLxWlMwznTxSD0rtTZjEA3vMQ0IxkvKX7XpW7CqEfGZYKh434pPvtdN305GTzhpNbeCk/ai6GglrCrdJQFvsKe5H/VGTqP3DCDi5/s+wnw281PC+Hw2j3jiLCoDSZDAmpjAr7a9HPIfM+/Xpv3Fddf+VOovin8jpbfvi1zv3uhs7p3/Jff2jP4x+/7JtMHk3a11dNOtT6sjw25gDVVCq6oECdW3Ogi43O0ySf4FU2WFzRdpDCBmEfd5hLEfcs58kAL9CDDjcQwykuFbe/mc0B98I5gTIYcXHaXRydMaAJYKtazeGN/wSPoGyaZvcFjzZ3spbBq03/9tf8Ztf/8TyVvQWrgIAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Atualizar as vagas somando 1 (alterando as vagas máximas definidas)</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Treinamento LifeCycle">f2007c51836e6610a6adb955eeaad3c7</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>295131a9-3533-4d56-b0ed-bc87f56042d5</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:14:26</sys_created_on>
+        <sys_id>423e50e8837b6210a6adb955eeaad3c9</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 23:30:41</sys_updated_on>
+        <ui_id>838ad9bd-b400-4afd-9ebf-c4082b14ddf0</ui_id>
+        <values>H4sIAAAAAAAA/+1U32vbMBD+V4qf4yDFThrnrVACe1gL3ehLV8xZOiUCWfZkOW0W8r/v/CtNu64rJTAG89uddd993+nT3e0CLYNFEKNkPOEzEfEomjA2mcc8m0UZn8gIEHkwCizkSCcdisJJijdg6iax24npLFFxwsNzNuNhrOI4BIIIeXwu+QyTTMTR+Kat2++pUuqqNLC97QEoI9baSIc2WNzdj4ISHPXy6ILF7sUvvy0xNZChocLLQtQ5Wn/26ZIw3qtjqL4ZhLwU1vSgWPboqW6S9Kvhw9kowEePViK1U2AqHAU5WAm+cNtg4V1NCYcgr63ZHk6stfWd0hweK/2D8GPWnFNI0kQ/hUOY9hMahlNogdel14XtMh4yM0yuMHVurzoJzWxRQW380WzrivCwbCg3JDqG6su6eLgZ+i21bdX1bE0hwBwi8N7prPZYNdeBBtuh5FCW2q7S0hUb3RYTlXy8MhSMlSkeqGelV3YMouE9pgHBeEn5yzZ9C043Ij4TDBXvW/Hp97rp28noCaet5lZw2l4UHa2E06W/IOAN9jT3o97I2fQtA4jk6b6PMJ/M/JjyaH4+n0apd6gtpCyFFTGBX217MeQ/Zt6vTfuzq679e6k/K/6NlN6+z3K9e6cnc+/8L7m3Z/SP2fdPpmWTN7fW0U23Pq2ODLuBFVTfasYiudspSbYFW6nC5YtsPpmqqRRhligRxlximPCIhRMeK5YkCKjYa+v4BIgffBGYEw+PZx2T0btnMwAsNRpZvTKs4Un0DdJN3+Cw1E/2LviMtd//3X7C3X7/EwWjAQKmCAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>State = Aproved</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Treinamento LifeCycle">f2007c51836e6610a6adb955eeaad3c7</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>4f1780e0-8915-4bde-818e-a73ab766c4a3</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:14:26</sys_created_on>
+        <sys_id>4e3e50e8837b6210a6adb955eeaad3c7</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 23:30:41</sys_updated_on>
+        <ui_id>51690f15-2913-4baa-9e44-cf02561b381f</ui_id>
+        <values>H4sIAAAAAAAA/+1UwWobMRD9FaPzsux6bdfxrdQYekgCacklDUIrjW2BVrvVSo5d40/qV/THOtrVOo7TJiYYQqG6aUbz5r3RY+62RAoyIQMQSXqRjniWZlk/SfrjQZqPsjzti4wBpCQimhWALw3w0gi8r5hyPrDdfjLALAiaxtwZA9rudpgXsq4U29yGZxjhS6kE5snk7j4iFTOIaMGQyfYoZTcVUMVyUFg4LbkrELT3eYoYp7Ltqm86usf0fQ+8i4BOpQ9iyvNJk4jA2oIWgO3mTNUQkYJpwWxpNmRijcMAqhbXWm32L5ZS21Zpwda1/IH4g8S/mwNK42EK+ysNE+qGU0oO15WVpW4jluWqm1ypXKGvWgl+tjBnTtmD2boa8aDylD2JluH8y7J8uOn6zaRu1AW2quRM7W/MWiNzZ6H23wEKmqEUrKqkXtDKlCvZFCOVIl4ovMRzVT5gz1oudMy45x3jgFg8w/i0Cd8yI72IS4TB4l0jnn53vm8rIxCmjeZGMG0+Cp/W3MjKfkTgFQSauyjYNR++ZAB+8fjfB5iPll3TNBt/GA8zag1IzWiCSlE/d4rVz617iblfP7vk21z81fPoXbU8TtXwpPgvmoKPn8SCjYdns/H4nWwcGP1jPn7NvUn/xfV18NONYesD59YWN+03lySZyJ4b9Sj7RqdCgZgWei1qdDLnDmAmQYn6DyI6q4YGdBUa7Lfu2fyajpLm/F++Z1y+978B2T19bC0IAAA=</values>
     </sys_hub_action_instance_v2>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
@@ -351,24 +439,24 @@
         <display_text/>
         <flow display_value="Treinamento LifeCycle">f2007c51836e6610a6adb955eeaad3c7</flow>
         <generation_source/>
-        <order>4</order>
-        <parent_ui_id/>
+        <order>10</order>
+        <parent_ui_id>8623886c-072f-496a-a8d8-9c158c15e751</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 03:24:22</sys_created_on>
         <sys_id>7102a19683ef2210a6adb955eeaad328</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>26</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:04:20</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:30:41</sys_updated_on>
         <ui_id>46cb7996-d313-44a2-972c-4d69cfaf78cb</ui_id>
-        <values>H4sIAAAAAAAA/+VVy47aMBT9FeR1FCUEKMOuAiFVmoc0U7GZzkSOfQOWnEdth4EiPqlf0R/rTeKECNCUkWaDyia6L/ucw7nJ844ITiZkANzzb/wRC/wg6Htefzzwo1EQ+X0eUACfOCSlCWCnApYpjvGayqJM7HZTBdQAD32XFUpBavZ7rHOhc0m3C9uGGbYSkmOdTJ5fHJJThScaUGSyOypdCknSCCS2PjaYjjGabV7GPGNFgrhC0SRv7eTMVnrfZljBoRKO7zkENgZSDggkplKDQxKacmoytSUTowpMIGn+kMpt27ESqamJJnSjxS+8eeCVfTEgM2ZFaMPQClSn4xk19AlPZqZQrV6ZYKBrTTjEtJBm2s3VDQ+5EVlajxgayWY6k0WS3teKkPaAzv9RaAQBecmzRF7Tip9W2dtjA3Iu0koSS1FmjMo2osYoERWmhLMjIKHSOKF5LtJlmKtsLaphhJK4S4mBG8vsDe/UYpm6lJW4XVSVunPMz6r0gipRkrjDY3B47xC91VNJtT5QQQ3Dn0WJpCZmKYSVCpUEYeWEcpgpkZuveNUaLPC9Y00fDd9zGLs5GKpz5sH4m9APxl/GwyA0CkRKQw+5oyKsQLSnC3CHtT+/m+LHduECpM0ufK8ccB65XYeT3G13tndfF+wyDD9tGcbXtAyWxtVvw792wOu/+5btOKmyve74Xxt86/8oPC/g/df6eer6800fc/8FGBv3zwVIrs+AbqwPCaIzENYkjuxvi72FLbbfg0/bAX/kVb8r2oT/5rPw8heQY6g9DQkAAA==</values>
+        <values>H4sIAAAAAAAA/+1UwWobMRD9FaPzsux6bdfxrdQYekgCacklDUIrjW2BVrvVSo5d40/qV/THOtrVOo7TJiYYQqG6aUbz5r3RY+62RAoyIQMQSXqRjniWZlk/SfrjQZqPsjzti4wBpCQimhWALw3w0gi8r5hyPrDdfjLALAiaxtwZA9rudpgXsq4U29yGZxjhS6kE5snk7j4iFTOIaMGQyfYoZTcVUMVyUFg4LbkrELT3eYoYp7Ltqm86usf0fQ+8i4BOpQ9iyvNJk4jA2oIWgO3mTNUQkYJpwWxpNmRijcMAqhbXWm32L5ZS21Zpwda1/IH4g8S/mwNK42EK+ysNE+qGU0oO15WVpW4jluWqm1ypXKGvWgl+tjBnTtmD2boa8aDylD2JluH8y7J8uOn6zaRu1AW2quRM7W/MWiNzZ6H23wEKmqEUrKqkXtDKlCvZFCOVIl4ovMRzVT5gz1oudMy45x3jgFg8w/i0Cd8yI72IS4TB4l0jnn53vm8rIxCmjeZGMG0+Cp/W3MjKfkTgFQSauyjYNR++ZAB+8fjfB5iPll3TNBt/GA8zag1IzWiCSlE/d4rVz617iblfP7vk21z81fPoXbU8TtXwpPgvmoKPn8SCjYdns/H4nWwcGP1jPn7NvUn/xfV18NONYesD59YWN+03lySZ6D836lH2jU6FAjEt9FrU6GTOHcBMghL1H0R0Vg0N6Co02G/ds/k1HSXN+b98z7h8738DwHSYpS0IAAA=</values>
     </sys_hub_action_instance_v2>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
         <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
         <attributes/>
-        <comment/>
+        <comment>Somando uma vaga ocupada</comment>
         <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
         <display_text/>
         <flow display_value="Treinamento LifeCycle">f2007c51836e6610a6adb955eeaad3c7</flow>
@@ -379,12 +467,12 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-29 15:01:10</sys_created_on>
         <sys_id>924e53db832ba610a6adb955eeaad379</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>23</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:04:20</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:30:41</sys_updated_on>
         <ui_id>ea9489f3-7e9a-4488-856c-11e5f6acc741</ui_id>
-        <values>H4sIAAAAAAAA/+VV207jMBD9FeTnpkqaSy9viAppJRYkWPGyi6KJPSmWHCdrO4Vu1H/fya1UgFiQeEGbN894xuccz4l/NkwKtmIRCj9YBgkPgzCc+f5sEQVZEmbBTISAGLAJ01Ag7TTISyNovQVVt4Gm4XGyzKNl4M39JPCiPIo8oBZeEM1FkOAy41E4ve7q9nuqFNJWCna3QwOK8HuphEHNVj/vJqwCQ2c5NGzVPEu9F6yCDBVtvR7RPkfvdlW7FiWvC9QulWPwYqhcD5mTb2vKUFELJ/AnDB8daoEEJAdlccIK0AJcaXZs5UxNAYMgrrTaHXbcS+16ogU8WvmHTo78dl+OxIwPIhyW6SBQH87X4OCGOnNXm4NepeRoe00E5lArd3Yc6zdcVU6Wui9xkKmxulR1oS97RdihwdF91JZAYNXybJH3tPKb+/LhegR5LnUnyUBRlRzUYQXOGZnVroXTMFTYaVxAVUm9SStTbmVXTFCK6UbRYpqr8oHOtHKjp8Bb3FNSFabnFF934VswsiXxndpQ8X7C7M6eKbD2iQppmP6uWyQ9sYFC2qnQSZB2k9AWcyMrd0pHbXEAvp8MdsjityaML58G6qjnkyUe0yBczBdxmDqDUkPqp7AhJPBy+E/H+Mcs8A6AowV+dBf/OuDBBS9iF8e1J5d9YvBA/GkeWHwlDww0vrwJ/jX6/uzNn+vRJHXTbo/GfgsbsCn9NysQYH/Vvh+KpskFuQC0zUtTrOJMzJfCz7wYM/SiOc68ZRJyD7JwlvA4Qh6/+kZ8ZuuPOe0deoxOO5eohH1FoNFmWBAnh2kv2DOrDcmT2yF5eHI+zW9B4nffF3Ldf/Py3P0FqRsmbYoJAAA=</values>
+        <values>H4sIAAAAAAAA/+1UTWvbQBD9K0Fny2itD1u+BUKghyaQllzSIEa7I2dhtVJXKyeu8X/vSFo5TpqmJhhKobrNaOfNe7Nv527rSeEtvQhFwFKW8JCF4SwIZouI5UmYs5kIAZF5E09DiXTSIK+MoHgNqu0S2y2Pk7SIUubPg4T5URFFPhCEz6K5YAmmOY/C6U1ft9tRpZBNrWBz6wAowx+kEga1t7y7n3g1GOpl0XjL7atfdlNjpiBHRYUXFW9L1Pbs0wVhHKtjrL4ZhbwW1vWgWDj0THZJ+tXxYcHEwyeLWiC1K0A1OPFK0AJsZTbe0pqWEgZBXGu12Z94kNoOSkt4auQPwo+C7lyBJI27KezDzE1oHE4lOV7XVlZ6yFjI1Ti5SrWlvhokdLPFAlplD2bbNoSHdUe5IzEwLL48VI83Y79LqXt1jq2qOKh9BNYambcWm+46UGE/lBLqWupVVptqLftiolJOV4qCaaGqR+rZyJWeAu94T2lAML2k/EWfvgUjOxGfCYaKd7347Hvb9R1kOMJZr7kXnPUXRUcbbmRtzwl4jY7mbuKMnMfvGYCnz/d9gPls5qeMhYv5Ig4za1BqyIIMVsQEfrXt+Zj/mHm/du3Prob2x1J/UfwbKc6+L3LOvfHJ3Lv4S+51jP4x+/7JtMHs3a11cNO9T5sDw65hBU1Gq6oGAc23NghCsd0WgvwLuikqUy7jXMxTEeR+jDn60RxnfpqE3Ic8nCU8jpDHb+7lU0J/8I1gSYQsng2UJkdPawS4lKhE88b4xkfiGmRr12C/5k/2UlgS9N//bX/CbX//E0O9ieq4CAAA</values>
     </sys_hub_action_instance_v2>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
@@ -395,24 +483,24 @@
         <display_text/>
         <flow display_value="Treinamento LifeCycle">f2007c51836e6610a6adb955eeaad3c7</flow>
         <generation_source/>
-        <order>8</order>
+        <order>14</order>
         <parent_ui_id>50e479df-7ffd-4d57-9636-bc205466a55c</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 03:04:45</sys_created_on>
         <sys_id>aa8d9dde83af2210a6adb955eeaad39c</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>27</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:04:20</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:30:41</sys_updated_on>
         <ui_id>dfe487a9-dd17-44e0-9cbf-0384d1e50ef2</ui_id>
-        <values>H4sIAAAAAAAA/+VWXW/aMBT9K8hPVEJRQqCj7Gkqq7SpH1I79aV0lokd8ObYme3QMpSftF+xP7brxAkIuo5KfanGC/K9vjfnHM4B7taIUzRGA0bD6CQ6TuIojvth2B8NotlxPIv6NCaMRaiHJMkY3NQsUZrCeUlE4Qrr9almxDKKoyAptGbSliX0KTe5IKtbfw0qyYILCn00vrvvoZxo2GiZRuP1TutQSILMmICr1w2mXYx2lbszVUmRAS7Mm+K5n5z4TufTBDow5OBEYQ+xR8skZQAkJcKwHsqIpMQqvUJjqwsoAGl6JcWqvbHg0tZEM/Jo+E948iB091IGzBIvQnvEXqC6nE6IJTewObGFbvVSPGGm1oSylBTCnm7X6gtXueVK1iOWzEQzrUSRyctaEdQu2Po8CgMgWO54OuQ1rfRmoR6uG5BnXFaSeIpCJUS0J2Kt5rPCOjhrxASrNM5InnM5x7lWS14NA5QsmAs4BKlQD/BMw+cyIInDHYCqJDiD+qQq3xLNHYkLWAPDZQ+ZlTkVxJgNFdAQ/ygckpqYp4ArFSoJcOUEN5xontsP8Kgl88DLnjf9bPicw5KTjaG2dm6M/4ijePRuNIyx1YxLgkPgDookBaDdD8AF9H7/apovy8IBSJssfKkc8DRyH4e92vn2bOeybvgwDF8tDKO3FAZP482n4V8ZCPvPfstuOamyvdnyv7HwrT8twjCmg6+aOYZEYHCCUbIu74fgoJmXZeMABk02zjgT1DxBqQkGywCsZbimuBMO3+zc+mb7a/FqCYmOw+r1hnLyv/xoNEUHese3rvTsBPhMd3aGOrXbOynFFRc8xFgo9R0XOa7/vgT+DXRwEplgzuxnVWhJxEdp9aobHb2fyr+s3SkHoHnWPQrAO9x2p2g6lVP0xHhgFjy13boDnpJ7i74pLjcLQEhDloy2/ijL8v4POKJvgFQKAAA=</values>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K8FPKQRjx0mXZk9jXWGDttCNvjSdUKzrRJsseZKcNgv+Sf0V+2O7suUkTT8WSmEMlpege3XPPefeg3y1CjgLxsEAWBQfxYdpEidJP4r6o0E8PUymcZ8lFCAOeoGkOeBNDanSDM8LKkoXWK3ea6AWGInDtNQapK0qzDNuCkGXl/4aRtI5FwzzwfjquhcUVCOiBR2MVzspuyyACDoFgYXHKi1zBO18PEaMfdm21Rct3V36rgeemUcn3AUx5fjEUS+AWwuSAbbLqDDQC3IqGbVKL4Ox1SUGUDU7l2K5vjHn0jZKc3pr+E/EH0TuXgYoLfVTWB+Jn1A7HMVTOC8sV7KJWDoV7eSUKHN51khws4WMlsJuzbY0iAeFo+xINAyzz3N1c9H2O+GyVufZCpVSsT5RazWflhaMWwcIqIeS06LgckYKrRa8LkYqeTgTeAgzoW6wp+EzGdLU8Q5xQDQ8wfhxHb6kmjsRpwiDxVUtnvwoXd9GhidMas21YFIvCq+aVPPCvkPgBXiaVc/bdTp8zgDp0WbfW5gby96SOBm9GQ0TYjVwSUmESlF/WgpqHlr3FHO/7trky1z8xfHonDU89tVwr/gJTd7H92LexsNXs/HoL9nYM/rHfPwn90b9Z5+vrU3XhjVbzjUWX9pJGUUJG3zV4PRQQXCFRskm/NC+e9W80NWQYycLnaZXb299LcAJB8HMI4JbW/sGZOEbrF/oV/N2fBjVv/8P9es91G3QUdxxnAs9W4Ee0J2dok7j007GSM2cDAkRSn0nZUGaL3ro/1C1G4gJZ2A/qVJLKj5Iq5fd+ODtRD4BuxMOccJ59yDEpXPbnQSTiZwEj5SHZs4z220yFns9APqmuNwA4CANXQBbu6Gqquvf343VIoIJAAA=</values>
     </sys_hub_action_instance_v2>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
         <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
         <attributes/>
-        <comment/>
+        <comment>Busca o sysID da agenda o curso que foi matriculado</comment>
         <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
         <display_text/>
         <flow display_value="Treinamento LifeCycle">f2007c51836e6610a6adb955eeaad3c7</flow>
@@ -423,12 +511,12 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-29 15:01:10</sys_created_on>
         <sys_id>d24e53db832ba610a6adb955eeaad378</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>24</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:04:20</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:30:41</sys_updated_on>
         <ui_id>c569f491-7061-4f44-a002-147d16e9bc43</ui_id>
-        <values>H4sIAAAAAAAA/+VYUW/iOBD+K1GeKZcQINC3VSuklfa20ra3L3sry4kdsNbYWdtpSxH//cZxAhGkQHRUarVPyOOx/c3M940dfqx9Rvxrn0yDaTadjiZxEERREIzHUYrDJInGaRIkeOj3fIGXFDwNTjiF4SPmhR0/ozCaxJNRhIyiTGAUIDyngmDwIUznHK++V66fanu6YJwoKvzrHz97fo4VbG2o8q/Xe1PnYuM4oRxcHypwe1jNKt8OUTnnbF+ay7yvbkIqYqEEPZ8+GwBMAUOGuaY9f4kBv5FqtbUoismd4DvDggkDO/rW+VmzFzh3Eli/jEJUKXVz2yGqUuTM2S02+N6oIjWFqlzThWQp1S4fhGa44OamaXMOd7lhUrglLmy3WvJiKb66dPjbDeqKgKXQAILmNlCLvAoju1/Ip281yhkTZU6qSS5TzLcjbIxiSWEsnrVPOV3CRmiJ85yJOcqVfGTlYsCy7M85DPoZl09wqGZz0cepBd6HvOL+DOy3pfk7VsxG8TdsA4sBEOPAEORKqGWhylQ+opQXupxQWGi3l7/p+XqlbzjWehc5pBz9Lixul4cqYuSSZpekiuXmE2zxSKvgNr1aHqOjFJzuKJdKQZhFoRsaATSIkX8LWEzW6xsgjaEEhf20UJBfY3+13GwOFXP+wo6SOh1PLambZkBtQVbiOrB9adugEld4MXENg+AjyQsOf3/q6q4Xl4ITognJUZKRHZ+0VAa5XDZUcyiHzjw/A0LN8zvLTC9ZvYaqonnGKCdtd8jMTuzdIYM/8w55lyQHQAS56jHBmSgfBAD0rdg/Okq9JNzjWUmvxo1hbVinhxrAnpHeS2clnAGnVsI9nO09ODwtEOt+X1Jmv9fXxkoA0cUEEA0uI4D1NsxtIltyXr8BbTVr/xfrj/f9gYKNBeGmTWCdzgy7njnYHAo46qTgJtnczO0rnLvwY/EVRfbesgUsYGl1HnL6RU+MzKnZnV57EWmeMP/VNl8xDtWFKsN7g4dnePTbJ2k8PFmGllA5lsP7WNEUyKERVhRlshAEVS/jHZFsJTOmtKmcDxvNNwr6EZ4EYXpmQb3S29t6d7yIT8dRp/Jz5tWBVKdpDwLxykC8bSDdwu7StIYXfJxeumnNMONlNeCjJ2+Ukyol1SuN60QhjzDizK52JqjwoqD+f9trk0Br+zuB9UN8QV++NaUUJ8MBHsdRGAZBGJA4mMRxOBkn2RjHw2ynUYS0SKGbws4ZUAW2RzU16joHh/3HtdSujeYMVDUFb6WwX9aD2HgWFtTXq2GdBl41lERKTrHY6ygPcE/8NavwV3wdvbuu8iH+TyrYw36mnak112/1bijYP4L9LuhnS7EJDQaTkKRXkziMr4YZGV9NCR5d4WkyiiNC02F2yafAz/8AUihuuKQVAAA=</values>
+        <values>H4sIAAAAAAAA/9VYW2/iOhD+K1GeKSchQKBvq1ZIK52zlXZ79qVbWU7sgHWMnbWdthT1v59xHAPlXspqu08o47l8M/PNxOFuHjISXoZkGA2L4bA3SKMoSaKo309yHGdZ0s+zKMPdsBUKPKWgaXDGKTw+YF7Z5ycUJ4N00EuQUZQJjCKEx1QQDDqE6ZLj2fdG9ZOX5xPGiaIivLy7b4UlVuDaUBVezteOzKykiOOMcjC/tZGDLxZG62jUr4w3s7AB/CMSzrVUxGKJWiF9MoCYQqgCc01b4RRDAkaq2UKiKCY3gi8FEyYMeAyt8pNmz+B+EFm9gkJaOXVni0fU1MiJ84lkOb0pDZPCSRxQdyh5NRVfXAK2urTAFTe+uiCpNPijpcVsQTSIim8T+fjVBxwxUafXHHKZY754wsYollWGatsLyukUHKEpLksmxqhU8oHVxoBl2h5zeGgXXD5CUM3Goo1zC7wNJcLtEciva/F3rJjN4h9wA8YAiHHoNnJF17JSdVUeUM4rXR8oLLTzFb7UtUI/K4vSZd3kh1yJQEHnipXmExg80CaVl5Yndm8vRYZLSuRSEGZj6hV265lGjPyowJjM51fQbUMJitt5paCaxv5q+fKyyfXjDU8bhqtVtMdmutV4W/rNWLySNWMRn20sulH0mwbDqOrjzcUhpruED9A9JntJQJb91lIZ5Cq3wvdNIp/M0BGjnLxa10eA88Y3lmxBNtuFtyFoYWOs7e3OH7+3PyQ9ARBBrt5McCbq1yYAPQ9ve3upkcVrPKjbv7KlrQzrfJO9ODAyeD59y9Z99fw9AqQ3/AaIgluHcgtwv1+9+4a6ydmom3TeRl0gzt18gX5RtS0F9rcj2zqv/2z18bo+sGvFIH65X1D/6rSY8VtjdmzMtdlM3jScq8xyJ9c7CHbmu9eOYWv9yumegGkTD7lhRY+MjKlZRvdaRJpHzP/bdt6wazFDdXrvvsfFe6/62co9jhVoCn1iJVwuFc2BChphRVEhK0FQc61c0sb2rWBKm0Z5c4d8paZSIpAwcoGZ0KDWDhba59gsR2TnDT8XgU+vwaADSC+o0wsW6b2tGDv2UfeMd7337KMRZrwuPXwelCu9o0pJtWMnHejanvYfubCOBBWfFdT7N9o2vm/dbAew/hHfmu/dOjnFWbeD+2kSx1EURySNBmkaD/pZ0cdpt1gOGkJa5LAWwXMBxAD3yBPBdzXaXC1uN578hwjs3L9GjYtj8Xrjayns12knNYEFDH0OPODDKTX7IpOSUyyW9Oz9toXxUf4zqdjtem2c6O9tTftVL/OK/SvYz4p+tqQY0KgziEl+MUjj9KJbkP7FkODeBR5mvTQhNO8Wp7+f7/8HoyJuZUIUAAA=</values>
     </sys_hub_action_instance_v2>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Send Notification">0d8dd9f10f11101051218e8ebc767e27</action_type>
@@ -439,18 +527,18 @@
         <display_text/>
         <flow display_value="Treinamento LifeCycle">f2007c51836e6610a6adb955eeaad3c7</flow>
         <generation_source/>
-        <order>9</order>
+        <order>15</order>
         <parent_ui_id>50e479df-7ffd-4d57-9636-bc205466a55c</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 03:04:45</sys_created_on>
         <sys_id>e28d9dde83af2210a6adb955eeaad39d</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>27</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:04:20</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:30:41</sys_updated_on>
         <ui_id>05bdf28b-3726-4282-a392-91d0c4017923</ui_id>
-        <values>H4sIAAAAAAAA/9WW207cMBCGXwXlerOKc9gk3FUgJCQOElBuEIom9hgseZOQOBy64pH6FH2xjpPsCZZjS6Veeuyx//k9X5yLmaOEs+2EIhEilcyTjDGPeRHzWYIJ5jyexOgnzsgpYIq0skZe1oLGt6BbG5jNhMQwiSF1hWCxG4bouSnPpesFSSgYRh5Kf9znPT5SplBNpeHhfNiAIvxaaVFj4WxfXI6cCmo6y2DtbM+eTL1XrIYcNS09mat9qt48VHYsSt5OsTCZmgcPhszdYWZrf5dmKMnKYSMH7w0WAkmHBN3gyJlCIcCU9cMiUiOI40IvA9eqMH2hU7hv1A86OfDtOolUGR9MWAyzwaA+LHfBwKmpW27aeuFXqTg2vScCJbTa7KzG+gXHlVFl0acYyPU8u9TttDjqHXEWG6zcR9uQCKxsoVY5HU5VyNPr8u5kLnJPFZ0lQ4m65KAXIzCmVnlrrJyZ06qzTW734c1+o8Zu4RSqShVXWVWXt6o7j9RPx1eaBmOpyzuS2airYgzcljqmm4DxHsV3u/A51MrWfUjbULI983uhblrct30kmBcHqcfd2I8CN/Q4uHkichdyX0ZhOEkmOXMeR07z0OxoaJqlY3RV2U1rC+79G5zKOrM7p7Ou4Wwyr1VlvpG8Wxz8eRwN1CXstUYO/GXfruy5JO8+Y0ESJ1GQmRpVAZlHfpHxvCW1zzk7pLlfP+eTH0PuHUrnyJ11jbZZ+UDds9jBau7WUT8xMOd/kLm+WTcgl3j/EXJDWX/O3JrX68ituf1PiON5nsscU5flnLthjImb+BC79EbwQPqB58XyE8S9xVn4eveuvG5FaZRUHLpLXJLGQ+ARSzEJQPo+82ACIk+jCBFABIxthq0DcesErZUg4OPv3Nuy59AdreveXM1A35KBdfhOVuIDe8Hr7PWofea5owvGW3t/OAWls76XXgDySW1/Gc6XlKwRC1IiNygyqVALarqsy/mSt1OeItT8es+eZO+wx3Od7rWLJcbpjGd0r17n18F99rynGjTZYEtmN8hkWdO7RKu6Cp9+E8KUYRz4iZtOfPomYBC5uQgCl9E3gviif0fxNa/w5W/58tUc/QoAAA==</values>
+        <values>H4sIAAAAAAAA/8WW207jMBCGXwXluqniHJqEu5UQEtICEstyg1A0scdgyU1C4hS6VR9pn2JfbMdJWtpSDmLZ3UtPPOP5//FX93rhKOEcOqFIhEgl8yRjzGNexHyWYII5jycx+okzcgqYIu2skZe1oPUMdGsDi4WQGCYxpK4QLHbDED035bl0vSAJBcPIQ+mP+7zlkjKFaioN86uhAEX4ndKixsI5vL4ZORXUdJbB2jlc7Hwy8wozDTlqSjwqeTvFwhycHFGN9+pYZV+shOwKs2fQWgzVM2WD9Mn2w0YOPhosBNJpEnSDI2cKhQBT1vN1pEYQ54V+CtypwvRKp/DYqB9UP/DtPokkjQ8urJfZ4NDKnFJxPK+MKos+YiDXK+dK3U6Ls16C9RYltNpseNs2VA8r27NtwtQtNSS/3ZUPF6vzjlXRqRu61SUHvV6BMbXKW4ONHUerLvfZ04e/7h0Mauw2TqGqVHGbVXU5U9151P10fKtpMZa6fKA2G3VbjIFbqWMyFcbHFD/qwldQK6v7lMpQsj3ze6HuWzyxgxfMi4PU427sR4EbehzcPBG5C7kvozCcJJOcOcvO4+y+tfJ6twZfss7aztesuw+0teG1qswXamaGgxvL0cBLwl67Z4H/dK02aj4x85ixIImTKMhMjaqAzCN3yGbeamieE3JK3379XH38GCyXto+Ds76P92rYSn5B04DLVmygxf80WhLv/9AydPTnuGzZs03L1mT+CSw8z3OZY+qynHM3jDFxEx9il36qeSD9wPNi+SYsbyESvn69Np6UojRKKg7dyJ4g4SHwiKWYBCB9n3kwAZGnUYQIIALG9nPSMXRwgdY4EPBhXtbTXj8tb+tZ5Z5tC9ovc+Cm3jhnwCZ4HZv+F/wjb0wzb3BmB4hTUDrrr84LKO1oeBmrl4pusQZSIjcoMqlQC7pAWZfzDx6sLdeJQ6r2jMDNWf89AC+fD7xBkw0GZLZAJsuaHgLa1WnZ5TZMGcaBn7jpxCduMYjcXASBy4hjooL+ZonPeORufgPBQc7HFgoAAA==</values>
     </sys_hub_action_instance_v2>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
@@ -461,18 +549,18 @@
         <display_text/>
         <flow display_value="Treinamento LifeCycle">f2007c51836e6610a6adb955eeaad3c7</flow>
         <generation_source/>
-        <order>11</order>
+        <order>18</order>
         <parent_ui_id>d768a47b-fe5d-4c91-9339-9b2b1d820de7</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 03:04:45</sys_created_on>
         <sys_id>e68d9dde83af2210a6adb955eeaad39e</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>26</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:04:20</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:30:41</sys_updated_on>
         <ui_id>0f5e9575-d9bb-4d93-8a86-8f5c663dc3f0</ui_id>
-        <values>H4sIAAAAAAAA/+VV227aQBD9FbTPyLIxUMJbBUKqlIuUVLykkbXeHcNK60v3QqCIT+pX9Mc6ttfGgiglUl5Qeds5M+tzDmfs5z0RnEzJELgf3ARjFgZhOPD9wWQYxOMwDgY8pAAB6ZOMpoCdCliuOJ43VNqysN/PFFADPAo8ZpWCzBwOiHOhC0l3S9eGFbYWkiNOps8vfVJQhTcaUGS6P4EupSRpDBJbHxtOpxzNrijPPGc2RV6RaIq3bnLukN63OSI4VNIJ/D6BrYGMAxJJqNTQJynNODW52pGpURYLKJo/ZHLXdqxFZmqhKd1q8QufPPTLvgRQGXMmtMfIGVSXkzk19AlvZsaq1q9cMNC1JxwSaqWZdWt1w0NhRJ7VI4bGspnOpU2z+9oR0l7Q+T+sRhJQlDpL5rWs5Gmdvz42JBciqyxxEmXOqGxP1BglYmtKOnsCEiqPU1oUIltFhco3ohpGKqm3knjwEpm/4jO1WGUeZSVvD12l3gLr86q8pEqUIu7wGhw+9Ine6ZmkWh+loIfRT1syqYU5CVHlQmVBVCWhHGZKFOYrPmoDjvih70Ifj95LGLs5Bqpz5zH42ygIJ18mozAyCkRGIx+1oyPMItvzBbhD7M/vBvzYLlzAtNmF71UC3mbu1uGsdtud7d3XgFuG0actw+SalsHJuPpt+NcO+IN337KdJFWx1538a4Nv/R/W90Mensf9BP1Y3i9g1eR9IUBy/QbNJuyQIi0DUU37JPAO7C0d2H4BPi31wdivfleU/f/mQ/DyFzlTjzb/CAAA</values>
+        <values>H4sIAAAAAAAA/+1UwWobMRD9FaPzsux6bdfxrdQYekgCacklDUIrjW2BVrvVSo5d40/qV/THOtrVOo7TJiYYQqG6aUbz5r3RY+62RAoyIQMQSXqRjniWZlk/SfrjQZqPsjzti4wBpCQimhWALw3w0gi8r5hyPrDdfjLALAiaxtwZA9rudpgXsq4U29yGZxjhS6kE5snk7j4iFTOIaMGQyfYoZTcVUMVyUFg4LbkrELT3eYoYp7Ltqm86usf0fQ+8i4BOpQ9iyvNJk4jA2oIWgO3mTNUQkYJpwWxpNmRijcMAqhbXWm32L5ZS21Zpwda1/IH4g8S/mwNK42EK+ysNE+qGU0oO15WVpW4jluWqm1ypXKGvWgl+tjBnTtmD2boa8aDylD2JluH8y7J8uOn6zaRu1AW2quRM7W/MWiNzZ6H23wEKmqEUrKqkXtDKlCvZFCOVIl4ovMRzVT5gz1oudMy45x3jgFg8w/i0Cd8yI72IS4TB4l0jnn53vm8rIxCmjeZGMG0+Cp/W3MjKfkTgFQSauyjYNR++ZAB+8fjfB5iPll3TNBt/GA8zag1IzWiCSlE/d4rVz617iblfP7vk21z81fPoXbU8TtXwpPgvmoKPn8SCjYdns/H4nWwcGP1jPn7NvUn/xfV18NONYesD59YWN+03lySZyJ4b9Sj7RqdCgZgWei1qdDLnDmAmQYn6DyI6q4YGdBUa7Lfu2fyajpLm/F++Z1y+978B2T19bC0IAAA=</values>
     </sys_hub_action_instance_v2>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
@@ -483,18 +571,18 @@
         <display_text/>
         <flow display_value="Treinamento LifeCycle">f2007c51836e6610a6adb955eeaad3c7</flow>
         <generation_source/>
-        <order>7</order>
+        <order>13</order>
         <parent_ui_id>50e479df-7ffd-4d57-9636-bc205466a55c</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 03:04:45</sys_created_on>
         <sys_id>ea8d9dde83af2210a6adb955eeaad39b</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>27</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:04:20</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:30:41</sys_updated_on>
         <ui_id>2e51528a-2f5a-4b49-9d9a-5eefc614c8da</ui_id>
-        <values>H4sIAAAAAAAA/+VYTW/bOBD9K4LOjlfyt3MrEhgo0G2AJttLt0tQJBVzlyZVkkqaGP7vHYqUbdiKbaEOkGBv5nBIvpl5b0j52zLmNL6M6TSZ5tPpcDJOkn4/SUajPsFplvVHJEsyPIg7scQLBp4WZ4LB8AGL0o3Nk8FFoRWMkf/BNExTbgqBn74Grw/BBWbInAuqmYwvv33vxAXWsK+FNZfLnalTgQmcMQGudwHZDlD7VKyHqJrztk/by6LPfkJp6qAknZj9tExSBhhyLAzrxAssKbZKP60tmmF6I8XGMOfSwo6xc/5p+DOcO0mcX84gKsL83HqIQpK8Ob/GFt9aXRJb6uBK5ooTZnw+KMtxKezVts073BSWK+mX+LD9aiXKhfzs0xGvN6hrApbSAAhWuEAd8hBGfjtXj19qlDMuq5yESaEIlLEeYWs1z0rr8CxjJtgCNkILIAKX98jVnFeLAcuiey9g0M2FeoRDDb+XXUwc8C7kFXdnYL+uzF+x5i6KP2Gbikw5F8AQ5EtoVKmrVD4gIkpTTWgsjd8rXnUcJa8ENmYTOaQc/Sgdbp+HEDHySXNLiOaF/QBbPLAQ3KpTa2N4kILTDeWIkpQ7FKZZIH+XsANdLq+AOZZRlHZJqSHJdrX6x1gweQfN/mUE5vdl9Ft7tRTe8ahr4V1th92UiiDBPdunpg2CBNOzSXCQJO9JhHD429Nge1X5FByRVkoPkoxu+GSUtsjncktb+wppzfMTINQ8v3HMjLKnl1AFmuecCdp008zcxM5N0/t/3jRvkuQAiCJfPS4Fl9WzAYC+FvuHB6mXpTs8q+i1da84GzZkXwM4sip6bq2EE+DUSriFs6M7j6cBYt3vK8rs9vraGATQP5sA+r3zCGC5DnOdyIac1y9FV83a/9n5411/oODWgnTVJLBWZ6Ztz+yt9gXcb6XgbbL5mesXOHfmJ+ULiuy8ZguYw9JwHvL6RY+c3jO7Ob32oso+YvFf03xgHKoLVYX3Cs/T9OAXUrb1POU5WkDleAGvaM0IkMMgrBnKVSkpCu/nDZFcJXOujQ3O+43mCwP9yEiBMCM7Z1HlHa29W17Ex+OoU/kxj+pAwmkmgkCiKpBoHUi7sNs0rcEZH6fnblozzEVVDfg0KrbKybRW+oXGdaSQBxhxYlc7EVR6VlC/3/aaJNDY/o5gfRff2edvTYThbNDDo3E/TZMkTeg4mYzH6WSU5SM8HuQbjSJkJIFuCjvnQBXYHtXUqOuc7Pcf31LbNpoTUNUUvFbSfUb3xjZysKC+UQ3rOPDQUDKlBMNyp6PcwT3xxyzgD3wdvrmu8i7+dSr53W6mvakx16/1bij5X5L/KNlHR7EJS3qTlJKLyTgdXwxyOrqYUjy8wNNsOO5TRgb5OZ8C338BGKjjIscVAAA=</values>
+        <values>H4sIAAAAAAAA/9VY227bOBD9FUHPjiv5JjtvRQIDBXYboE37kqYERVIxd2lSJamkjuF/71CUbMf32C6avoXDuZyZOTOmcjcNOQ0vQzqIBtlg0O0nUdRuR1Gv1yY4TtN2j6RRijthI5R4zEDT4lQwOD5iUbizmRic51rBGfk/mIZryk0u8ORrpfW+UoEbMuKCaibDy7v7RphjDX4t2FxOV67sJGdI4JQJcHDrwgYfHYbGwZBfGK+n4ALURyS9a6WpwxI1QvbTMkkZhMqwMKwRjrGk2Co9mUs0w/RGioVgxKUFj6FT/mn4M7jvR04vY5AWYf5ufkRVlbyYjBQn7Ca3XEkv8UD9pRLFWH70Cbj6sgwXwtb1BUlhwB/LHWYHokKUfR6pp091wCGXZXrVpVAEWlKfsLWap4VlxvWCCTYGR2gMTeXyAbn+8dIYsIybDwIOzUyoJwhq+INsYuKAN6FEuDkE+XUp/oo1d1n8C25KYmRcQLeRL7pRhS6r8oiIKEx5obE03lc4K2uFfhQOpc+6yg/5EoGCIZrn9j0YPLIqlVmjZnV3J0UGC0oQJSl3Mc1man8rwAOdTq+g5ZZRFDdJoaGkdjb7biyIvIJm/zEC9+sDcJKv40bmajmnQ+ux0XhTkarheSGrhic+2/B0ougPjY/Vxdubnn3z4BPeMxQx3UkCuui3UdoiX7mlqVjn9tEMHXIm6IulfgC42vjGkS1IJ9vwVgTNXIyV7d7667f7m6QnAKLI15tLwWX54wpAz8Pb7k5qpPEKD8r2L+1yJ8OGrLMXB1YFz8dv2bKvNX8PAFkbfgZEwa1HuQF4vV9r9xV122ejbrv1OuoCce6mc/Tzqm0ocP2Gcq2r9Z+dPl7VB3YtGcSz+zn1r46LGb82ZsvFXJnN9quGc5lZ/uZ6C8HO/ELbMmyN3zndIzCt4iE/rOiJ0wdmF9FrLarsExb/b7qv2DWfoTK9k1978c4PgnTptcczNIY+8RyeoJoRoIJBWDOUqUJSVD0+F7Rxfcu4NrZSXt8hn5gttAwUjFxgRywotYO59jk2ywHZ1YYfsqBOr8JgAkgvKNML5um9rhhb9lHnjG+9U/bREHNRlh4+IvKl3jGtld6yk/Z0bUf7D1xYB4KKzwrq9I22ie8bN9serH/FF+mpW4cwnHZauJe04ziK4ogmUT9J4n4vzXo46WSLQUPISAJrETxnQAxwj2oi1F2N1leL341H/9sEdu67YeXiULy18bWS7lO0ldjAAYY+BzXg/SlV+yJVSjAsF/Ts/rGF8Vb+s1Lw29XaeNE/m5r2u37MC/5F8h8F++BI0WdRqx9TctFP4uSik9HexYDi7gUepN2kTRnpZMf/Pt//AuONpydlFAAA</values>
     </sys_hub_action_instance_v2>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Send Notification">0d8dd9f10f11101051218e8ebc767e27</action_type>
@@ -511,15 +599,15 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-07-04 04:23:16</sys_created_on>
         <sys_id>f333f495836e6610a6adb955eeaad31d</sys_id>
-        <sys_mod_count>7</sys_mod_count>
+        <sys_mod_count>28</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:04:20</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:30:41</sys_updated_on>
         <ui_id>206c8f17-6ca8-4417-952f-14b95a992cca</ui_id>
-        <values>H4sIAAAAAAAA/9WW207jMBCGXwXluqnipG1S7lYgJCQOErDcIBRN7HGx5CbBcQpsxSPtU+yL7ThJT1COu6y0lx6f/vlnvjhXc08Jb9cbiESIsWSBZIwFLBiykCWYYMbjUYxh4vW8HKZIKw3ywggaz0DXLjCf7xkEiyJlfV4bg7l9fKR5oapSw8Nlt4wi/EZpQfPe7tV1zyvB0IkWjbc7fzL1XkkaMtS09Gyh6alG+1C6sSh4PSVdqVoEj7qd+93MzuE+zdAmJ4f1PLy3mAskHRJ0hT1vCrkAW5iHZYSSFqe5XgVuVG7bRKdwX6kfdHMUunUSKTPembAcpp1BbVjug4Vza2pua7P0q1Acq9YTgRJqbffWY+2C09KqIm+3WMj0Yneh62l+0jriLQ9Yq0ddkQgsXaJOOV1OWcjzm+LubCHyQOWNJV2KuuCglyOw1qistk7O3KvVxTa32/B2v1Fjs3AKZanySVqaYqaa+0j9tD/RNOhLXdyRzEpN8j5wl2qfKgH9A4rvN+FLMMrlfUzH0GZ35/dc3dZ46PpIsCCOxgH343AY+YOAg58lIvMhC+VwMBglo4x5jz2veqj2NFTVyjEqVXpbu4Rb/zqn0sbsxum0aTi3mRtV2m8kb4adP4+9jq2EvdbIUbjq27UzV3zdpyxK4mQYpdagyiENyC8yntek9jlnxzT36+di8mPIvUPpArmLptG2K++oexY7Wt+7c9JOdMyFH2SubdYtyCXBf4Rcl9afM7fh9SZyG27/E+J4lmUyw7HPMs79QYyJn4QQ+zgMeCTDKAhi+Qni3uJs8Hr3rr1heWGVVByaIq5ISwQGciBYEo1wNGIBjEBk4+EQEUBELNgOWwPizhlOVGUNCPj4Q/e27gV1J5vCt6fT4beCYJO+s7V4B1/0Onwta59576jCOHMFxCkonbbN9AKRT3L7y3S+pGQDWZASufuTkQq1oK5Lmz1f8njKcwTDbw7cTa6GLZ+beG8UliCnO57hvV7Or6P74nlPVWjTzpbUHZDKwtDDRKuaDJ9+FAZjhnEUJv54FNJHAaOhn4ko8hl9JAgwlKH4mmf4+jdvCUGv5AoAAA==</values>
+        <values>H4sIAAAAAAAA/8WW307bMBTGXwXluqniJG1S7qYhJKQBEmPcIGQ59nGx5CbBcQpd1UfaU+zFdpykf2kBMcYufWwfn+87/sW5nXtKeMdeLFIhRpIEkhASkGBAQpJCChlPhgmEqdfzcjYBXGmAF0bgeMp07QLz+VcDzIKgpM9rYyC3iwXOC1WVms1uumUY4fdKC5z3jm/vel7JDGa0YLzj+c6UnZVANctA48aTgtcTTHp0doI53lrtcvfVstzd8t0ZOBZddqpcEKdcPaTnwZOFXACeJpmuoOdNWC6YLcxsFUHV4jLX68C9ym2rdMKeKvUT80ehWycBpfHOhdWQdg4tzSkUh8vSqiJvI5ZleulcoetJftFKcN6CZLW2G97WFeaD0tXsirCmxoLk9/vi8Wp53qnKG3VdtbrgTK9GzFqjstpC5dpRq+t99rThb3sbAxqahRNWliof09IUU9Wch9VP+mONg77UxSOWWalx3mfcSe2jqax/ivGTJnzDjHK6zzENbnZn/sjVQw1nrvGCBEk0CrifhIPIjwPO/CwVmc+yUA7ieJgOM+ItGo/pQ+3ktW51vtDG2sZX2twHXFpxo0r7BYuZQufGotdRkZKX7lkUrq/VRs41GU+URGmSDiJqDaic0QDdQZt5rVn1nJBznPv9azn5PliuXR1HF20db9WwtfmApg6XrVhHS/hhtKTB/6Glq+jvcdmyZ5uWrc58Ciw8yzKZwcgnGed+nEDqpyFLfBgEPJJhFASJfBWW1xCJX75eGw9HXlglFWdNy9aQpAICGQuSRkMYDknAhkxko8EAgDERkWA/Jw1DR1cwVpU1TLB3A7Nq9+pteV3Qcu/FtqL9OjtwzMY5HTfRy9y0n/D3PDLVrIKp6yBMmNK0vTsHWNrRcJirQ0m3YGNSAne/AlKBFniDaLPnE16sLdcRRMz2DMHNXv87Aq+fN7wCSzsDqEtAZWHwJcBVjZZdcOMRgSQKU380DBFciAZ+JqLIJwgyYgEyFB/xyt39AZ9MtQz9CQAA</values>
     </sys_hub_action_instance_v2>
     <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=f2007c51836e6610a6adb955eeaad3c7"/>
-    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=f2007c51836e6610a6adb955eeaad3c7^sys_idNOT IN628d9dde83af2210a6adb955eeaad39e,6e8d9dde83af2210a6adb955eeaad399"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=f2007c51836e6610a6adb955eeaad3c7^sys_idNOT IN628d9dde83af2210a6adb955eeaad39e,6e8d9dde83af2210a6adb955eeaad399,8a3e50e8837b6210a6adb955eeaad3c6,8ca7a82883bb6210a6adb955eeaad340,ca3e50e8837b6210a6adb955eeaad3c8"/>
     <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
         <attributes/>
         <block display_value="">aa8d9dde83af2210a6adb955eeaad39d</block>
@@ -531,17 +619,17 @@
         <flow_variables_assigned/>
         <generation_source/>
         <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
-        <order>10</order>
+        <order>17</order>
         <outputs_assigned/>
-        <parent_ui_id/>
+        <parent_ui_id>8623886c-072f-496a-a8d8-9c158c15e751</parent_ui_id>
         <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 03:04:45</sys_created_on>
         <sys_id>628d9dde83af2210a6adb955eeaad39e</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>30</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:03:39</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:30:41</sys_updated_on>
         <ui_id>d768a47b-fe5d-4c91-9339-9b2b1d820de7</ui_id>
         <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
         <workflow_reference/>
@@ -557,22 +645,134 @@
         <flow_variables_assigned/>
         <generation_source/>
         <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
-        <order>6</order>
+        <order>12</order>
         <outputs_assigned/>
-        <parent_ui_id/>
+        <parent_ui_id>8623886c-072f-496a-a8d8-9c158c15e751</parent_ui_id>
         <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 03:04:45</sys_created_on>
         <sys_id>6e8d9dde83af2210a6adb955eeaad399</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>28</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:03:39</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:30:41</sys_updated_on>
         <ui_id>50e479df-7ffd-4d57-9636-bc205466a55c</ui_id>
         <values>H4sIAAAAAAAA/+1UTW/bMAz9K4XPjuHPZMmt2FBgwLoCa9HLVhi0RCfaFMmT5KRZkP8+yh9psKbbMPS4m/VIke9Rj94HunVN6+ydvrRWLFWw+PwQBkJ5jL73gYI1BouAacWFE1qVHRAGG5CtD9zixTUoWKK5MNgYvQEKcmEbCbv73+WwlZDc4NCxAUN1HZpgsf8l5HYNlhIqlL6UM0It6brgdKpjqJM5S1iWTrM0jtM3eVJNsypJeQYIGeWNF9+OAi4+dEj4ojLfj3A7dtKGe1pJHAb46FBxpNY1SIthsAbFwWmzOyIGgd8o+QSshHJULvDJj1b8oNppUfjEGkkjwz54PJbD8HqYrbRgeNN4gj3ioJLDHaZlu1Yfex1+7FhDK904dkJaS/Ww8aQ9i4FSfbvS209jwyuhOoFDUGoG8ngCR2OoWofWPwxKXFOhcg1NQ8Mp/VuK7jJxWUdLSYeolnpLTb2bImCeeEQzguiK8HcdfA9GeBXXVIYu9zQrsIKVnfOonDMk4dCNpfzeekK9wEFK2U+DEiwzonGX1GeDA+tD+Ny2J47d7xmwGctZOuFVOpvkybyezGc8nxT1rM5Sniccqoi4eafK0jpweDh8aeM4I1d+RebIAc9M/lplX2Mv5lDURRIX5/cin57bizMb8fIypH9YBv98f7kLcRz/X4bTZRC27E09aOua//MuPHjj9x1s7xuOTFgicuex9+Of3gd2ZADBTqGtNt+8hCfs8BPA7ltVMwYAAA==</values>
         <workflow_reference/>
     </sys_hub_flow_logic_instance_v2>
-    <sys_hub_pill_compound action="delete_multiple" query="attached_to=f2007c51836e6610a6adb955eeaad3c7^sys_idNOT IN124e53db832ba610a6adb955eeaad381,5e4e53db832ba610a6adb955eeaad380"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">ce3e50e8837b6210a6adb955eeaad3c4</block>
+        <comment>Si o Registro foi criado pelo trei-admin Andres</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Treinamento LifeCycle">f2007c51836e6610a6adb955eeaad3c7</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:14:26</sys_created_on>
+        <sys_id>8a3e50e8837b6210a6adb955eeaad3c6</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 23:30:41</sys_updated_on>
+        <ui_id>4f1780e0-8915-4bde-818e-a73ab766c4a3</ui_id>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K8PPxvijCWveQkdhsK2wlr5sRVxL14mYLHmSnNQL+e+78kcS2pSV0se9Wefq3nvO0cG7yLS+ab27M0vn5EpHix8PcSR1wOh7F2moMVpE3GghvTSa9UAcbUC1oUCfQrpGQXd/RPhaKmFxnNaApR6PNlrsnpR81yBTUKKixltvpV5RuxR0qlKoskue8SKfF3ma5h8vsnJelFkuCkAo6N7UeDWR+/ClR+IXWYd9hLtpk7Ei0MrSOMJHj1ogra5AOYyjGrQAb2x3QCyCuNHqCKyl9oPiGh6d/EOz89ksXKyQNPLRjsORjVZNLhnJ8aYJBAfEQ6kmC41qa/1t0BFMxgpa5U9Mbh3NwyaQDixGStXt2my/Twuvpe4FjkVlOKjDCTzZULYeXXgYVFjTIFZD05A5rLFmI/tm4lInK0WHpFJmS0tDUhLggXhCHkFyTfinHr4HK4OKrzSGmgeaJTjJWZ8qGuctSdj3trDfbSA0CBylsMENuuC4lY1f0p4Njqz38fNInqRxt7uiR/IoWJbw1pIHPnGdY3xEy26//9mmaSGWmlLonqf3DRPeI+2XMKtmWTo7n/aL+bm0n8n5yxHP/xHx8CivTHiapv8jfhpx6dgQ1VFbv/zNCX8IcR42uCE3Arl0ROQuYJ+nf3ModBQAyU+hrbG/goQjtv8LDsTtR+UFAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">40a7a82883bb6210a6adb955eeaad340</block>
+        <comment/>
+        <connected_to>4f1780e0-8915-4bde-818e-a73ab766c4a3</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Treinamento LifeCycle">f2007c51836e6610a6adb955eeaad3c7</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:55:32</sys_created_on>
+        <sys_id>8ca7a82883bb6210a6adb955eeaad340</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 23:30:41</sys_updated_on>
+        <ui_id>8623886c-072f-496a-a8d8-9c158c15e751</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">063e50e8837b6210a6adb955eeaad3c8</block>
+        <comment>Se as vagas ocupadas &gt; vagas</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Treinamento LifeCycle">f2007c51836e6610a6adb955eeaad3c7</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>4f1780e0-8915-4bde-818e-a73ab766c4a3</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:14:26</sys_created_on>
+        <sys_id>ca3e50e8837b6210a6adb955eeaad3c8</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 23:30:41</sys_updated_on>
+        <ui_id>295131a9-3533-4d56-b0ed-bc87f56042d5</ui_id>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K8PPjpE/u+StbBQG2wpt6ctWzLUkJ2Ky5Ely2iz4v+/KH0lYUzbKYC97s4587z3n+B68D3Tn2s7ZO31prVirYPXlIQyE8hg+7wMFDQ9WAdWKCSe0KgcgDLYgO3+Bj0zYVsLu/ojQjZDM8KlbCwZrHDfBav/Lldu1vJRQcYmFt84ItcZywfBUE6jjJY1pmhRpQkjyNourIq3ihKXAIcX35sJ3M7k3HwckfJG1n4e4nSdpwzytmIQBf3JcMY6ja5CWh0EDioHTZndADAd2reQR2AjlRsUNPFnxA3snee5frDlqpJMdh2M5WTW7pAXl160nOCIOKjlbqGXXqM+jDm8yr6GT7sTkzmI/3nrSnsVEqb7d6MebeeCVUIPA6VJqCvJwAoc2VJ3j1n8YLnmDjcoG2hbNKVujt2IoRi5NtJZ4iGqpH3Go35QIqCceoUcQXSH+foDvwQiv4hO2weKRZgVW0HLYKmznDEroB1vK750nNAqcpJSjG/iCpUa07hLnbPnEug+fr+TJNu73NC+WdbaMFxekiBdZnWULwOVZxNkFiwu+rGiWRjec4pePtrAGW2ratcDA9v3XjpCUv6JH3z+Pwb+k8jfyt4S8zmOSn89fVpzL35nkvRy65Deh82vyh5kjhPwP3WnohC3H8EzahuGvztyDD9g4wY57wzgVFonceezD/LfwFztcAEFPoUdtvnkJR6z/CYnxKcd3BgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=f2007c51836e6610a6adb955eeaad3c7^sys_idNOT IN02514c6483f76210a6adb955eeaad39a,0a3e50e8837b6210a6adb955eeaad3d2,124e53db832ba610a6adb955eeaad381,211e775083f76210a6adb955eeaad3d0,2498a0a883bb6210a6adb955eeaad31c,291e775083f76210a6adb955eeaad3d0,463e50e8837b6210a6adb955eeaad3d2,5e4e53db832ba610a6adb955eeaad380,8e3e50e8837b6210a6adb955eeaad3d1,c6514c6483f76210a6adb955eeaad39a,ca3e50e8837b6210a6adb955eeaad3d2,e898a0a883bb6210a6adb955eeaad31c"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>f2007c51836e6610a6adb955eeaad3c7</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{c569f491-7061-4f44-a002-147d16e9bc43.Record.vagas_ocupadas}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 20:08:17</sys_created_on>
+        <sys_id>02514c6483f76210a6adb955eeaad39a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 20:08:17</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>b9aac753-35e9-4331-adce-5aef399ad5d4</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>f2007c51836e6610a6adb955eeaad3c7</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{c569f491-7061-4f44-a002-147d16e9bc43.Record.vagas_ocupadas}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:14:26</sys_created_on>
+        <sys_id>0a3e50e8837b6210a6adb955eeaad3d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 22:14:26</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>6ed36cf1-a41a-44cb-ae6e-2214e38ab324</ui_id>
+    </sys_hub_pill_compound>
     <sys_hub_pill_compound action="INSERT_OR_UPDATE">
         <attached_to>f2007c51836e6610a6adb955eeaad3c7</attached_to>
         <extra_info/>
@@ -594,6 +794,74 @@
         <attached_to>f2007c51836e6610a6adb955eeaad3c7</attached_to>
         <extra_info/>
         <order>0</order>
+        <prescription>{{b741ba88-9795-4b29-84fa-e99a1e882ba8.Record.vagas_ocupadas}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 19:54:03</sys_created_on>
+        <sys_id>211e775083f76210a6adb955eeaad3d0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 19:54:03</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c02e61a0-64da-494a-ab7d-0a17cdd69dda</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>f2007c51836e6610a6adb955eeaad3c7</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{c569f491-7061-4f44-a002-147d16e9bc43.Record.vagas}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:59:40</sys_created_on>
+        <sys_id>2498a0a883bb6210a6adb955eeaad31c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 22:59:40</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>b825f5dc-b9fc-41de-9130-214f099eaef0</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>f2007c51836e6610a6adb955eeaad3c7</attached_to>
+        <extra_info/>
+        <order>1</order>
+        <prescription/>
+        <source_ui_id>c02e61a0-64da-494a-ab7d-0a17cdd69dda</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 19:54:03</sys_created_on>
+        <sys_id>291e775083f76210a6adb955eeaad3d0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 19:54:03</sys_updated_on>
+        <transform_compositions>[{"id":"fbd73006c303201027d44077d840dd2b","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"number","label":"Number","order":0,"attributes":{},"value":"1","type":"int","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="subtract">eeb68171c303201027d44077d840dd57</transform_definition_id>
+        <ui_id>82d8e4dd-eba0-4156-b84b-3e14f03daac4</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>f2007c51836e6610a6adb955eeaad3c7</attached_to>
+        <extra_info/>
+        <order>1</order>
+        <prescription/>
+        <source_ui_id>5bd739f7-55fa-44e4-a32d-9e240aaba48d</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:14:26</sys_created_on>
+        <sys_id>463e50e8837b6210a6adb955eeaad3d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 22:14:26</sys_updated_on>
+        <transform_compositions>[{"id":"06190ffa23a220103a3339e1d7bf65f9","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"number","label":"Number","order":0,"attributes":{},"value":"1","type":"int","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="add">50980bfa23a220103a3339e1d7bf6510</transform_definition_id>
+        <ui_id>8fadb861-a523-4190-87ad-8616b24c3279</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>f2007c51836e6610a6adb955eeaad3c7</attached_to>
+        <extra_info/>
+        <order>0</order>
         <prescription>{{c569f491-7061-4f44-a002-147d16e9bc43.Record.vagas_ocupadas}}</prescription>
         <source_ui_id/>
         <sys_created_by>admin</sys_created_by>
@@ -606,6 +874,74 @@
         <transform_compositions>[]</transform_compositions>
         <transform_definition_id/>
         <ui_id>5bd79d0b-5ebe-47e2-963c-ab326c54ec5d</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>f2007c51836e6610a6adb955eeaad3c7</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{c569f491-7061-4f44-a002-147d16e9bc43.Record.vagas}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:14:26</sys_created_on>
+        <sys_id>8e3e50e8837b6210a6adb955eeaad3d1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 22:14:26</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>5bd739f7-55fa-44e4-a32d-9e240aaba48d</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>f2007c51836e6610a6adb955eeaad3c7</attached_to>
+        <extra_info/>
+        <order>1</order>
+        <prescription/>
+        <source_ui_id>b9aac753-35e9-4331-adce-5aef399ad5d4</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 20:08:17</sys_created_on>
+        <sys_id>c6514c6483f76210a6adb955eeaad39a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 20:08:17</sys_updated_on>
+        <transform_compositions>[{"id":"fbd73006c303201027d44077d840dd2b","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"number","label":"Number","order":0,"attributes":{},"value":"1","type":"int","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="subtract">eeb68171c303201027d44077d840dd57</transform_definition_id>
+        <ui_id>50ad86dc-4396-4203-995f-80c1daa12011</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>f2007c51836e6610a6adb955eeaad3c7</attached_to>
+        <extra_info/>
+        <order>1</order>
+        <prescription/>
+        <source_ui_id>6ed36cf1-a41a-44cb-ae6e-2214e38ab324</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:14:26</sys_created_on>
+        <sys_id>ca3e50e8837b6210a6adb955eeaad3d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 22:14:26</sys_updated_on>
+        <transform_compositions>[{"id":"06190ffa23a220103a3339e1d7bf65f9","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"number","label":"Number","order":0,"attributes":{},"value":"1","type":"int","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="add">50980bfa23a220103a3339e1d7bf6510</transform_definition_id>
+        <ui_id>d8e1b846-0b87-49d7-be76-ac98dd27d655</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>f2007c51836e6610a6adb955eeaad3c7</attached_to>
+        <extra_info/>
+        <order>1</order>
+        <prescription/>
+        <source_ui_id>b825f5dc-b9fc-41de-9130-214f099eaef0</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:59:40</sys_created_on>
+        <sys_id>e898a0a883bb6210a6adb955eeaad31c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 22:59:40</sys_updated_on>
+        <transform_compositions>[{"id":"06190ffa23a220103a3339e1d7bf65f9","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"number","label":"Number","order":0,"attributes":{},"value":"1","type":"int","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="add">50980bfa23a220103a3339e1d7bf6510</transform_definition_id>
+        <ui_id>18a102c3-ea39-4c56-b5f6-047a05683009</ui_id>
     </sys_hub_pill_compound>
     <sys_hub_flow_variable action="delete_multiple" query="model=f2007c51836e6610a6adb955eeaad3c7"/>
     <sys_documentation action="INSERT_OR_UPDATE">
@@ -670,14 +1006,14 @@
         <description/>
         <flow_priority>MEDIUM</flow_priority>
         <internal_name>treinamento_lifecycle</internal_name>
-        <label_cache>[{"name":"c569f491-7061-4f44-a002-147d16e9bc43.Record.vagas_ocupadas","label":"2 - Look Up Record➛Agenda Record➛Vagas Ocupadas","reference":"","reference_display":"Vagas Ocupadas","type":"integer","base_type":"integer","parent_table_name":"x_1387853_treina_0_agenda","column_name":"vagas_ocupadas","usedInstances":{"ea9489f3-7e9a-4488-856c-11e5f6acc741":["vagas_ocupadas"]}},{"name":"c569f491-7061-4f44-a002-147d16e9bc43.Record","label":"2 - Look Up Record➛Agenda Record","reference":"x_1387853_treina_0_agenda","reference_display":"Agenda","type":"reference","base_type":"reference","usedInstances":{"ea9489f3-7e9a-4488-856c-11e5f6acc741":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.curso","label":"Trigger - Record Created➛Matrículas Record➛Curso","reference":"x_1387853_treina_0_agenda","reference_display":"Agenda","type":"reference","base_type":"reference","parent_table_name":"x_1387853_treina_0_matriculas","column_name":"curso","usedInstances":{"c569f491-7061-4f44-a002-147d16e9bc43":["conditions"]}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Matrículas Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1387853_treina_0_matriculas","column_name":"sys_id","usedInstances":{"2fa3624c-da0c-4a55-a791-937c260f34ab":["conditions"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Matrículas Record","reference":"x_1387853_treina_0_matriculas","reference_display":"Matrículas","type":"reference","base_type":"reference","usedInstances":{"206c8f17-6ca8-4417-952f-14b95a992cca":["record"],"cac7c4c2-db27-419f-97d4-5f7f32d41dab":["record"],"803831bf-7707-4ddf-8907-9876403d4843":["record"],"dfe487a9-dd17-44e0-9cbf-0384d1e50ef2":["record"],"0f5e9575-d9bb-4d93-8a86-8f5c663dc3f0":["record"],"e897641c-06da-49c0-ba21-c822a9f63486":["record"],"46cb7996-d313-44a2-972c-4d69cfaf78cb":["record"],"2e51528a-2f5a-4b49-9d9a-5eefc614c8da":["conditions"]},"attributes":{}},{"name":"Created_1.current.opened_by.manager","label":"Trigger - Record Created➛Matrículas Record➛Opened by➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"cac7c4c2-db27-419f-97d4-5f7f32d41dab":["approval_conditions"]}},{"name":"cac7c4c2-db27-419f-97d4-5f7f32d41dab.approval_state","label":"5 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"50e479df-7ffd-4d57-9636-bc205466a55c":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"dfe487a9-dd17-44e0-9cbf-0384d1e50ef2.record","label":"8 - Update Record➛Matrículas Record","reference":"x_1387853_treina_0_matriculas","reference_display":"Matrículas","type":"reference","base_type":"reference","usedInstances":{"05bdf28b-3726-4282-a392-91d0c4017923":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <label_cache>[{"name":"c569f491-7061-4f44-a002-147d16e9bc43.Record.vagas_ocupadas","label":"2 - Look Up Record➛Agenda Record➛Vagas Ocupadas","reference":"","reference_display":"Vagas Ocupadas","type":"integer","base_type":"integer","parent_table_name":"x_1387853_treina_0_agenda","column_name":"vagas_ocupadas","usedInstances":{"ea9489f3-7e9a-4488-856c-11e5f6acc741":["vagas_ocupadas"],"b1c98c72-674c-4eec-a01a-508f15d7177b":["vagas_ocupadas"],"295131a9-3533-4d56-b0ed-bc87f56042d5":["condition"],"838ad9bd-b400-4afd-9ebf-c4082b14ddf0":["vagas_ocupadas"]}},{"name":"c569f491-7061-4f44-a002-147d16e9bc43.Record","label":"2 - Look Up Record➛Agenda Record","reference":"x_1387853_treina_0_agenda","reference_display":"Agenda","type":"reference","base_type":"reference","usedInstances":{"ea9489f3-7e9a-4488-856c-11e5f6acc741":["record"],"b1c98c72-674c-4eec-a01a-508f15d7177b":["record"],"838ad9bd-b400-4afd-9ebf-c4082b14ddf0":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.curso","label":"Trigger - Record Created➛Matrículas Record➛Curso","reference":"x_1387853_treina_0_agenda","reference_display":"Agenda","type":"reference","base_type":"reference","parent_table_name":"x_1387853_treina_0_matriculas","column_name":"curso","usedInstances":{"c569f491-7061-4f44-a002-147d16e9bc43":["conditions"],"b741ba88-9795-4b29-84fa-e99a1e882ba8":["conditions"]}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Matrículas Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1387853_treina_0_matriculas","column_name":"sys_id","usedInstances":{"2fa3624c-da0c-4a55-a791-937c260f34ab":["conditions"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Matrículas Record","reference":"x_1387853_treina_0_matriculas","reference_display":"Matrículas","type":"reference","base_type":"reference","usedInstances":{"206c8f17-6ca8-4417-952f-14b95a992cca":["record"],"cac7c4c2-db27-419f-97d4-5f7f32d41dab":["record"],"803831bf-7707-4ddf-8907-9876403d4843":["record"],"dfe487a9-dd17-44e0-9cbf-0384d1e50ef2":["record"],"0f5e9575-d9bb-4d93-8a86-8f5c663dc3f0":["record"],"e897641c-06da-49c0-ba21-c822a9f63486":["record"],"46cb7996-d313-44a2-972c-4d69cfaf78cb":["record"],"2e51528a-2f5a-4b49-9d9a-5eefc614c8da":["conditions"],"51690f15-2913-4baa-9e44-cf02561b381f":["record"],"0c0dbf6e-9fa3-4581-9d62-7a1b5ff25cb7":["record"]},"attributes":{}},{"name":"Created_1.current.opened_by.manager","label":"Trigger - Record Created➛Matrículas Record➛Opened by➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"cac7c4c2-db27-419f-97d4-5f7f32d41dab":["approval_conditions"]}},{"name":"cac7c4c2-db27-419f-97d4-5f7f32d41dab.approval_state","label":"11 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"50e479df-7ffd-4d57-9636-bc205466a55c":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"dfe487a9-dd17-44e0-9cbf-0384d1e50ef2.record","label":"14 - Update Record➛Matrículas Record","reference":"x_1387853_treina_0_matriculas","reference_display":"Matrículas","type":"reference","base_type":"reference","usedInstances":{"05bdf28b-3726-4282-a392-91d0c4017923":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.opened_by","label":"Trigger - Record Created➛Matrículas Record➛Opened by","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1387853_treina_0_matriculas","column_name":"opened_by","usedInstances":{}},{"name":"Created_1.current.sys_created_by","label":"Trigger - Record Created➛Matrículas Record➛Created by","reference":"","reference_display":"Created by","type":"string","base_type":"string","parent_table_name":"x_1387853_treina_0_matriculas","column_name":"sys_created_by","usedInstances":{"5078b0de-5008-4a4d-bbf0-5945c6e8c172":["conditions"],"4f1780e0-8915-4bde-818e-a73ab766c4a3":["condition"]}},{"name":"Created_1.current.opened_by.sys_id","label":"Trigger - Record Created➛Matrículas Record➛Opened by➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sys_user","column_name":"sys_id","usedInstances":{}},{"name":"c569f491-7061-4f44-a002-147d16e9bc43.Record.vagas","label":"2 - Look Up Record➛Agenda Record➛Vagas","reference":"","reference_display":"Vagas","type":"integer","base_type":"integer","parent_table_name":"x_1387853_treina_0_agenda","column_name":"vagas","usedInstances":{"295131a9-3533-4d56-b0ed-bc87f56042d5":["condition"],"838ad9bd-b400-4afd-9ebf-c4082b14ddf0":["vagas"]}}]</label_cache>
         <master>true</master>
         <name>Treinamento LifeCycle</name>
         <natlang/>
         <outputs/>
         <parent_flow display_value="Treinamento LifeCycle">f2007c51836e6610a6adb955eeaad3c7</parent_flow>
         <remote_trigger_id/>
-        <run_as>user</run_as>
+        <run_as>system</run_as>
         <run_with_roles/>
         <sc_callable>false</sc_callable>
         <status>published</status>
@@ -687,7 +1023,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>c6ed340783536e50a6adb955eeaad3cd</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>13</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -695,7 +1031,7 @@
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:03:41</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:03:47</sys_updated_on>
         <type>flow</type>
         <version>2</version>
     </sys_hub_flow_snapshot>
@@ -779,14 +1115,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-15 22:26:18</sys_created_on>
         <sys_id>06ed340783536e50a6adb955eeaad3d0</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>25</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:03:40</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:03:46</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -863,14 +1199,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-15 22:26:18</sys_created_on>
         <sys_id>06ed340783536e50a6adb955eeaad3dd</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>25</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:03:41</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:03:46</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -906,7 +1242,7 @@
         <trigger_outputs/>
         <trigger_type>record_create</trigger_type>
     </sys_hub_trigger_instance_v2>
-    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=c6ed340783536e50a6adb955eeaad3cd^sys_idNOT IN02c159e683a3a210a6adb955eeaad3c0,02c159e683a3a210a6adb955eeaad3c2,0ac159e683a3a210a6adb955eeaad3bc,0ac159e683a3a210a6adb955eeaad3bf,0eed340783536e50a6adb955eeaad3e8,7ede9fdb832ba610a6adb955eeaad3c2,86c159e683a3a210a6adb955eeaad3be,bede9fdb832ba610a6adb955eeaad3c1,c6c159e683a3a210a6adb955eeaad3c1,cec159e683a3a210a6adb955eeaad3c0"/>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=c6ed340783536e50a6adb955eeaad3cd^sys_idNOT IN02c159e683a3a210a6adb955eeaad3c0,02c159e683a3a210a6adb955eeaad3c2,0ac159e683a3a210a6adb955eeaad3bc,0ac159e683a3a210a6adb955eeaad3bf,0eed340783536e50a6adb955eeaad3e8,7ede9fdb832ba610a6adb955eeaad3c2,86c159e683a3a210a6adb955eeaad3be,a08968e883bb6210a6adb955eeaad339,b31ef75083f76210a6adb955eeaad326,bede9fdb832ba610a6adb955eeaad3c1,c6c159e683a3a210a6adb955eeaad3c1,cec159e683a3a210a6adb955eeaad3c0,e63e90e8837b6210a6adb955eeaad368,ee3e90e8837b6210a6adb955eeaad367"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
         <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
@@ -916,16 +1252,16 @@
         <display_text/>
         <flow display_value="Treinamento LifeCycle">c6ed340783536e50a6adb955eeaad3cd</flow>
         <generation_source/>
-        <order>8</order>
+        <order>14</order>
         <parent_ui_id>50e479df-7ffd-4d57-9636-bc205466a55c</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 20:51:52</sys_created_on>
         <sys_id>02c159e683a3a210a6adb955eeaad3c0</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:03:41</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:03:47</sys_updated_on>
         <ui_id>dfe487a9-dd17-44e0-9cbf-0384d1e50ef2</ui_id>
         <values>H4sIAAAAAAAA/+VWXW/aMBT9K8hPVEJRQqCj7Gkqq7SpH1I79aV0lokd8ObYme3QMpSftF+xP7brxAkIuo5KfanGC/K9vjfnHM4B7taIUzRGA0bD6CQ6TuIojvth2B8NotlxPIv6NCaMRaiHJMkY3NQsUZrCeUlE4Qrr9almxDKKoyAptGbSliX0KTe5IKtbfw0qyYILCn00vrvvoZxo2GiZRuP1TutQSILMmICr1w2mXYx2lbszVUmRAS7Mm+K5n5z4TufTBDow5OBEYQ+xR8skZQAkJcKwHsqIpMQqvUJjqwsoAGl6JcWqvbHg0tZEM/Jo+E948iB091IGzBIvQnvEXqC6nE6IJTewObGFbvVSPGGm1oSylBTCnm7X6gtXueVK1iOWzEQzrUSRyctaEdQu2Po8CgMgWO54OuQ1rfRmoR6uG5BnXFaSeIpCJUS0J2Kt5rPCOjhrxASrNM5InnM5x7lWS14NA5QsmAs4BKlQD/BMw+cyIInDHYCqJDiD+qQq3xLNHYkLWAPDZQ+ZlTkVxJgNFdAQ/ygckpqYp4ArFSoJcOUEN5xontsP8Kgl88DLnjf9bPicw5KTjaG2dm6M/4ijePRuNIyx1YxLgkPgDookBaDdD8AF9H7/apovy8IBSJssfKkc8DRyH4e92vn2bOeybvgwDF8tDKO3FAZP482n4V8ZCPvPfstuOamyvdnyv7HwrT8twjCmg6+aOYZEYHCCUbIu74fgoJmXZeMABk02zjgT1DxBqQkGywCsZbimuBMO3+zc+mb7a/FqCYmOw+r1hnLyv/xoNEUHese3rvTsBPhMd3aGOrXbOynFFRc8xFgo9R0XOa7/vgT+DXRwEplgzuxnVWhJxEdp9aobHb2fyr+s3SkHoHnWPQrAO9x2p2g6lVP0xHhgFjy13boDnpJ7i74pLjcLQEhDloy2/ijL8v4POKJvgFQKAAA=</values>
     </sys_hub_action_instance_v2>
@@ -938,16 +1274,16 @@
         <display_text/>
         <flow display_value="Treinamento LifeCycle">c6ed340783536e50a6adb955eeaad3cd</flow>
         <generation_source/>
-        <order>12</order>
+        <order>19</order>
         <parent_ui_id>d768a47b-fe5d-4c91-9339-9b2b1d820de7</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 20:51:52</sys_created_on>
         <sys_id>02c159e683a3a210a6adb955eeaad3c2</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:03:41</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:03:47</sys_updated_on>
         <ui_id>e897641c-06da-49c0-ba21-c822a9f63486</ui_id>
         <values>H4sIAAAAAAAA/9WW207jMBCGXwXluqnipG1S7hAVEhIHCVhuViia2GNqyU2C43DYikfap9gX23GSnqAcd1lpLz0+/fPPfHG+zz0lvF1vIBIhxpIFkjEWsGDIQpZgghmPRzGGidfzcpghrTTICyNofAu6doH5fN8gWBQp6/PaGMzt4yPNC1WVGh4uu2UU4VOlBc17u9+vel4Jhk60aLzd+ZOp90rSkKGmpWcLTU812ofSjUXB6xnpStUieNTtnHQzO4cTmqFNTg7reXhvMRdIOiToCnveDHIBtjAPywglLU5zvQpMVW7bRGdwX6kfdHMUunUSKTPembAcpp1BbVhOwMK5NTW3tVn6VSiOVeuJQAm1tvvrsXbBaWlVkbdbLGR6sbvQ9Sw/aR3xlges1aOuSASWLlGnnC6nLOT5tLg7W4g8UHljSZeiLjjo5QisNSqrrZMz92p1sc3tNrzdb9TYLJxBWar8Oi1Ncaua+0j9rH+tadCXurgjmZW6zvvAXap9qgT0Dyg+acKXYJTL+5iOoc3uzm+5uqnx0PWRYEEcjQPux+Ew8gcBBz9LROZDFsrhYDBKRhnzHnte9VDta6iqlWNUqvSmdgm3/nVOpY3ZjdNp03BuMzeqtHsk7xY7fx57HVsJe62Ro3DVt2tnrvi6T1mUxMkwSq1BlUMakF9kPK9J7XPOjmnu18/F5MeQe4fSBXIXTaNtV95R9yx2tL5356Sd6JgLP8hc26xbkEuC/wi5Lq0/Z27D603kNtz+J8TxLMtkhmOfZZz7gxgTPwkh9nEY8EiGURDE8hPEvcXZ4PXuXXvD8sIqqTg0RVyRJuKRGLMxJhHIMGQBjEBk4+EQEUBE4Wg7bA2IO3vOSRDw8WfubdUL5k42ZW9PpoNvhcAme2dr8Q696HX0WtI+89pRffHWlQ9noHTattILPD7J7S+z+ZKSDWBBSuTuP0Yq1IJ6Lm32fMnTKc8RDJ8euJtcDVs6N+HeKCwhTnc8g3u9nF/H9sXznqrQpp0tqTsglYWhZ4lWNRk+/SQMxgzjKEz88SikTwJGQz8TUeQz+kQQXihD8TWP8NVv9m0bveIKAAA=</values>
     </sys_hub_action_instance_v2>
@@ -960,18 +1296,18 @@
         <display_text/>
         <flow display_value="Treinamento LifeCycle">c6ed340783536e50a6adb955eeaad3cd</flow>
         <generation_source/>
-        <order>4</order>
-        <parent_ui_id/>
+        <order>10</order>
+        <parent_ui_id>8623886c-072f-496a-a8d8-9c158c15e751</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 20:51:52</sys_created_on>
         <sys_id>0ac159e683a3a210a6adb955eeaad3bc</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:03:41</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:03:46</sys_updated_on>
         <ui_id>46cb7996-d313-44a2-972c-4d69cfaf78cb</ui_id>
-        <values>H4sIAAAAAAAA/+VVy47aMBT9FeR1FCUEKMOuAiFVmoc0U7GZzkSOfQOWnEdth4EiPqlf0R/rTeKECNCUkWaDyia6L/ucw7nJ844ITiZkANzzb/wRC/wg6Htefzzwo1EQ+X0eUACfOCSlCWCnApYpjvGayqJM7HZTBdQAD32XFUpBavZ7rHOhc0m3C9uGGbYSkmOdTJ5fHJJThScaUGSyOypdCknSCCS2PjaYjjGabV7GPGNFgrhC0SRv7eTMVnrfZljBoRKO7zkENgZSDggkplKDQxKacmoytSUTowpMIGn+kMpt27ESqamJJnSjxS+8eeCVfTEgM2ZFaMPQClSn4xk19AlPZqZQrV6ZYKBrTTjEtJBm2s3VDQ+5EVlajxgayWY6k0WS3teKkPaAzv9RaAQBecmzRF7Tip9W2dtjA3Iu0koSS1FmjMo2osYoERWmhLMjIKHSOKF5LtJlmKtsLaphhJK4S4mBG8vsDe/UYpm6lJW4XVSVunPMz6r0gipRkrjDY3B47xC91VNJtT5QQQ3Dn0WJpCZmKYSVCpUEYeWEcpgpkZuveNUaLPC9Y00fDd9zGLs5GKpz5sH4m9APxl/GwyA0CkRKQw+5oyKsQLSnC3CHtT+/m+LHduECpM0ufK8ccB65XYeT3G13tndfF+wyDD9tGcbXtAyWxtVvw792wOu/+5btOKmyve74Xxt86/8oPC/g/df6eer6800fc/8FGBv3zwVIrs+AbqwPCaIzENYkjuxvi72FLbbfg0/bAX/kVb8r2oT/5rPw8heQY6g9DQkAAA==</values>
+        <values>H4sIAAAAAAAA/+VV227aQBD9FbTPyLIxUMJbBUKqlIuUVLykkbXeHcNK60v3QqCIT+pX9Mc6ttfGgiglUl5Qeds5M+tzDmfs5z0RnEzJELgf3ARjFgZhOPD9wWQYxOMwDgY8pAAB6ZOMpoCdCliuOJ43VNqysN/PFFADPAo8ZpWCzBwOiHOhC0l3S9eGFbYWkiNOps8vfVJQhTcaUGS6P4EupSRpDBJbHxtOpxzNrijPPGc2RV6RaIq3bnLukN63OSI4VNIJ/D6BrYGMAxJJqNTQJynNODW52pGpURYLKJo/ZHLXdqxFZmqhKd1q8QufPPTLvgRQGXMmtMfIGVSXkzk19AlvZsaq1q9cMNC1JxwSaqWZdWt1w0NhRJ7VI4bGspnOpU2z+9oR0l7Q+T+sRhJQlDpL5rWs5Gmdvz42JBciqyxxEmXOqGxP1BglYmtKOnsCEiqPU1oUIltFhco3ohpGKqm3knjwEpm/4jO1WGUeZSVvD12l3gLr86q8pEqUIu7wGhw+9Ine6ZmkWh+loIfRT1syqYU5CVHlQmVBVCWhHGZKFOYrPmoDjvih70Ifj95LGLs5Bqpz5zH42ygIJ18mozAyCkRGIx+1oyPMItvzBbhD7M/vBvzYLlzAtNmF71UC3mbu1uGsdtud7d3XgFuG0actw+SalsHJuPpt+NcO+IN337KdJFWx1538a4Nv/R/W90M+OI/7CfqxvF/Aqsn7QoDk+g2aTdghRVoGopr2SeAd2Fs6sP0CfFrqg7Ff/a4o+//Nh+DlL1M0y0L/CAAA</values>
     </sys_hub_action_instance_v2>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
@@ -982,16 +1318,16 @@
         <display_text/>
         <flow display_value="Treinamento LifeCycle">c6ed340783536e50a6adb955eeaad3cd</flow>
         <generation_source/>
-        <order>7</order>
+        <order>13</order>
         <parent_ui_id>50e479df-7ffd-4d57-9636-bc205466a55c</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 20:51:52</sys_created_on>
         <sys_id>0ac159e683a3a210a6adb955eeaad3bf</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:03:41</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:03:47</sys_updated_on>
         <ui_id>2e51528a-2f5a-4b49-9d9a-5eefc614c8da</ui_id>
         <values>H4sIAAAAAAAA/+VYTW/bOBD9K4LOjlfyt3MrEhgo0G2AJttLt0tQJBVzlyZVkkqaGP7vHYqUbdiKbaEOkGBv5nBIvpl5b0j52zLmNL6M6TSZ5tPpcDJOkn4/SUajPsFplvVHJEsyPIg7scQLBp4WZ4LB8AGL0o3Nk8FFoRWMkf/BNExTbgqBn74Grw/BBWbInAuqmYwvv33vxAXWsK+FNZfLnalTgQmcMQGudwHZDlD7VKyHqJrztk/by6LPfkJp6qAknZj9tExSBhhyLAzrxAssKbZKP60tmmF6I8XGMOfSwo6xc/5p+DOcO0mcX84gKsL83HqIQpK8Ob/GFt9aXRJb6uBK5ooTZnw+KMtxKezVts073BSWK+mX+LD9aiXKhfzs0xGvN6hrApbSAAhWuEAd8hBGfjtXj19qlDMuq5yESaEIlLEeYWs1z0rr8CxjJtgCNkILIAKX98jVnFeLAcuiey9g0M2FeoRDDb+XXUwc8C7kFXdnYL+uzF+x5i6KP2Gbikw5F8AQ5EtoVKmrVD4gIkpTTWgsjd8rXnUcJa8ENmYTOaQc/Sgdbp+HEDHySXNLiOaF/QBbPLAQ3KpTa2N4kILTDeWIkpQ7FKZZIH+XsANdLq+AOZZRlHZJqSHJdrX6x1gweQfN/mUE5vdl9Ft7tRTe8ahr4V1th92UiiDBPdunpg2CBNOzSXCQJO9JhHD429Nge1X5FByRVkoPkoxu+GSUtsjncktb+wppzfMTINQ8v3HMjLKnl1AFmuecCdp008zcxM5N0/t/3jRvkuQAiCJfPS4Fl9WzAYC+FvuHB6mXpTs8q+i1da84GzZkXwM4sip6bq2EE+DUSriFs6M7j6cBYt3vK8rs9vraGATQP5sA+r3zCGC5DnOdyIac1y9FV83a/9n5411/oODWgnTVJLBWZ6Ztz+yt9gXcb6XgbbL5mesXOHfmJ+ULiuy8ZguYw9JwHvL6RY+c3jO7Ob32oso+YvFf03xgHKoLVYX3Cs/T9OAXUrb1POU5WkDleAGvaM0IkMMgrBnKVSkpCu/nDZFcJXOujQ3O+43mCwP9yEiBMCM7Z1HlHa29W17Ex+OoU/kxj+pAwmkmgkCiKpBoHUi7sNs0rcEZH6fnblozzEVVDfg0KrbKybRW+oXGdaSQBxhxYlc7EVR6VlC/3/aaJNDY/o5gfRff2edvTYThbNDDo3E/TZMkTeg4mYzH6WSU5SM8HuQbjSJkJIFuCjvnQBXYHtXUqOuc7Pcf31LbNpoTUNUUvFbSfUb3xjZysKC+UQ3rOPDQUDKlBMNyp6PcwT3xxyzgD3wdvrmu8i7+dSr53W6mvakx16/1bij5X5L/KNlHR7EJS3qTlJKLyTgdXwxyOrqYUjy8wNNsOO5TRgb5OZ8C338BGKjjIscVAAA=</values>
     </sys_hub_action_instance_v2>
@@ -1021,7 +1357,7 @@
         <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
         <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
         <attributes/>
-        <comment/>
+        <comment>Somando uma vaga ocupada</comment>
         <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
         <display_text/>
         <flow display_value="Treinamento LifeCycle">c6ed340783536e50a6adb955eeaad3cd</flow>
@@ -1032,10 +1368,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-29 15:03:40</sys_created_on>
         <sys_id>7ede9fdb832ba610a6adb955eeaad3c2</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:03:40</sys_updated_on>
+        <sys_updated_on>2025-09-01 20:08:59</sys_updated_on>
         <ui_id>ea9489f3-7e9a-4488-856c-11e5f6acc741</ui_id>
         <values>H4sIAAAAAAAA/+VV207jMBD9FeTnpkqaSy9viAppJRYkWPGyi6KJPSmWHCdrO4Vu1H/fya1UgFiQeEGbN894xuccz4l/NkwKtmIRCj9YBgkPgzCc+f5sEQVZEmbBTISAGLAJ01Ag7TTISyNovQVVt4Gm4XGyzKNl4M39JPCiPIo8oBZeEM1FkOAy41E4ve7q9nuqFNJWCna3QwOK8HuphEHNVj/vJqwCQ2c5NGzVPEu9F6yCDBVtvR7RPkfvdlW7FiWvC9QulWPwYqhcD5mTb2vKUFELJ/AnDB8daoEEJAdlccIK0AJcaXZs5UxNAYMgrrTaHXbcS+16ogU8WvmHTo78dl+OxIwPIhyW6SBQH87X4OCGOnNXm4NepeRoe00E5lArd3Yc6zdcVU6Wui9xkKmxulR1oS97RdihwdF91JZAYNXybJH3tPKb+/LhegR5LnUnyUBRlRzUYQXOGZnVroXTMFTYaVxAVUm9SStTbmVXTFCK6UbRYpqr8oHOtHKjp8Bb3FNSFabnFF934VswsiXxndpQ8X7C7M6eKbD2iQppmP6uWyQ9sYFC2qnQSZB2k9AWcyMrd0pHbXEAvp8MdsjityaML58G6qjnkyUe0yBczBdxmDqDUkPqp7AhJPBy+E/H+Mcs8A6AowV+dBf/OuDBBS9iF8e1J5d9YvBA/GkeWHwlDww0vrwJ/jX6/uzNn+vRJHXTbo/GfgsbsCn9NysQYH/Vvh+KpskFuQC0zUtTrOJMzJfCz7wYM/SiOc68ZRJyD7JwlvA4Qh6/+kZ8ZuuPOe0deoxOO5eohH1FoNFmWBAnh2kv2DOrDcmT2yF5eHI+zW9B4nffF3Ldf/Py3P0FqRsmbYoJAAA=</values>
     </sys_hub_action_instance_v2>
@@ -1048,24 +1384,68 @@
         <display_text/>
         <flow display_value="Treinamento LifeCycle">c6ed340783536e50a6adb955eeaad3cd</flow>
         <generation_source/>
-        <order>5</order>
-        <parent_ui_id/>
+        <order>11</order>
+        <parent_ui_id>8623886c-072f-496a-a8d8-9c158c15e751</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 20:51:52</sys_created_on>
         <sys_id>86c159e683a3a210a6adb955eeaad3be</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:03:41</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:03:47</sys_updated_on>
         <ui_id>cac7c4c2-db27-419f-97d4-5f7f32d41dab</ui_id>
         <values>H4sIAAAAAAAA/+1Y0W7iOBT9lcrPlHUISQNvVVGlWe3MSG1nXkoVGecGPDIOEzudsohP2q/YH9ub2CEZaBnYZR66nRck33vtnHtyTmxzvyIiIUNyEaU9GAx6dOJR6lMaBZxGPkz8i/DCZ5ySDlFsDliZA8/yBMePTBZlYLW6yoEZSGKvy4s8B2XWa8wnQi8kW352ZRjhMyETzJPh/UOHLFiOKxrIyXC1lToUkmQTkFh6U2PaxmiWi3KcZLyYI65Y1ME/3MyRy5y9G2EGJ5VwaIfAkwGVAOJImdTQIXOmEmayfEmGJi8wgD0nH5VcbipmQhnb55w9afEnPtjvlXUpYGPccbAZxo4fG05HzLBbXJmbIt/QlQkO2lKSQMoKaa7aMVvwcWFEpuwUwyaynp3JYq4+WELIZoHW6yg0goBF2WeJ3LaV3s6ybzc1yGuhKkZcizLjTG5GzJhcTApTwlkRkFBRPGeLhVDTeJFnj6KajFDm3anEQTeV2Td8phZT1WW8xN1FVln3GuOjKvyZ5aJs4j0ug5PXHaKX+koyrZtWkMP4a1EisY25FuKKBUtBOY/nYmEu8SmP4DCvO07uE75XW7yRkl2uUftT7PnRRRT4sclBKBZT7Bh54AVi3FX9e8z9/VedPM4AB4CsDXDnUG6BdvKvhnGV+1791bSzDzbhxO/tF7+LNOq3snlG/BF9ReJ3bb169f9I+NAP/QB/LlKfej2PRhBGER9QxqMwDPp+oyFEgD0wGeOr1rh2Y4ETfNsPgFFL+9LhOLupcbwI0Mld44tR0y2p39ZBJ/PekTJ/+SPvhW9J6IW422LZRnZ4/jmOKB/3SYmvBbwrdRT2JuGARsl5ktLJeT/yg3PGgZ5D6AUQJCEPPP8nuIh6+77MSfSMSFMBsn1qqhO7ZmpljjPVAah2THXtYL0E11mqGj63g1Tzt3aQ01krovQ1eestnaD4XrFBayP5khW52uOAeCZ0pYwXndCqOM4RB4CsHfG7RbltiG3w/8YP/i8//P/90A/2Sq11ON+ommcqESVi3XKF/TKDvoEvwI2+VMtP98/csLsZQsTAZNlFKbEp5Ov1w66D/uNqx7ntAAo2F/ZCgv4RJc5rzTnPTWr7rTkduqTzXP9UV/hXZrm3co/he7WWDhptJQUShHJv/2M1Jhb2mAzHRGUKxqQzJmVVXIqrCmMFgtskqthqtV7bSJEzt4DXGjazE7bUVaXmM0hQm1X0u0hcmcHFT/GH2QGc1P4bFXA2sqTs0lRfo2qclhexs9fduoJqpd/uRHvPC0625/V/2e8Ul6Z4c63ADQ2/fif05MM/dPj860UWAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Notification">0d8dd9f10f11101051218e8ebc767e27</action_type>
+        <action_type_parent display_value="Send Notification">7eda5d710f11101051218e8ebc767ec1</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>0d8dd9f10f11101051218e8ebc767e27</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Treinamento LifeCycle">c6ed340783536e50a6adb955eeaad3cd</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>295131a9-3533-4d56-b0ed-bc87f56042d5</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 23:03:46</sys_created_on>
+        <sys_id>a08968e883bb6210a6adb955eeaad339</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 23:03:46</sys_updated_on>
+        <ui_id>0c0dbf6e-9fa3-4581-9d62-7a1b5ff25cb7</ui_id>
+        <values>H4sIAAAAAAAA/9WW207jMBCGXwXluqnipG1S7hAVEhIHCVhuViia2GNqyU2C43DYikfap9gX23GSnqAcd1lpLz0+/fPPfHG+zz0lvF1vIBIhxpIFkjEWsGDIQpZgghmPRzGGidfzcpghrTTICyNofAu6doH5fN8gWBQp6/PaGMzt4yPNC1WVGh4uu2UU4VOlBc17u9+vel4Jhk60aLzd+ZOp90rSkKGmpWcLTU812ofSjUXB6xnpStUieNTtnHQzO4cTmqFNTg7reXhvMRdIOiToCnveDHIBtjAPywglLU5zvQpMVW7bRGdwX6kfdHMUunUSKTPembAcpp1BbVhOwMK5NTW3tVn6VSiOVeuJQAm1tvvrsXbBaWlVkbdbLGR6sbvQ9Sw/aR3xlges1aOuSASWLlGnnC6nLOT5tLg7W4g8UHljSZeiLjjo5QisNSqrrZMz92p1sc3tNrzdb9TYLJxBWar8Oi1Ncaua+0j9rH+tadCXurgjmZW6zvvAXap9qgT0Dyg+acKXYJTL+5iOoc3uzm+5uqnx0PWRYEEcjQPux+Ew8gcBBz9LROZDFsrhYDBKRhnzHnte9VDta6iqlWNUqvSmdgm3/nVOpY3ZjdNp03BuMzeqtHsk7xY7fx57HVsJe62Ro3DVt2tnrvi6T1mUxMkwSq1BlUMakF9kPK9J7XPOjmnu18/F5MeQe4fSBXIXTaNtV95R9yx2tL5356Sd6JgLP8hc26xbkEuC/wi5Lq0/Z27D603kNtz+J8TxLMtkhmOfZZz7gxgTPwkh9nEY8EiGURDE8hPEvcXZ4PXuXXvD8sIqqTg0RVyRJuKRGLMxJhHIMGQBjEBk4+EQEUBE4Wg7bA2IO3vOSRDw8WfubdUL5k42ZW9PpoNvhcAme2dr8Q696HX0WtI+89pRffHWlQ9noHTattILPD7J7S+z+ZKSDWBBSuTuP0Yq1IJ6Lm32fMnTKc8RDJ8euJtcDVs6N+HeKCwhTnc8g3u9nF/H9sXznqrQpp0tqTsglYWhZ4lWNRk+/SQMxgzjKEz88SikTwJGQz8TUeQz+kQQXihD8TWP8NVv9m0bveIKAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Como rejeitado, desconta 1 vaga ocupada</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Treinamento LifeCycle">c6ed340783536e50a6adb955eeaad3cd</flow>
+        <generation_source/>
+        <order>16</order>
+        <parent_ui_id>50e479df-7ffd-4d57-9636-bc205466a55c</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 19:54:12</sys_created_on>
+        <sys_id>b31ef75083f76210a6adb955eeaad326</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 23:03:47</sys_updated_on>
+        <ui_id>b1c98c72-674c-4eec-a01a-508f15d7177b</ui_id>
+        <values>H4sIAAAAAAAA/+VVwU7jMBD9FeRzUyV10ja9ISqklViQYMVlF0UTe1IsOU7WdgrdqP++TuKUChALEhe0uXnGM37veV78syWCkxWJkYdRGs0ZjSidheFsGUf5nObRjFNAjMiEKCjR7dTIKs3deguy6QJty5J5WsRpFCzCeRTERRwH4FoEUbzg0RzTnMV0et3X7feukgtTS9jd+gYuwu6F5BoVWf28m5AatDvLoiar9lnqvWAl5Cjd1usR7XP0dld3a16xpkRlMzEGL3zl2mdOvq1dxhV1cKJwQvDRouLogBQgDU5ICYqDrfSOrKxuXEAj8Csld4cd90LZgWgJj0b8cSfHYbevQMeMeREOy8wLNISLNVi4cZ2ZbfRBr0owNIMmHAtopD07jg0brmorKjWUWMjlWF3JplSXgyLk0ODoPhrjQGDd8eyQD7SKm/vq4XoEeS5UL4mnKCsG8rACa7XIG9vBaQlK7DUuoa6F2mS1rraiL3ZQyulGusW0kNWDO9OIjZoC63BPnaowPXfxdR++BS06Et9dG1e8nxCzM2cSjHmi4jTMfjcdkoGYp5D1KvQSZP0kdMVMi9qeuqO26IHvJ94OefLWhLH0aaCOej5Z4jGL6HKxTGhmNQoFWZjBxiGBl8N/OsY/ZoF3ABwt8KO/+NcBexe8iF0c155cDgnvgeTTPLD8Sh7wNL68Cf41+uHszZ/r0ST1026Oxn4LGzCZ+2/WwMH8asKQ8rYtuHMBKFNUulzlKQBbJDSgCaZBTGkUAGcYJIAFTVPgCY9feyM+s/XHnPYOPUannQuU3Lwi0GgzLB0ni9kg2DOr+eTJrU8enpxP81s0D/vvC7nuv3l57v4Cxp8D2YoJAAA=</values>
     </sys_hub_action_instance_v2>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
         <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
         <attributes/>
-        <comment/>
+        <comment>Busca o sysID da agenda o curso que foi matriculado</comment>
         <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
         <display_text/>
         <flow display_value="Treinamento LifeCycle">c6ed340783536e50a6adb955eeaad3cd</flow>
@@ -1076,10 +1456,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-29 15:03:40</sys_created_on>
         <sys_id>bede9fdb832ba610a6adb955eeaad3c1</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:03:40</sys_updated_on>
+        <sys_updated_on>2025-09-01 20:08:59</sys_updated_on>
         <ui_id>c569f491-7061-4f44-a002-147d16e9bc43</ui_id>
         <values>H4sIAAAAAAAA/+VYUW/iOBD+K1GeKZcQINC3VSuklfa20ra3L3sry4kdsNbYWdtpSxH//cZxAhGkQHRUarVPyOOx/c3M940dfqx9Rvxrn0yDaTadjiZxEERREIzHUYrDJInGaRIkeOj3fIGXFDwNTjiF4SPmhR0/ozCaxJNRhIyiTGAUIDyngmDwIUznHK++V66fanu6YJwoKvzrHz97fo4VbG2o8q/Xe1PnYuM4oRxcHypwe1jNKt8OUTnnbF+ay7yvbkIqYqEEPZ8+GwBMAUOGuaY9f4kBv5FqtbUoismd4DvDggkDO/rW+VmzFzh3Eli/jEJUKXVz2yGqUuTM2S02+N6oIjWFqlzThWQp1S4fhGa44OamaXMOd7lhUrglLmy3WvJiKb66dPjbDeqKgKXQAILmNlCLvAoju1/Ip281yhkTZU6qSS5TzLcjbIxiSWEsnrVPOV3CRmiJ85yJOcqVfGTlYsCy7M85DPoZl09wqGZz0cepBd6HvOL+DOy3pfk7VsxG8TdsA4sBEOPAEORKqGWhylQ+opQXupxQWGi3l7/p+XqlbzjWehc5pBz9Lixul4cqYuSSZpekiuXmE2zxSKvgNr1aHqOjFJzuKJdKQZhFoRsaATSIkX8LWEzW6xsgjaEEhf20UJBfY3+13GwOFXP+wo6SOh1PLambZkBtQVbiOrB9adugEld4MXENg+AjyQsOf3/q6q4Xl4ITognJUZKRHZ+0VAa5XDZUcyiHzjw/A0LN8zvLTC9ZvYaqonnGKCdtd8jMTuzdIYM/8w55lyQHQAS56jHBmSgfBAD0rdg/Okq9JNzjWUmvxo1hbVinhxrAnpHeS2clnAGnVsI9nO09ODwtEOt+X1Jmv9fXxkoA0cUEEA0uI4D1NsxtIltyXr8BbTVr/xfrj/f9gYKNBeGmTWCdzgy7njnYHAo46qTgJtnczO0rnLvwY/EVRfbesgUsYGl1HnL6RU+MzKnZnV57EWmeMP/VNl8xDtWFKsN7g4dnePTbJ2k8PFmGllA5lsP7WNEUyKERVhRlshAEVS/jHZFsJTOmtKmcDxvNNwr6EZ4EYXpmQb3S29t6d7yIT8dRp/Jz5tWBVKdpDwLxykC8bSDdwu7StIYXfJxeumnNMONlNeCjJ2+Ukyol1SuN60QhjzDizK52JqjwoqD+f9trk0Br+zuB9UN8QV++NaUUJ8MBHsdRGAZBGJA4mMRxOBkn2RjHw2ynUYS0SKGbws4ZUAW2RzU16joHh/3HtdSujeYMVDUFb6WwX9aD2HgWFtTXq2GdBl41lERKTrHY6ygPcE/8NavwV3wdvbuu8iH+TyrYw36mnak112/1bijYP4L9LuhnS7EJDQaTkKRXkziMr4YZGV9NCR5d4WkyiiNC02F2yafAz/8AUihuuKQVAAA=</values>
     </sys_hub_action_instance_v2>
@@ -1092,16 +1472,16 @@
         <display_text/>
         <flow display_value="Treinamento LifeCycle">c6ed340783536e50a6adb955eeaad3cd</flow>
         <generation_source/>
-        <order>11</order>
+        <order>18</order>
         <parent_ui_id>d768a47b-fe5d-4c91-9339-9b2b1d820de7</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 20:51:52</sys_created_on>
         <sys_id>c6c159e683a3a210a6adb955eeaad3c1</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:03:41</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:03:47</sys_updated_on>
         <ui_id>0f5e9575-d9bb-4d93-8a86-8f5c663dc3f0</ui_id>
         <values>H4sIAAAAAAAA/+VV227aQBD9FbTPyLIxUMJbBUKqlIuUVLykkbXeHcNK60v3QqCIT+pX9Mc6ttfGgiglUl5Qeds5M+tzDmfs5z0RnEzJELgf3ARjFgZhOPD9wWQYxOMwDgY8pAAB6ZOMpoCdCliuOJ43VNqysN/PFFADPAo8ZpWCzBwOiHOhC0l3S9eGFbYWkiNOps8vfVJQhTcaUGS6P4EupSRpDBJbHxtOpxzNrijPPGc2RV6RaIq3bnLukN63OSI4VNIJ/D6BrYGMAxJJqNTQJynNODW52pGpURYLKJo/ZHLXdqxFZmqhKd1q8QufPPTLvgRQGXMmtMfIGVSXkzk19AlvZsaq1q9cMNC1JxwSaqWZdWt1w0NhRJ7VI4bGspnOpU2z+9oR0l7Q+T+sRhJQlDpL5rWs5Gmdvz42JBciqyxxEmXOqGxP1BglYmtKOnsCEiqPU1oUIltFhco3ohpGKqm3knjwEpm/4jO1WGUeZSVvD12l3gLr86q8pEqUIu7wGhw+9Ine6ZmkWh+loIfRT1syqYU5CVHlQmVBVCWhHGZKFOYrPmoDjvih70Ifj95LGLs5Bqpz5zH42ygIJ18mozAyCkRGIx+1oyPMItvzBbhD7M/vBvzYLlzAtNmF71UC3mbu1uGsdtud7d3XgFuG0actw+SalsHJuPpt+NcO+IN337KdJFWx1538a4Nv/R/W90Mensf9BP1Y3i9g1eR9IUBy/QbNJuyQIi0DUU37JPAO7C0d2H4BPi31wdivfleU/f/mQ/DyFzlTjzb/CAAA</values>
     </sys_hub_action_instance_v2>
@@ -1114,21 +1494,91 @@
         <display_text/>
         <flow display_value="Treinamento LifeCycle">c6ed340783536e50a6adb955eeaad3cd</flow>
         <generation_source/>
-        <order>9</order>
+        <order>15</order>
         <parent_ui_id>50e479df-7ffd-4d57-9636-bc205466a55c</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 20:51:52</sys_created_on>
         <sys_id>cec159e683a3a210a6adb955eeaad3c0</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:03:41</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:03:47</sys_updated_on>
         <ui_id>05bdf28b-3726-4282-a392-91d0c4017923</ui_id>
         <values>H4sIAAAAAAAA/9WW207cMBCGXwXlerOKc9gk3FUgJCQOElBuEIom9hgseZOQOBy64pH6FH2xjpPsCZZjS6Veeuyx//k9X5yLmaOEs+2EIhEilcyTjDGPeRHzWYIJ5jyexOgnzsgpYIq0skZe1oLGt6BbG5jNhMQwiSF1hWCxG4bouSnPpesFSSgYRh5Kf9znPT5SplBNpeHhfNiAIvxaaVFj4WxfXI6cCmo6y2DtbM+eTL1XrIYcNS09mat9qt48VHYsSt5OsTCZmgcPhszdYWZrf5dmKMnKYSMH7w0WAkmHBN3gyJlCIcCU9cMiUiOI40IvA9eqMH2hU7hv1A86OfDtOolUGR9MWAyzwaA+LHfBwKmpW27aeuFXqTg2vScCJbTa7KzG+gXHlVFl0acYyPU8u9TttDjqHXEWG6zcR9uQCKxsoVY5HU5VyNPr8u5kLnJPFZ0lQ4m65KAXIzCmVnlrrJyZ06qzTW734c1+o8Zu4RSqShVXWVWXt6o7j9RPx1eaBmOpyzuS2airYgzcljqmm4DxHsV3u/A51MrWfUjbULI983uhblrct30kmBcHqcfd2I8CN/Q4uHkichdyX0ZhOEkmOXMeR07z0OxoaJqlY3RV2U1rC+79G5zKOrM7p7Ou4Wwyr1VlvpG8Wxz8eRwN1CXstUYO/GXfruy5JO8+Y0ESJ1GQmRpVAZlHfpHxvCW1zzk7pLlfP+eTH0PuHUrnyJ11jbZZ+UDds9jBau7WUT8xMOd/kLm+WTcgl3j/EXJDWX/O3JrX68ituf1PiON5nsscU5flnLthjImb+BC79EbwQPqB58XyE8S9xVn4eveuvG5FaZRUHLpLXJLGQ+ARSzEJQPo+82ACIk+jCBFABIxthq0DcesErZUg4OPv3Nuy59AdreveXM1A35KBdfhOVuIDe8Hr7PWofea5owvGW3t/OAWls76XXgDySW1/Gc6XlKwRC1IiNygyqVALarqsy/mSt1OeItT8es+eZO+wx3Od7rWLJcbpjGd0r17n18F99rynGjTZYEtmN8hkWdO7RKu6Cp9+E8KUYRz4iZtOfPomYBC5uQgCl9E3gviif0fxNa/w5W/58tUc/QoAAA==</values>
     </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Atualizar as vagas somando 1 (alterando as vagas máximas definidas)</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Treinamento LifeCycle">c6ed340783536e50a6adb955eeaad3cd</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>295131a9-3533-4d56-b0ed-bc87f56042d5</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:14:28</sys_created_on>
+        <sys_id>e63e90e8837b6210a6adb955eeaad368</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 22:59:42</sys_updated_on>
+        <ui_id>838ad9bd-b400-4afd-9ebf-c4082b14ddf0</ui_id>
+        <values>H4sIAAAAAAAA/+VVTU/jMBD9K8jnprKbtDS9ISqklViQYMWFRdHEHhdLzsfaTqFb9b+vkzilAsSHxAVtbzPjGb/3Mq++3RIlyIIkKChL2YzHLI4nlE7mCctncc4mIgZERkakhAL9SYO8MsLHa9BNm9hu+XSWyiRl0TGdsSiRSRKBHxGx5FiwGaY5T+LxVde32/lOoWytYXMTBvgMv1daGCzJ4vZuRGow/i6Hhiy2z0ofBashR+2PXg1on6N3m7qNRcWbAkuXqSF5HjqXoXL0Y+krvqmFw+iI4KPDUqAHIkFbHJECSgGuMhuycKbxCYMgLku92Z+4V6XriRbwaNVff3NC23MSPTMeRNiHWRCoT8slOLj2k7lrzF6vSnG0vSYCJTTanR7m+gOXtVNV2bc4yPXQXemmKC96Rch+wMH3aKwHgXXLs0Xe05LX99XD1QDyTJWdJIGirjjofQTOGZU3roWzJaix07iAulblKqtNtVZds4dSjFfaB2Opqwd/p1Wrcgy8xT32qsL4zOeXXfoGjGpJ/PRjfPNuROzGnmqw9omK1zD707RIemKBQtap0EmQdZvQNnOjanfir1pjAL4bBTvk07c2jKdPC3Uw88kSjxmL58fzaZw5g6qEjGaw8kjg5fKfDPnPWeADAAcL/Oo+/OuAgwte5M4Pe48u+kLwwPTLPDD/Th4INL69Cd5bfTp588/1YJO6bbcHa7+GFdjfDaWx2G6l8MsPpZWVKRb5fDKVU8GjPJU8SpjAKGUxjSYskTRNEVDS156GL5j4OV99gP3gqzOFWthX5BhMhYWn4jDr5XlmrFA8ugnF/QPzZe5iM9r9vpHH/pt35u4fdj4X2XgJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>State = Aproved</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Treinamento LifeCycle">c6ed340783536e50a6adb955eeaad3cd</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>4f1780e0-8915-4bde-818e-a73ab766c4a3</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:14:28</sys_created_on>
+        <sys_id>ee3e90e8837b6210a6adb955eeaad367</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 22:55:34</sys_updated_on>
+        <ui_id>51690f15-2913-4baa-9e44-cf02561b381f</ui_id>
+        <values>H4sIAAAAAAAA/+VV227aQBD9FbTPyLIxUMJbBUKqlIuUVLykkbXeHcNK60v3QqCIT+pX9Mc6ttfGgiglUl5Qeds5M+tzDmfs5z0RnEzJELgf3ARjFgZhOPD9wWQYxOMwDgY8pAAB6ZOMpoCdCliuOJ43VNqysN/PFFADPAo8ZpWCzBwOiHOhC0l3S9eGFbYWkiNOps8vfVJQhTcaUGS6P4EupSRpDBJbHxtOpxzNrijPPGc2RV6RaIq3bnLukN63OSI4VNIJ/D6BrYGMAxJJqNTQJynNODW52pGpURYLKJo/ZHLXdqxFZmqhKd1q8QufPPTLvgRQGXMmtMfIGVSXkzk19AlvZsaq1q9cMNC1JxwSaqWZdWt1w0NhRJ7VI4bGspnOpU2z+9oR0l7Q+T+sRhJQlDpL5rWs5Gmdvz42JBciqyxxEmXOqGxP1BglYmtKOnsCEiqPU1oUIltFhco3ohpGKqm3knjwEpm/4jO1WGUeZSVvD12l3gLr86q8pEqUIu7wGhw+9Ine6ZmkWh+loIfRT1syqYU5CVHlQmVBVCWhHGZKFOYrPmoDjvih70Ifj95LGLs5Bqpz5zH42ygIJ18mozAyCkRGIx+1oyPMItvzBbhD7M/vBvzYLlzAtNmF71UC3mbu1uGsdtud7d3XgFuG0actw+SalsHJuPpt+NcO+IN337KdJFWx1538a4Nv/R/W90Mensf9BP1Y3i9g1eR9IUBy/QbNJuyQIi0DUU37JPAO7C0d2H4BPi31wdivfleU/f/mQ/DyFzlTjzb/CAAA</values>
+    </sys_hub_action_instance_v2>
     <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=c6ed340783536e50a6adb955eeaad3cd"/>
-    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=c6ed340783536e50a6adb955eeaad3cd^sys_idNOT IN42c159e683a3a210a6adb955eeaad3c4,8ec159e683a3a210a6adb955eeaad3c2"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=c6ed340783536e50a6adb955eeaad3cd^sys_idNOT IN2e3e90e8837b6210a6adb955eeaad36b,42c159e683a3a210a6adb955eeaad3c4,8ec159e683a3a210a6adb955eeaad3c2,e63e90e8837b6210a6adb955eeaad36a,e8a7a82883bb6210a6adb955eeaad3ca"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">063e50e8837b6210a6adb955eeaad3c8</block>
+        <comment>Se as vagas ocupadas &gt; vagas</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Treinamento LifeCycle">c6ed340783536e50a6adb955eeaad3cd</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>4f1780e0-8915-4bde-818e-a73ab766c4a3</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:14:28</sys_created_on>
+        <sys_id>2e3e90e8837b6210a6adb955eeaad36b</sys_id>
+        <sys_mod_count>17</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 23:03:46</sys_updated_on>
+        <ui_id>295131a9-3533-4d56-b0ed-bc87f56042d5</ui_id>
+        <values>H4sIAAAAAAAA/+1VXW/TMBT9K8jPaZTv0b5NnSYhDSZt015gim5sp7Vw4mA77UqV/851kqYVK4IBEi+8xce+955zeo+6J6q1TWvNg7o0Rqxqsvj45BFROwy/96SGipMFoapmwgpV5z3gkQ3I1l3gJxOmkbB7PCJ0LSTTfOzWgMYayzVZ7L+7EgwLygDKcE5DGkdZHAVB9DYJiywuwojFwCHGhhIKLvHp8kDjzU2PeD/kZ3eNw43Vol6N55uxy/0BVJo5VmHgEf5sec048ilBGu6RCmoGVundhGgO7LaWR2AtajsIruDZiK84MEpT97DkKJGObkzHfHRqgMsrsIBUWmpbPRmnBOVmMIfxElppl6fY8OC2cVKHEguFPFQr2Vb1h8ERMjU4+WFagyR445Q66qOO8n6ttncHltei7l0ZL6WiIKcTWPSuaK3jsydc8gob5RU0DTqaN1ptRF+MXCp/JfHgl1JtcajbLh+oI+6jseBfI37Vw4+ghVPxHttg8UCzACNo3m8itkObOOk8YnZmKcGYo0h0N//SOoqD5FFcPvjjSqgWjb3EyRs+6ui8l4t9stP7PU2zeZnMw9lFkIWzpEySGeBizsLkgoUZnxc0if07TnGB/A2swOSKtg0wMF33qQ2CmP9Gj657GaZ/SeV1KZ5DWqZhkJ5PcZKdS/GZ/L4yutFPouv25heTGwTB/+j+cXSFyYfAjdr64X8xuU8upsPMyWsqDFJ7cNi7wz+Xu9jhcgl6Cm2V/uxEHbHuGw9DJA4DBwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
     <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
         <attributes/>
         <block display_value="">aa8d9dde83af2210a6adb955eeaad39d</block>
@@ -1140,17 +1590,17 @@
         <flow_variables_assigned/>
         <generation_source/>
         <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
-        <order>10</order>
+        <order>17</order>
         <outputs_assigned/>
-        <parent_ui_id/>
+        <parent_ui_id>8623886c-072f-496a-a8d8-9c158c15e751</parent_ui_id>
         <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 20:51:52</sys_created_on>
         <sys_id>42c159e683a3a210a6adb955eeaad3c4</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>34</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:03:41</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:03:47</sys_updated_on>
         <ui_id>d768a47b-fe5d-4c91-9339-9b2b1d820de7</ui_id>
         <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
         <workflow_reference/>
@@ -1166,22 +1616,91 @@
         <flow_variables_assigned/>
         <generation_source/>
         <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
-        <order>6</order>
+        <order>12</order>
         <outputs_assigned/>
-        <parent_ui_id/>
+        <parent_ui_id>8623886c-072f-496a-a8d8-9c158c15e751</parent_ui_id>
         <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-26 20:51:52</sys_created_on>
         <sys_id>8ec159e683a3a210a6adb955eeaad3c2</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>32</sys_mod_count>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:03:41</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:03:47</sys_updated_on>
         <ui_id>50e479df-7ffd-4d57-9636-bc205466a55c</ui_id>
         <values>H4sIAAAAAAAA/+1V224aMRD9FeTnBe0NKLxFRJEqJY1Uory00WrW9oJbY29tL4Su+PeO9wKooZeoeezb+sx45pzxHG1NdOXKytkHfWWtWCky//QUEKE8ht81UbDhZE6oVkw4oVXWAAHZgqx8YMkHd6Bgxc3A8NLoLWCQCVtK2D/+LoeuhWSGdx1LMFjXcUPm9U8hwbBEEUIRzWhEk3iSxGEYv0ujfJLkUcwS4JBgQQk5l5i66KkObhsk+KUGty89bp0RatWdb7sqyx7UhnlWURgQ/uy4Yhz5FCAtD8gGFAOnzf6IGA7sXskTsBbKYTnik5+t+I4N4/HYJxYcJVLeBo/HrJtdCxfX4ACpVNRVpkulay0ot+1wGC+gkm5xjrUJ96WX2l5xkMv+tpbVRn1oJ0KOBfqnQqSySIKXXqmn3ukolmu9+9izvBGqmUoXlJqCPJ7A4ezyynk+NeGSb7BQtoGyxIlm/v1Fcxm5bEYriYdRIfUOm/oNHAH1xEc4WBjdIH7dwI9ghFdxh2XwckszByto1mwrlsMxcXIIiN3bhQRrTyJxutm3ylNsJXfisnY+/go1onRX2HnLOx2H4OXyn+19XVOgU5rSeMjyeDpMo1kxnE1ZOhwX0yKJWRoxyEfI1u+7zKwDxw+Hz1UYJrjbXzh1uEgvrPJWZV/nrhmMi3EUji+7K51cctcFX73SUvEfLOXf8y8dFYbhf0v9s6WEzVojdNqa5m/oqCdvn7bncdZUWKT24LH3/V/HB/a4XIKeQzttvnpRJ+zwA+6nryi/BgAA</values>
         <workflow_reference/>
     </sys_hub_flow_logic_instance_v2>
-    <sys_hub_pill_compound action="delete_multiple" query="attached_to=c6ed340783536e50a6adb955eeaad3cd^sys_idNOT IN0fde9fdb832ba610a6adb955eeaad3de,4bde9fdb832ba610a6adb955eeaad3de"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">ce3e50e8837b6210a6adb955eeaad3c4</block>
+        <comment>Si o Registro foi criado pelo trei-admin Andres</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Treinamento LifeCycle">c6ed340783536e50a6adb955eeaad3cd</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:14:28</sys_created_on>
+        <sys_id>e63e90e8837b6210a6adb955eeaad36a</sys_id>
+        <sys_mod_count>17</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 23:03:46</sys_updated_on>
+        <ui_id>4f1780e0-8915-4bde-818e-a73ab766c4a3</ui_id>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0PPxvijCWveQkqh0K2wlr5sxVxLciImS54+knom/31XtuOENWPrtse+WUe6V+cc3YM7or1rvLMPemmtWCuy+PwUEaECht8dUVBzsiBUKyac0KrogYhsQfqwgZ9M2EZC+3hE6EZIZvjYrQGDNY4bsuh+2hIMC6oEqvSSpjTP5nmWJNn7i7Sc52WasRw45NhQQsklHl0daLy77ZHol/xc2wTcOiPUelzfjl3uD6A2LLBKk4jwZ8cV48inAml5RGpQDJw27YQYDuxOySOwEcoNgmt4tuI7XpjNZuFgxVEiHd2YlsXo1ABXV+AAqXjqvJmM04JyO5jDeAVeutUpNhy4a4LUocRBKQ/VWvpafRwcIVODk4fxFknwJigN1Ecd1f1G7z4dWF4L1bsybkpNQU4rcOhd6V3g0xEueY2NihqaBh0tGqO3oi9GLnW8lriIK6l3eGmYrhhoIB6jsRBfI37Vw49gRFDxAdtg8UCzBCto0U8itkObONlHxLZ2JcHao0h0t/jmA8VB8iiuGPwJJdSIxi3x5i0fdeyjl4N9MtNdt8K3dpwVaUy9QVdcjBcXdETLdr//4pMkZ0uFs2xfZuAvOrwuM5cwq2ZpMjufmYv5ucycScsrg5L9Jijhlf4wJ0mSvAXln4MibDGM96itv/w/5uQphGK4c/KaCovUHgJ2c/hPhI0Wh0vQU2inzdcg6ojtfwAyQ9a8cQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">40a7a82883bb6210a6adb955eeaad340</block>
+        <comment/>
+        <connected_to>4f1780e0-8915-4bde-818e-a73ab766c4a3</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Treinamento LifeCycle">c6ed340783536e50a6adb955eeaad3cd</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:55:34</sys_created_on>
+        <sys_id>e8a7a82883bb6210a6adb955eeaad3ca</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 23:03:46</sys_updated_on>
+        <ui_id>8623886c-072f-496a-a8d8-9c158c15e751</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=c6ed340783536e50a6adb955eeaad3cd^sys_idNOT IN0598a0a883bb6210a6adb955eeaad3d8,0fde9fdb832ba610a6adb955eeaad3de,4bde9fdb832ba610a6adb955eeaad3de,588140a483f76210a6adb955eeaad3e2,948140a483f76210a6adb955eeaad3e2,a23e90e8837b6210a6adb955eeaad399,a63e90e8837b6210a6adb955eeaad399,b71ef75083f76210a6adb955eeaad341,c598a0a883bb6210a6adb955eeaad3d8,ea3e90e8837b6210a6adb955eeaad398,ee3e90e8837b6210a6adb955eeaad398,fb1ef75083f76210a6adb955eeaad341"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>c6ed340783536e50a6adb955eeaad3cd</attached_to>
+        <extra_info/>
+        <order>1</order>
+        <prescription/>
+        <source_ui_id>b825f5dc-b9fc-41de-9130-214f099eaef0</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:59:42</sys_created_on>
+        <sys_id>0598a0a883bb6210a6adb955eeaad3d8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 22:59:42</sys_updated_on>
+        <transform_compositions>[{"id":"06190ffa23a220103a3339e1d7bf65f9","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"number","label":"Number","order":0,"attributes":{},"value":"1","type":"int","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="add">50980bfa23a220103a3339e1d7bf6510</transform_definition_id>
+        <ui_id>18a102c3-ea39-4c56-b5f6-047a05683009</ui_id>
+    </sys_hub_pill_compound>
     <sys_hub_pill_compound action="INSERT_OR_UPDATE">
         <attached_to>c6ed340783536e50a6adb955eeaad3cd</attached_to>
         <extra_info/>
@@ -1215,6 +1734,159 @@
         <transform_compositions>[]</transform_compositions>
         <transform_definition_id/>
         <ui_id>5bd79d0b-5ebe-47e2-963c-ab326c54ec5d</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>c6ed340783536e50a6adb955eeaad3cd</attached_to>
+        <extra_info/>
+        <order>1</order>
+        <prescription/>
+        <source_ui_id>b9aac753-35e9-4331-adce-5aef399ad5d4</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 20:08:59</sys_created_on>
+        <sys_id>588140a483f76210a6adb955eeaad3e2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 20:08:59</sys_updated_on>
+        <transform_compositions>[{"id":"fbd73006c303201027d44077d840dd2b","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"number","label":"Number","order":0,"attributes":{},"value":"1","type":"int","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="subtract">eeb68171c303201027d44077d840dd57</transform_definition_id>
+        <ui_id>50ad86dc-4396-4203-995f-80c1daa12011</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>c6ed340783536e50a6adb955eeaad3cd</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{c569f491-7061-4f44-a002-147d16e9bc43.Record.vagas_ocupadas}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 20:08:59</sys_created_on>
+        <sys_id>948140a483f76210a6adb955eeaad3e2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 20:08:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>b9aac753-35e9-4331-adce-5aef399ad5d4</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>c6ed340783536e50a6adb955eeaad3cd</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{c569f491-7061-4f44-a002-147d16e9bc43.Record.vagas}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:14:29</sys_created_on>
+        <sys_id>a23e90e8837b6210a6adb955eeaad399</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 22:14:29</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>5bd739f7-55fa-44e4-a32d-9e240aaba48d</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>c6ed340783536e50a6adb955eeaad3cd</attached_to>
+        <extra_info/>
+        <order>1</order>
+        <prescription/>
+        <source_ui_id>6ed36cf1-a41a-44cb-ae6e-2214e38ab324</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:14:29</sys_created_on>
+        <sys_id>a63e90e8837b6210a6adb955eeaad399</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 22:14:29</sys_updated_on>
+        <transform_compositions>[{"id":"06190ffa23a220103a3339e1d7bf65f9","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"number","label":"Number","order":0,"attributes":{},"value":"1","type":"int","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="add">50980bfa23a220103a3339e1d7bf6510</transform_definition_id>
+        <ui_id>d8e1b846-0b87-49d7-be76-ac98dd27d655</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>c6ed340783536e50a6adb955eeaad3cd</attached_to>
+        <extra_info/>
+        <order>1</order>
+        <prescription/>
+        <source_ui_id>c02e61a0-64da-494a-ab7d-0a17cdd69dda</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 19:54:12</sys_created_on>
+        <sys_id>b71ef75083f76210a6adb955eeaad341</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 19:54:12</sys_updated_on>
+        <transform_compositions>[{"id":"fbd73006c303201027d44077d840dd2b","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"number","label":"Number","order":0,"attributes":{},"value":"1","type":"int","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="subtract">eeb68171c303201027d44077d840dd57</transform_definition_id>
+        <ui_id>82d8e4dd-eba0-4156-b84b-3e14f03daac4</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>c6ed340783536e50a6adb955eeaad3cd</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{c569f491-7061-4f44-a002-147d16e9bc43.Record.vagas}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:59:42</sys_created_on>
+        <sys_id>c598a0a883bb6210a6adb955eeaad3d8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 22:59:42</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>b825f5dc-b9fc-41de-9130-214f099eaef0</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>c6ed340783536e50a6adb955eeaad3cd</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{c569f491-7061-4f44-a002-147d16e9bc43.Record.vagas_ocupadas}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:14:29</sys_created_on>
+        <sys_id>ea3e90e8837b6210a6adb955eeaad398</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 22:14:29</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>6ed36cf1-a41a-44cb-ae6e-2214e38ab324</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>c6ed340783536e50a6adb955eeaad3cd</attached_to>
+        <extra_info/>
+        <order>1</order>
+        <prescription/>
+        <source_ui_id>5bd739f7-55fa-44e4-a32d-9e240aaba48d</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 22:14:29</sys_created_on>
+        <sys_id>ee3e90e8837b6210a6adb955eeaad398</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 22:14:29</sys_updated_on>
+        <transform_compositions>[{"id":"06190ffa23a220103a3339e1d7bf65f9","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"number","label":"Number","order":0,"attributes":{},"value":"1","type":"int","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="add">50980bfa23a220103a3339e1d7bf6510</transform_definition_id>
+        <ui_id>8fadb861-a523-4190-87ad-8616b24c3279</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>c6ed340783536e50a6adb955eeaad3cd</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{b741ba88-9795-4b29-84fa-e99a1e882ba8.Record.vagas_ocupadas}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-01 19:54:12</sys_created_on>
+        <sys_id>fb1ef75083f76210a6adb955eeaad341</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-01 19:54:12</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c02e61a0-64da-494a-ab7d-0a17cdd69dda</ui_id>
     </sys_hub_pill_compound>
     <sys_hub_flow_variable action="delete_multiple" query="model=c6ed340783536e50a6adb955eeaad3cd"/>
     <sys_documentation action="INSERT_OR_UPDATE">
@@ -1275,17 +1947,17 @@
         <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
         <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"96ed340783536e50a6adb955eeaad3f2","name":"plan","plan_signature":null}}</plan>
         <plan_id>f2007c51836e6610a6adb955eeaad3c7</plan_id>
-        <snapshot>180fd31f832ba610a6adb955eeaad331</snapshot>
+        <snapshot>84f9242c83bb6210a6adb955eeaad363</snapshot>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-08-15 22:26:19</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>96ed340783536e50a6adb955eeaad3f2</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>12</sys_mod_count>
         <sys_overrides/>
         <sys_scope/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 15:03:42</sys_updated_on>
+        <sys_updated_on>2025-09-01 23:03:47</sys_updated_on>
         <trigger display_value="">46ed340783536e50a6adb955eeaad3f0</trigger>
     </sys_flow_trigger_plan>
     <sys_flow_subflow_plan action="delete_multiple" query="plan_id=f2007c51836e6610a6adb955eeaad3c7"/>

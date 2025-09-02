@@ -4,13 +4,13 @@
             <element>process_flow.xml</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-08-21 23:35:21</sys_created_on>
-            <sys_id>c0478c89836ba690a6adb955eeaad3ce</sys_id>
+            <sys_created_on>2025-09-01 22:44:13</sys_created_on>
+            <sys_id>5a05ac2483bb6210a6adb955eeaad338</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter display_value="Process Treinamento Flow">dd46a37c83e22610a6adb955eeaad33d</sys_ui_formatter>
             <sys_ui_section caption="Matrículas" display_value="Matrículas" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">420ee7f483262610a6adb955eeaad3ba</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-08-21 23:35:21</sys_updated_on>
+            <sys_updated_on>2025-09-01 22:44:13</sys_updated_on>
             <sys_user/>
             <type>formatter</type>
         </sys_ui_element>
@@ -18,13 +18,13 @@
             <element>.begin_split</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-08-21 23:35:21</sys_created_on>
-            <sys_id>44478c89836ba690a6adb955eeaad3cf</sys_id>
+            <sys_created_on>2025-09-01 22:44:13</sys_created_on>
+            <sys_id>9a05ac2483bb6210a6adb955eeaad339</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Matrículas" display_value="Matrículas" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">420ee7f483262610a6adb955eeaad3ba</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-08-21 23:35:21</sys_updated_on>
+            <sys_updated_on>2025-09-01 22:44:13</sys_updated_on>
             <sys_user/>
             <type>.begin_split</type>
         </sys_ui_element>
@@ -32,111 +32,125 @@
             <element>number</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-08-21 23:35:21</sys_created_on>
-            <sys_id>4c478c89836ba690a6adb955eeaad3cf</sys_id>
+            <sys_created_on>2025-09-01 22:44:13</sys_created_on>
+            <sys_id>1a05206483bb6210a6adb955eeaad3f2</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Matrículas" display_value="Matrículas" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">420ee7f483262610a6adb955eeaad3ba</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-08-21 23:35:21</sys_updated_on>
+            <sys_updated_on>2025-09-01 22:44:13</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>sys_created_by</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-01 22:44:13</sys_created_on>
+            <sys_id>9e05206483bb6210a6adb955eeaad3f2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Matrículas" display_value="Matrículas" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">420ee7f483262610a6adb955eeaad3ba</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-01 22:44:13</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
-            <position>3</position>
+            <position>4</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-08-21 23:35:21</sys_created_on>
-            <sys_id>44478c89836ba690a6adb955eeaad3d0</sys_id>
+            <sys_created_on>2025-09-01 22:44:13</sys_created_on>
+            <sys_id>1605206483bb6210a6adb955eeaad3f3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Matrículas" display_value="Matrículas" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">420ee7f483262610a6adb955eeaad3ba</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-08-21 23:35:21</sys_updated_on>
+            <sys_updated_on>2025-09-01 22:44:13</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>state</element>
-            <position>4</position>
+            <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-08-21 23:35:21</sys_created_on>
-            <sys_id>4c478c89836ba690a6adb955eeaad3d0</sys_id>
+            <sys_created_on>2025-09-01 22:44:13</sys_created_on>
+            <sys_id>9a05206483bb6210a6adb955eeaad3f3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Matrículas" display_value="Matrículas" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">420ee7f483262610a6adb955eeaad3ba</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-08-21 23:35:21</sys_updated_on>
+            <sys_updated_on>2025-09-01 22:44:13</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>opened_by</element>
-            <position>5</position>
+            <position>6</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-08-21 23:35:21</sys_created_on>
-            <sys_id>44478c89836ba690a6adb955eeaad3d1</sys_id>
+            <sys_created_on>2025-09-01 22:44:13</sys_created_on>
+            <sys_id>1205206483bb6210a6adb955eeaad3f4</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Matrículas" display_value="Matrículas" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">420ee7f483262610a6adb955eeaad3ba</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-08-21 23:35:21</sys_updated_on>
+            <sys_updated_on>2025-09-01 22:44:13</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.end_split</element>
-            <position>6</position>
+            <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-08-21 23:35:21</sys_created_on>
-            <sys_id>4c478c89836ba690a6adb955eeaad3d1</sys_id>
+            <sys_created_on>2025-09-01 22:44:13</sys_created_on>
+            <sys_id>9605206483bb6210a6adb955eeaad3f4</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Matrículas" display_value="Matrículas" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">420ee7f483262610a6adb955eeaad3ba</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-08-21 23:35:21</sys_updated_on>
+            <sys_updated_on>2025-09-01 22:44:13</sys_updated_on>
             <sys_user/>
             <type>.end_split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>curso</element>
-            <position>7</position>
+            <position>8</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-08-21 23:35:21</sys_created_on>
-            <sys_id>44478c89836ba690a6adb955eeaad3d2</sys_id>
+            <sys_created_on>2025-09-01 22:44:13</sys_created_on>
+            <sys_id>1e05206483bb6210a6adb955eeaad3f4</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Matrículas" display_value="Matrículas" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">420ee7f483262610a6adb955eeaad3ba</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-08-21 23:35:21</sys_updated_on>
+            <sys_updated_on>2025-09-01 22:44:13</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>nome_do_curso</element>
-            <position>8</position>
+            <position>9</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-08-21 23:35:21</sys_created_on>
-            <sys_id>4c478c89836ba690a6adb955eeaad3d2</sys_id>
+            <sys_created_on>2025-09-01 22:44:13</sys_created_on>
+            <sys_id>9205206483bb6210a6adb955eeaad3f5</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Matrículas" display_value="Matrículas" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">420ee7f483262610a6adb955eeaad3ba</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-08-21 23:35:21</sys_updated_on>
+            <sys_updated_on>2025-09-01 22:44:13</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>reproval_reason</element>
-            <position>9</position>
+            <position>10</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-08-21 23:35:21</sys_created_on>
-            <sys_id>44478c89836ba690a6adb955eeaad3d3</sys_id>
+            <sys_created_on>2025-09-01 22:44:13</sys_created_on>
+            <sys_id>1a05206483bb6210a6adb955eeaad3f5</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Matrículas" display_value="Matrículas" name="x_1387853_treina_0_matriculas" sys_domain="global" view="Default view">420ee7f483262610a6adb955eeaad3ba</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-08-21 23:35:21</sys_updated_on>
+            <sys_updated_on>2025-09-01 22:44:13</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>

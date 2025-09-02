@@ -11,34 +11,37 @@
         <local_or_existing>Local</local_or_existing>
         <name>x_1387853_treina_0_agenda</name>
         <operation display_value="read">read</operation>
-        <script><![CDATA[(function() {
-    var userID = gs.getUserID();
+        <script><![CDATA[answer = (current.instrutor && gs.hasRole('x_1387853_treina_0.instructor') && current.instrutor == gs.getUserID());
 
-    // Verifica se o campo instrutor está preenchido
-    if (current.instrutor) {
-        // Permitir se o usuário tiver a role e for o instrutor do curso
-        if (gs.hasRole('x_1387853_treina_0.instructor') && current.instrutor.sys_id == userID) {
-            answer = true;
-            return;
-        }
-    }
 
-    // Bloquear todos os outros
-    answer = false;
-})();]]></script>
+// (function() {
+//     var userID = gs.getUserID();
+
+//     // Verifica se o campo instrutor está preenchido
+//     if (current.instrutor) {
+//         // Permitir se o usuário tiver a role e for o instrutor do curso
+//         if (gs.hasRole('x_1387853_treina_0.instructor') && current.instrutor.sys_id == userID) {
+//             answer = true;
+//             return;
+//         }
+//     }
+
+//     // Bloquear todos os outros
+//     answer = false;
+// })();]]></script>
         <security_attribute/>
         <sys_class_name>sys_security_acl</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-06-26 16:12:28</sys_created_on>
         <sys_id>d6d88e768352a690a6adb955eeaad3cd</sys_id>
-        <sys_mod_count>15</sys_mod_count>
+        <sys_mod_count>16</sys_mod_count>
         <sys_name>x_1387853_treina_0_agenda</sys_name>
         <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
         <sys_update_name>sys_security_acl_d6d88e768352a690a6adb955eeaad3cd</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-29 17:28:25</sys_updated_on>
+        <sys_updated_on>2025-09-02 03:49:45</sys_updated_on>
         <type display_value="record">record</type>
     </sys_security_acl>
 </record_update>

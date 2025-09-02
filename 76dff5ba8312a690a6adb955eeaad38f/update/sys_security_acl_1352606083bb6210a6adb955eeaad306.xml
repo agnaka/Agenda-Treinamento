@@ -9,22 +9,22 @@
         <decision_type>allow</decision_type>
         <description/>
         <local_or_existing>Local</local_or_existing>
-        <name>x_1387853_treina_0_matriculas.*</name>
-        <operation display_value="query_range">e66cf897b7300210240b06dd1e11a9fd</operation>
+        <name>x_1387853_treina_0_matriculas.opened_by</name>
+        <operation display_value="write">write</operation>
         <script/>
         <security_attribute/>
         <sys_class_name>sys_security_acl</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2025-08-15 21:57:02</sys_created_on>
-        <sys_id>9137f0cb83136e50a6adb955eeaad356</sys_id>
+        <sys_created_on>2025-09-01 22:32:33</sys_created_on>
+        <sys_id>1352606083bb6210a6adb955eeaad306</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name>x_1387853_treina_0_matriculas.*</sys_name>
+        <sys_name>x_1387853_treina_0_matriculas.opened_by</sys_name>
         <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
-        <sys_update_name>sys_security_acl_9137f0cb83136e50a6adb955eeaad356</sys_update_name>
+        <sys_update_name>sys_security_acl_1352606083bb6210a6adb955eeaad306</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-08-15 21:57:02</sys_updated_on>
+        <sys_updated_on>2025-09-01 22:32:33</sys_updated_on>
         <type display_value="record">record</type>
     </sys_security_acl>
 </record_update>
