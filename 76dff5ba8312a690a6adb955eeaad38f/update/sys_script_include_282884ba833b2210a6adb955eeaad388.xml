@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_1387853_treina_0.validarDuplicidadeAgendaForm</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>Valida quando o admin cria uma matrícula se o opened_by já está registrado ou aprovado no curso.&#13;
+Se sim, não permite cadastrar</description>
+        <mobile_callable>false</mobile_callable>
+        <name>validarDuplicidadeAgendaForm</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var validarDuplicidadeAgendaForm = Class.create();
+validarDuplicidadeAgendaForm.prototype = {
+    initialize: function() {},
+    getAvailableCourses: function(userToFilterBy) {
+        var currentUser = userToFilterBy;
+        var matriculasTableName = 'x_1387853_treina_0_matriculas';
+        var agendaTableName = 'x_1387853_treina_0_agenda';
+
+        // ETAPA 1: Usamos GlideAggregate para encontrar os NOMES dos cursos com 3 ou mais matrículas para o usuário logado.
+        // O limite é > 2, o que significa 3 ou mais.
+        var ag = new GlideAggregate(matriculasTableName);
+        ag.addQuery('opened_by', currentUser);
+        ag.addAggregate('COUNT', 'nome_do_curso'); // CONTA o nome do curso
+        ag.groupBy('nome_do_curso'); // AGRUPA pelo nome do curso
+        ag.addHaving('COUNT', '>', 2); // Exclui se a contagem for > 2
+        ag.query();
+
+        var nomesDeCursosParaExcluir = [];
+        while (ag.next()) {
+            // Pega o NOME do curso que teve 3 ou mais matrículas
+            nomesDeCursosParaExcluir.push(ag.getValue('nome_do_curso'));
+        }
+
+        // ETAPA 2: Obter a lista de agendas já matriculadas pelo usuário (para evitar duplicidade por Agenda)
+        var agendasMatriculadas = [];
+        var grMatricula = new GlideRecord(matriculasTableName);
+        grMatricula.addQuery('state', '!=', '4');
+        grMatricula.addQuery('opened_by', currentUser);
+        grMatricula.query();
+        while (grMatricula.next()) {
+            agendasMatriculadas.push(grMatricula.getValue('curso'));
+        }
+
+        // ETAPA 3: Obter a lista de agendas disponíveis e aplicar os filtros
+
+        var grDisp = new GlideRecord(agendaTableName);
+        grDisp.addEncodedQuery('data_do_curso>=javascript:gs.beginningOfTomorrow()^vagas_ocupadasLT_FIELDvagas');
+        // grDisp.addQuery('instrutor', '!=', currentUser);
+        
+        // CORREÇÃO CRUCIAL: Adiciona o filtro para EXCLUIR os cursos que o usuário já fez 3+ vezes
+        // O campo 'curso' na tabela de Agenda é o NOME do curso
+        if (nomesDeCursosParaExcluir.length > 0) {
+            grDisp.addQuery('curso', 'NOT IN', nomesDeCursosParaExcluir);
+        }
+
+        // Continua com a lógica para filtrar agendas já matriculadas
+        if (agendasMatriculadas.length > 0) {
+            grDisp.addQuery('sys_id', 'NOT IN', agendasMatriculadas);
+        }
+
+        var agendasHabilitada = [];
+        grDisp.query();
+        while (grDisp.next()) {
+            agendasHabilitada.push(grDisp.getUniqueValue());
+        }
+
+        return 'sys_idIN' + agendasHabilitada.join(',');
+    },
+    type: 'validarDuplicidadeAgendaForm'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-08 20:24:16</sys_created_on>
+        <sys_id>282884ba833b2210a6adb955eeaad388</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>validarDuplicidadeAgendaForm</sys_name>
+        <sys_package display_value="Treinamento" source="x_1387853_treina_0">76dff5ba8312a690a6adb955eeaad38f</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Treinamento">76dff5ba8312a690a6adb955eeaad38f</sys_scope>
+        <sys_update_name>sys_script_include_282884ba833b2210a6adb955eeaad388</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-08 21:09:50</sys_updated_on>
+    </sys_script_include>
+</record_update>
